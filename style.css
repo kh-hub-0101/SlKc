@@ -41,3 +41,7 @@ button,.btn{cursor:pointer}
 .joinRow{display:flex;gap:6px}
 #steps{list-style:none;padding:0}#steps li::before{content:"○ "}
 #steps li.ok::before{content:"✅ "}#steps li.bad::before{content:"❌ "}
+#code{display:block;font-size:32px;letter-spacing:4px;text-align:center}
+#link{width:100%;margin:6px 0}
+#host{border:2px solid var(--accent);border-radius:10px;padding:0 14px;margin-bottom:12px}
+#host h2{font-size:18px}

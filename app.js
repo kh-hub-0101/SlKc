@@ -160,6 +160,12 @@ const step = (id, state) => $('s-' + id).className = state;
 const say = m => $('lobbyMsg').textContent = m;
 const within = p => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error('timeout')), 8000))]);
 const myName = () => $('nick').value.trim() || '匿名';
+const me = (code = room) => ({ name: myName(), host: localStorage.getItem('kpop-host-' + code) === '1' });
+function newCode() {
+  const pick = set => set[crypto.getRandomValues(new Uint32Array(1))[0] % set.length];
+  const L = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', D = '0123456789';
+  return [L, L, L, D, L, D].map(pick).join('');
+}
 const HELP = {
   'auth/operation-not-allowed': 'Enable Anonymous sign-in: Firebase console → Authentication → Sign-in method.',
   'auth/configuration-not-found': 'Open Authentication in the Firebase console, press Get started, then enable Anonymous.',
@@ -173,6 +179,9 @@ const explain = e => {
   return hit ? HELP[hit] : text;
 };
 function bubbles(people) {
+  const all = Object.values(people);
+  $('hostCount').textContent = `目前 ${all.length} 人在線 online`;
+  $('hostList').replaceChildren(...all.map(p => Object.assign(document.createElement('li'), { textContent: p.name + (p.host ? '（主持人 host）' : '') })));
   $('bubbles').replaceChildren(...Object.entries(people).map(([id, p]) => {
     const el = document.createElement('span');
     el.textContent = p.name + (id === uid ? '（你 you）' : '');
@@ -186,7 +195,7 @@ async function join(code, creating) {
   if (busy) return;
   if (!$('lobby').open) $('lobby').showModal();
   ['config', 'auth', 'room'].forEach(x => step(x, ''));
-  $('copy').hidden = true;
+  $('share').hidden = true;
   if (!/^[A-Z0-9_-]{4,20}$/.test(code)) return say('房間碼需為 4～20 個英數字 Use 4–20 letters or numbers.');
   if (!firebaseConfig.apiKey || /YOUR_PROJECT/.test(firebaseConfig.databaseURL)) {
     step('config', 'bad'); return say('Fill in apiKey and databaseURL in firebase-config.js, then publish again.');
@@ -195,8 +204,8 @@ async function join(code, creating) {
   let at = 'auth';
   try {
     await within(initFirebase()); step('auth', 'ok'); at = 'room';
-    const me = fb.ref(db, `rooms/${code}/presence/${uid}`);
-    await within(fb.set(me, { name: myName() }));
+    if (creating) localStorage.setItem('kpop-host-' + code, '1');
+    await within(fb.set(fb.ref(db, `rooms/${code}/presence/${uid}`), me(code)));
     await within(fb.get(fb.ref(db, `rooms/${code}/placements`)));
     step('room', 'ok');
     unsubs.forEach(f => f()); unsubs = [];
@@ -210,18 +219,21 @@ async function join(code, creating) {
     unsubs.push(fb.onValue(fb.ref(db, '.info/connected'), s => {
       $('dot').className = s.val() ? 'on' : 'off';
       $('status').textContent = s.val() ? `房間 Room ${room}` : '重新連線中 Reconnecting…';
-      if (s.val()) { const m = path('presence/' + uid); fb.onDisconnect(m).remove().then(() => fb.set(m, { name: myName() })); }
+      if (s.val()) { const p = path('presence/' + uid); fb.onDisconnect(p).remove().then(() => fb.set(p, me())); }
     }));
     say(`${creating ? '已建立 Created' : '已加入 Joined'}：${room}`);
-    $('copy').hidden = false;
+    $('code').textContent = room; $('link').value = location.href; $('share').hidden = false;
+    $('host').hidden = !me().host;
   } catch (e) { step(at, 'bad'); say(explain(e)); }
   finally { busy = false; }
 }
 $('openLobby').onclick = () => $('lobby').showModal();
 $('join').onclick = () => join($('roomId').value);
-$('newRoom').onclick = () => join([...crypto.getRandomValues(new Uint8Array(8))].map(n => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[n % 32]).join(''), true);
-$('copy').onclick = () => navigator.clipboard.writeText(location.href).then(() => say('已複製 Copied'), () => say(location.href));
-$('nick').onchange = () => { localStorage.setItem('kpop-nick', $('nick').value); if (room) fb.set(path('presence/' + uid), { name: myName() }); };
+$('newRoom').onclick = () => join(newCode(), true);
+const copy = text => navigator.clipboard.writeText(text).then(() => say('已複製 Copied'), () => say(text));
+$('copy').onclick = () => copy($('link').value);
+$('copyCode').onclick = () => copy($('code').textContent);
+$('nick').onchange = () => { localStorage.setItem('kpop-nick', $('nick').value); if (room) fb.set(path('presence/' + uid), me()); };
 
 // 備份
 $('export').onclick = () => {

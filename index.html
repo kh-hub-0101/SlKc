@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2026 K-Pop 歌曲分級表</title><link rel="stylesheet" href="style.css">
+<title>2026 K-Pop 歌曲分級表</title><link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <header>
@@ -16,6 +16,7 @@
     <button id="export">匯出備份 Export</button><label class="btn">匯入備份 Import<input type="file" id="import" accept=".json" hidden></label>
   </div>
 </header>
+<section id="host" hidden><h2>主持人面板 Host panel</h2><p id="hostCount"></p><ul id="hostList"></ul></section>
 <main id="tiers"></main>
 <section id="pool" data-tier="">
   <h2>待排歌曲池 <small id="count"></small></h2>
@@ -35,12 +36,16 @@
   <h2>房間 Room</h2>
   <input id="nick" placeholder="你的暱稱 Your name" maxlength="16">
   <button id="newRoom">建立新房間 Create room</button>
-  <div class="joinRow"><input id="roomId" placeholder="房間碼 Room code" maxlength="20"><button id="join">加入 Join</button></div>
+  <div class="joinRow"><input id="roomId" placeholder="房間碼 例 KQM4T7" maxlength="20"><button id="join">加入 Join</button></div>
   <ul id="steps">
     <li id="s-config">Firebase 設定 Config</li><li id="s-auth">匿名登入 Sign-in</li><li id="s-room">房間讀寫 Room access</li>
   </ul>
   <p id="lobbyMsg" role="status"></p>
-  <button id="copy" hidden>複製邀請連結 Copy invite link</button>
+  <div id="share" hidden>
+    <b id="code"></b>
+    <input id="link" readonly aria-label="Invite link">
+    <button id="copyCode">複製房間碼 Copy code</button> <button id="copy">複製邀請連結 Copy link</button>
+  </div>
   <form method="dialog"><button>關閉 Close</button></form>
 </dialog>
 <dialog id="picker"><p id="pickTitle"></p><div id="pickBtns"></div></dialog>
@@ -56,6 +61,6 @@ addEventListener('error', e => {
     '<p role="alert"><b>程式無法啟動 App failed to start.</b> Check that firebase-config.js contains only <code>export const firebaseConfig = {...};</code></p>');
 }, { capture: true, once: true });
 </script>
-<script type="module" src="app.js"></script>
+<script type="module" src="app.js?v=3"></script>
 </body>
 </html>

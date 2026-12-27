@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2026 K-Pop 歌曲分級表</title><link rel="stylesheet" href="style.css?v=3">
+<title>2026 K-Pop 歌曲分級表</title><link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header>
@@ -10,7 +10,7 @@
   <div class="top">
     <div id="bubbles" aria-label="Who is here"></div>
     <span><i id="dot"></i> <span id="status">單機模式 Offline</span></span>
-    <button id="openLobby">房間 Room</button>
+    <button id="openAdd">＋ 新增歌曲 Add song</button><button id="togglePool" aria-controls="pool">歌曲池 Songs</button><button id="openLobby">房間 Room</button>
   </div>
   <div class="room">
     <button id="export">匯出備份 Export</button><label class="btn">匯入備份 Import<input type="file" id="import" accept=".json" hidden></label>
@@ -19,7 +19,7 @@
 <section id="host" hidden><h2>主持人面板 Host panel</h2><p id="hostCount"></p><ul id="hostList"></ul></section>
 <main id="tiers"></main>
 <section id="pool" data-tier="">
-  <h2>待排歌曲池 <small id="count"></small></h2>
+  <h2>待排歌曲池 <small id="count"></small> <button id="hidePool">隱藏 Hide ✕</button></h2>
   <div class="filters">
     <input id="q" type="search" placeholder="搜尋歌名、歌手、專輯">
     <select id="month"><option value="">全部月份</option></select>
@@ -48,6 +48,19 @@
   </div>
   <form method="dialog"><button>關閉 Close</button></form>
 </dialog>
+<dialog id="add">
+  <h2>新增歌曲 Add song</h2>
+  <form id="addForm">
+    <input name="title" placeholder="歌名 Song title" maxlength="80" required>
+    <input name="artist" placeholder="歌手 Artist" maxlength="60" required>
+    <input name="url" type="url" placeholder="YouTube 連結 link" required>
+    <select name="kind"><option value="female-group">女團 Girl group</option><option value="female-solo">女 Solo</option><option value="male-group">男團 Boy group</option><option value="male-solo">男 Solo</option></select>
+    <label>發行日 Release date <input name="date" type="date" min="2026-01-01" max="2026-12-31" required></label>
+    <input name="album" placeholder="專輯（選填）Album" maxlength="80">
+    <p id="addMsg" role="status"></p>
+    <button>新增 Add</button> <button type="button" id="cancelAdd">取消 Cancel</button>
+  </form>
+</dialog>
 <dialog id="picker"><p id="pickTitle"></p><div id="pickBtns"></div></dialog>
 <aside id="player" hidden>
   <div class="bar"><span id="now"></span><a id="ytLink" target="_blank" rel="noopener">開 YouTube</a><button id="close" aria-label="關閉播放器">✕</button></div>
@@ -61,6 +74,6 @@ addEventListener('error', e => {
     '<p role="alert"><b>程式無法啟動 App failed to start.</b> Check that firebase-config.js contains only <code>export const firebaseConfig = {...};</code></p>');
 }, { capture: true, once: true });
 </script>
-<script type="module" src="app.js?v=3"></script>
+<script type="module" src="app.js?v=4"></script>
 </body>
 </html>

@@ -6,7 +6,7 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const toast = m => { $('toast').textContent = m; clearTimeout(toast.t); toast.t = setTimeout(() => $('toast').textContent = '', 2500); };
 
-let songs = [], byId = {}, placements = {}, locks = {}, limit = PAGE;
+let base = [], custom = {}, songs = [], byId = {}, placements = {}, locks = {}, limit = PAGE;
 let fb, db, uid = 'local', room = '', unsubs = [], offset = 0, drag = null;
 const now = () => Date.now() + offset;
 const path = p => fb.ref(db, `rooms/${room}/${p}`);
@@ -44,6 +44,45 @@ function renderPool() {
   $('more').hidden = list.length <= limit;
 }
 const render = () => { renderTiers(); renderPool(); };
+
+// 使用者新增的歌曲（雲端資料一律檢查後才使用）
+function setCustom(data) {
+  custom = {};
+  for (const [id, s] of Object.entries(data || {})) {
+    if (!/^u[a-z0-9]+$/.test(id) || !/^[\w-]{11}$/.test(s?.youtubeId) || !s.title || !s.artist) continue;
+    custom[id] = { id, title: String(s.title), artist: String(s.artist), album: String(s.album || ''),
+      gender: s.gender === 'male' ? 'male' : 'female', groupType: s.groupType === 'solo' ? 'solo' : 'group',
+      releaseDate: String(s.releaseDate), month: Number(s.month), youtubeId: s.youtubeId,
+      youtubeUrl: `https://www.youtube.com/watch?v=${s.youtubeId}`, cover: `https://i.ytimg.com/vi/${s.youtubeId}/hqdefault.jpg` };
+  }
+  songs = [...base, ...Object.values(custom)];
+  byId = Object.fromEntries(songs.map(s => [s.id, s]));
+  render();
+}
+const saveSongs = () => localStorage.setItem('kpop-songs', JSON.stringify(custom));
+const showPool = open => { document.body.classList.toggle('poolOpen', open); $('togglePool').setAttribute('aria-expanded', open); };
+$('togglePool').onclick = () => showPool(!document.body.classList.contains('poolOpen'));
+$('hidePool').onclick = () => showPool(false);
+showPool(innerWidth > 700);
+$('openAdd').onclick = () => { $('addMsg').textContent = ''; $('add').showModal(); };
+$('cancelAdd').onclick = () => $('add').close();
+$('addForm').onsubmit = async e => {
+  e.preventDefault();
+  const v = Object.fromEntries(new FormData(e.target));
+  const vid = v.url.match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/)([\w-]{11})/)?.[1];
+  if (!vid) return $('addMsg').textContent = '無法辨識 YouTube 連結 Not a YouTube video link.';
+  if (songs.some(s => s.youtubeId === vid)) return $('addMsg').textContent = '這首歌已經在清單中 Already added.';
+  const [gender, groupType] = v.kind.split('-');
+  const id = 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  const song = { id, title: v.title.trim(), artist: v.artist.trim(), album: v.album.trim(), gender, groupType,
+    releaseDate: v.date, month: Number(v.date.slice(5, 7)), youtubeId: vid };
+  try {
+    if (room) await fb.set(path('songs/' + id), song);
+    else { setCustom({ ...custom, [id]: song }); saveSongs(); }
+    e.target.reset(); $('add').close(); showPool(true);
+    toast(gender === 'male' ? '已新增；請切換類型篩選查看 Added. Change the type filter to see it.' : '已新增 Added');
+  } catch { $('addMsg').textContent = '新增失敗：請先發布新的資料庫規則 Publish the new database rules.'; }
+};
 
 // 鎖定：用 transaction 搶鎖，逾時 30 秒視為失效
 async function lock(id) {
@@ -210,9 +249,10 @@ async function join(code, creating) {
     step('room', 'ok');
     unsubs.forEach(f => f()); unsubs = [];
     if (room && room !== code) fb.remove(path('presence/' + uid));
-    room = code; $('roomId').value = code; placements = {}; locks = {}; render();
+    room = code; $('roomId').value = code; placements = {}; locks = {}; setCustom({});
     history.replaceState(null, '', '#' + code); localStorage.setItem('kpop-nick', $('nick').value);
     const watch = (p, fn) => unsubs.push(fb.onValue(path(p), s => fn(s.val() || {}), e => say(explain(e))));
+    watch('songs', setCustom);
     watch('placements', v => { placements = v; render(); });
     watch('locks', v => { locks = v; render(); });
     watch('presence', bubbles);
@@ -238,15 +278,19 @@ $('nick').onchange = () => { localStorage.setItem('kpop-nick', $('nick').value);
 // 備份
 $('export').onclick = () => {
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([JSON.stringify({ version: 1, room, placements }, null, 2)], { type: 'application/json' }));
+  a.href = URL.createObjectURL(new Blob([JSON.stringify({ version: 1, room, songs: custom, placements }, null, 2)], { type: 'application/json' }));
   a.download = `kpop-tier-${room || 'local'}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 };
 $('import').onchange = async e => {
   try {
-    const data = JSON.parse(await e.target.files[0].text()).placements;
+    const file = JSON.parse(await e.target.files[0].text());
+    const data = file.placements;
     const clean = Object.fromEntries(Object.entries(data).filter(([id, p]) => /^[\w-]+$/.test(id) && p.tier in TIERS && Number.isFinite(p.order))
       .map(([id, p]) => [id, { tier: p.tier, order: p.order, updatedBy: String(p.updatedBy || '匯入').slice(0, 16) }]));
     if (!confirm('匯入會取代目前的排榜，要繼續嗎？')) return;
+    const added = { ...custom, ...file.songs };
+    if (room) { if (file.songs) await fb.update(path('songs'), file.songs); }
+    else { setCustom(added); saveSongs(); }
     if (room) {
       const patch = { ...Object.fromEntries(Object.keys(placements).map(k => [k, null])), ...clean };
       await fb.update(path('placements'), patch);
@@ -268,10 +312,10 @@ $('more').onclick = () => { limit += PAGE; renderPool(); };
 $('nick').value = localStorage.getItem('kpop-nick') || '';
 setInterval(() => Object.keys(locks).length && !drag && render(), 10000);
 try {
-  songs = await (await fetch('songs.json')).json();
-  byId = Object.fromEntries(songs.map(s => [s.id, s]));
+  base = await (await fetch('songs.json')).json();
   try { placements = JSON.parse(localStorage.getItem('kpop-placements')) || {}; } catch {}
-  render();
+  let saved = {}; try { saved = JSON.parse(localStorage.getItem('kpop-songs')) || {}; } catch {}
+  setCustom(saved);
   if (location.hash) join(location.hash.slice(1));
   else $('lobby').showModal();
 } catch { toast('讀不到 songs.json，請用本機伺服器開啟（見 README）'); }

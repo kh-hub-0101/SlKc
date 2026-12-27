@@ -45,3 +45,19 @@ button,.btn{cursor:pointer}
 #link{width:100%;margin:6px 0}
 #host{border:2px solid var(--accent);border-radius:10px;padding:0 14px;margin-bottom:12px}
 #host h2{font-size:18px}
+
+/* 右側歌曲抽屜、較小的分級列 */
+#pool{display:none;position:fixed;top:0;right:0;bottom:0;width:310px;max-width:88vw;overflow-y:auto;margin:0;padding:0 10px 16px;background:var(--bg);border:0;border-left:3px solid var(--accent);z-index:4}
+.poolOpen #pool{display:block}
+@media(min-width:701px){body.poolOpen{padding-right:326px}}
+#pool h2{font-size:17px}#pool h2 button{float:right;font-size:12px}
+#pool input[type=search]{width:100%}
+.row{min-height:62px;margin-bottom:3px}.tag{width:44px;font-size:17px}
+.row .list{min-height:60px;padding:3px;gap:4px}
+.row .card{width:94px;padding:3px;font-size:12px}
+.row .card span:nth-of-type(2){display:none}
+.row .card .acts{margin-top:2px}.row .acts button,.row .acts a{font-size:10px;padding:0}
+#player{right:auto;left:12px}
+#toast{left:50%;bottom:auto;top:12px;transform:translateX(-50%)}
+#add{width:360px;max-width:calc(100vw - 24px);background:var(--card);color:var(--ink);border:2px solid var(--accent);border-radius:12px}
+#addForm input,#addForm select{width:100%;margin-bottom:8px}

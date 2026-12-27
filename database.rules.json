@@ -1,0 +1,22 @@
+{
+  "rules": {
+    "rooms": {
+      "$room": {
+        ".read": "auth != null",
+        "placements": {
+          "$song": {
+            ".write": "auth != null && (!root.child('rooms/'+$room+'/locks/'+$song).exists() || root.child('rooms/'+$room+'/locks/'+$song+'/uid').val() === auth.uid || root.child('rooms/'+$room+'/locks/'+$song+'/at').val() < now - 30000)",
+            ".validate": "newData.hasChildren(['tier','order','updatedBy'])"
+          }
+        },
+        "locks": {
+          "$song": {
+            ".write": "auth != null && (!data.exists() || data.child('uid').val() === auth.uid || data.child('at').val() < now - 30000)",
+            ".validate": "newData.child('uid').val() === auth.uid"
+          }
+        },
+        "presence": { "$uid": { ".write": "auth != null && auth.uid === $uid" } }
+      }
+    }
+  }
+}

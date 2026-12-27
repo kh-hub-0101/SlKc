@@ -1,0 +1,54 @@
+[
+  {
+    "id": "demo-girl-group",
+    "title": "示範歌曲 1",
+    "artist": "示範girl-group",
+    "gender": "female",
+    "groupType": "group",
+    "album": "示範專輯",
+    "releaseDate": "2026-01-01",
+    "month": 1,
+    "cover": "",
+    "youtubeId": "",
+    "youtubeUrl": ""
+  },
+  {
+    "id": "demo-girl-solo",
+    "title": "示範歌曲 2",
+    "artist": "示範girl-solo",
+    "gender": "female",
+    "groupType": "solo",
+    "album": "示範專輯",
+    "releaseDate": "2026-03-01",
+    "month": 3,
+    "cover": "",
+    "youtubeId": "",
+    "youtubeUrl": ""
+  },
+  {
+    "id": "demo-boy-group",
+    "title": "示範歌曲 3",
+    "artist": "示範boy-group",
+    "gender": "male",
+    "groupType": "group",
+    "album": "示範專輯",
+    "releaseDate": "2026-06-01",
+    "month": 6,
+    "cover": "",
+    "youtubeId": "",
+    "youtubeUrl": ""
+  },
+  {
+    "id": "demo-boy-solo",
+    "title": "示範歌曲 4",
+    "artist": "示範boy-solo",
+    "gender": "male",
+    "groupType": "solo",
+    "album": "示範專輯",
+    "releaseDate": "2026-09-01",
+    "month": 9,
+    "cover": "",
+    "youtubeId": "",
+    "youtubeUrl": ""
+  }
+]

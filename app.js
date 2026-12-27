@@ -1,0 +1,220 @@
+import { firebaseConfig } from './firebase-config.js';
+
+const TIERS = {SSS:'#ff5d73',SS:'#ff8a5c',S:'#ffb84d',A:'#ffe45c',B:'#b6ec6a',C:'#67dfa9',D:'#65d3ee',E:'#93b4ff',F:'#c9b6e8'};
+const LOCK_MS = 30000, PAGE = 60;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const toast = m => { $('toast').textContent = m; clearTimeout(toast.t); toast.t = setTimeout(() => $('toast').textContent = '', 2500); };
+
+let songs = [], byId = {}, placements = {}, locks = {}, limit = PAGE;
+let fb, db, uid = 'local', room = '', unsubs = [], offset = 0, drag = null;
+const now = () => Date.now() + offset;
+const path = p => fb.ref(db, `rooms/${room}/${p}`);
+const ytUrl = s => s.youtubeId ? `https://www.youtube.com/watch?v=${encodeURIComponent(s.youtubeId)}`
+  : `https://www.youtube.com/results?search_query=${encodeURIComponent(s.artist + ' ' + s.title)}`;
+const lockedByOther = id => locks[id] && locks[id].uid !== uid && now() - locks[id].at < LOCK_MS;
+const tierList = t => Object.entries(placements).filter(([id, p]) => p.tier === t && byId[id]).sort((a, b) => a[1].order - b[1].order);
+
+function card(s) {
+  const p = placements[s.id], type = (s.gender === 'female' ? '女' : '男') + (s.groupType === 'group' ? '團' : ' Solo');
+  const el = document.createElement('article');
+  el.className = 'card' + (lockedByOther(s.id) ? ' locked' : '');
+  el.draggable = !lockedByOther(s.id); el.tabIndex = 0; el.dataset.id = s.id;
+  if (lockedByOther(s.id)) el.dataset.lock = `${locks[s.id].name} 移動中`;
+  el.title = `${s.title}／${s.artist}／${s.album || ''}`;
+  el.innerHTML = `${s.cover ? `<img src="${esc(s.cover)}" alt="" loading="lazy">` : '<div class="ph"></div>'}
+    <b>${esc(s.title)}</b><span>${esc(s.artist)}</span><span>${type}${p ? `，${esc(p.tier)}` : ''}</span>
+    <div class="acts"><button>播放</button><a href="${esc(ytUrl(s))}" target="_blank" rel="noopener">YouTube</a></div>`;
+  return el;
+}
+
+function renderTiers() {
+  for (const t in TIERS) $('tier-' + t).replaceChildren(...tierList(t).map(([id]) => card(byId[id])));
+}
+function renderPool() {
+  const q = $('q').value.trim().toLowerCase(), m = +$('month').value, type = $('type').value;
+  const list = songs.filter(s =>
+    (!q || `${s.title} ${s.artist} ${s.album}`.toLowerCase().includes(q)) &&
+    (!m || s.month === m) &&
+    (!type || `${s.gender}-${s.groupType}`.startsWith(type + (type.includes('-') ? '' : '-'))) &&
+    (!$('unranked').checked || !placements[s.id]));
+  $('poolList').replaceChildren(...list.slice(0, limit).map(card));
+  if (!list.length) $('poolList').textContent = '沒有符合的歌曲，請調整篩選條件。';
+  $('count').textContent = `${list.length} 首`;
+  $('more').hidden = list.length <= limit;
+}
+const render = () => { renderTiers(); renderPool(); };
+
+// 鎖定：用 transaction 搶鎖，逾時 30 秒視為失效
+async function lock(id) {
+  if (!room) return true;
+  const r = path('locks/' + id);
+  try {
+    const res = await fb.runTransaction(r, cur =>
+      cur && cur.uid !== uid && now() - cur.at < LOCK_MS ? undefined : { uid, name: $('nick').value || '匿名', at: now() });
+    if (res.committed) fb.onDisconnect(r).remove();
+    return res.committed;
+  } catch { return false; }
+}
+const unlock = id => room && fb.remove(path('locks/' + id)).catch(() => {});
+
+async function place(id, tier, beforeId) {
+  let value = null;
+  if (tier) {
+    const list = tierList(tier).filter(([k]) => k !== id);
+    let i = list.findIndex(([k]) => k === beforeId); if (i < 0) i = list.length;
+    const a = list[i - 1]?.[1].order, b = list[i]?.[1].order;
+    const order = a == null ? (b == null ? 1000 : b - 1000) : (b == null ? a + 1000 : (a + b) / 2);
+    value = { tier, order, updatedBy: $('nick').value || '匿名' };
+  }
+  if (room) {
+    try { await fb.set(path('placements/' + id), value); } catch { toast('寫入失敗，這首歌可能正被別人移動'); }
+  } else {
+    value ? placements[id] = value : delete placements[id];
+    saveLocal(); render();
+  }
+}
+const saveLocal = () => localStorage.setItem('kpop-placements', JSON.stringify(placements));
+
+document.addEventListener('dragstart', e => {
+  const c = e.target.closest?.('.card'); if (!c) return;
+  if (lockedByOther(c.dataset.id)) return e.preventDefault();
+  e.dataTransfer.setData('text/plain', c.dataset.id);
+  drag = { id: c.dataset.id, lock: lock(c.dataset.id), dropped: false };
+});
+document.addEventListener('dragover', e => {
+  const z = e.target.closest('[data-tier]'); if (!z || !drag) return;
+  e.preventDefault(); z.classList.add('over');
+});
+document.addEventListener('dragleave', e => {
+  const z = e.target.closest?.('[data-tier]'); if (z && !z.contains(e.relatedTarget)) z.classList.remove('over');
+});
+document.addEventListener('drop', async e => {
+  const z = e.target.closest('[data-tier]'); if (!z || !drag) return;
+  e.preventDefault(); z.classList.remove('over');
+  const d = drag, before = e.target.closest('.card')?.dataset.id; d.dropped = true;
+  if (before !== d.id) {
+    if (await d.lock) await place(d.id, z.dataset.tier, before); else toast('別人正在移動這首歌');
+  }
+  await d.lock; unlock(d.id);
+});
+document.addEventListener('dragend', async () => {
+  const d = drag; drag = null;
+  document.querySelectorAll('.over').forEach(x => x.classList.remove('over'));
+  if (d && !d.dropped && await d.lock) unlock(d.id);
+});
+
+// 點擊卡片選等級（觸控／鍵盤）
+let picking;
+function openPicker(id) {
+  if (lockedByOther(id)) return toast('別人正在移動這首歌');
+  picking = id; $('pickTitle').textContent = `把「${byId[id].title}」放到`; $('picker').showModal();
+}
+document.addEventListener('click', e => {
+  const c = e.target.closest('.card'); if (!c || e.target.closest('a')) return;
+  e.target.closest('button') ? play(byId[c.dataset.id]) : openPicker(c.dataset.id);
+});
+document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('.card')) { e.preventDefault(); openPicker(e.target.dataset.id); } });
+$('pickBtns').onclick = async e => {
+  const b = e.target.closest('button'); if (!b) return;
+  $('picker').close();
+  if (b.dataset.t === undefined) return;
+  const id = picking;
+  if (!await lock(id)) return toast('別人正在移動這首歌');
+  await place(id, b.dataset.t); unlock(id);
+};
+
+// 播放器
+let player, apiReady;
+const loadApi = () => apiReady ||= new Promise(ok => {
+  window.onYouTubeIframeAPIReady = ok;
+  document.head.append(Object.assign(document.createElement('script'), { src: 'https://www.youtube.com/iframe_api' }));
+});
+let current;
+async function play(s) {
+  current = s;
+  $('player').hidden = false; document.body.classList.add('playing');
+  $('now').textContent = `${s.title}／${s.artist}`; $('ytLink').href = ytUrl(s);
+  $('ytError').hidden = !!s.youtubeId;
+  if (!s.youtubeId) return player?.stopVideo?.();
+  await loadApi();
+  if (!player) player = new YT.Player('yt', {
+    width: '100%', height: 200, playerVars: { playsinline: 1 },
+    events: { onReady: () => current.youtubeId && player.loadVideoById(current.youtubeId), onError: () => $('ytError').hidden = false }
+  });
+  else player.loadVideoById?.(s.youtubeId);
+}
+$('close').onclick = () => { current = {}; player?.stopVideo?.(); $('player').hidden = true; document.body.classList.remove('playing'); };
+
+// 房間同步
+async function initFirebase() {
+  if (fb) return;
+  const base = 'https://www.gstatic.com/firebasejs/10.12.2/firebase-';
+  const [app, auth, rtdb] = await Promise.all(['app', 'auth', 'database'].map(n => import(`${base}${n}.js`)));
+  const a = app.initializeApp(firebaseConfig);
+  uid = (await auth.signInAnonymously(auth.getAuth(a))).user.uid;
+  fb = rtdb; db = rtdb.getDatabase(a);
+  fb.onValue(fb.ref(db, '.info/serverTimeOffset'), s => offset = s.val() || 0);
+}
+async function join(code) {
+  code = code.trim().toUpperCase();
+  if (!/^[A-Z0-9_-]{4,20}$/.test(code)) return toast('房間碼需為 4～20 個英數字');
+  if (!firebaseConfig.apiKey) return toast('請先填寫 firebase-config.js');
+  try { await initFirebase(); } catch { return toast('連線失敗，請檢查 Firebase 設定與匿名登入'); }
+  unsubs.forEach(f => f()); unsubs = [];
+  if (room) fb.remove(path('presence/' + uid));
+  room = code; $('roomId').value = code; placements = {}; locks = {}; render();
+  history.replaceState(null, '', '#' + code); localStorage.setItem('kpop-nick', $('nick').value);
+  const watch = (ref, fn) => unsubs.push(fb.onValue(ref, s => fn(s.val() || {}), () => toast('沒有讀取權限，請檢查資料庫規則')));
+  watch(path('placements'), v => { placements = v; render(); });
+  watch(path('locks'), v => { locks = v; render(); });
+  watch(path('presence'), v => { const n = Object.values(v).map(x => x.name); $('users').textContent = `${n.length} 人在線：${n.join('、')}`; });
+  unsubs.push(fb.onValue(fb.ref(db, '.info/connected'), s => {
+    $('dot').className = s.val() ? 'on' : 'off';
+    $('status').textContent = s.val() ? `已連線 ${room}` : '連線中斷，重試中';
+    if (s.val()) { const me = path('presence/' + uid); fb.onDisconnect(me).remove().then(() => fb.set(me, { name: $('nick').value || '匿名' })); }
+  }));
+}
+$('join').onclick = () => join($('roomId').value);
+$('newRoom').onclick = () => join([...crypto.getRandomValues(new Uint8Array(8))].map(n => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[n % 32]).join(''));
+$('nick').onchange = () => { localStorage.setItem('kpop-nick', $('nick').value); if (room) fb.set(path('presence/' + uid), { name: $('nick').value || '匿名' }); };
+
+// 備份
+$('export').onclick = () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify({ version: 1, room, placements }, null, 2)], { type: 'application/json' }));
+  a.download = `kpop-tier-${room || 'local'}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+$('import').onchange = async e => {
+  try {
+    const data = JSON.parse(await e.target.files[0].text()).placements;
+    const clean = Object.fromEntries(Object.entries(data).filter(([id, p]) => /^[\w-]+$/.test(id) && p.tier in TIERS && Number.isFinite(p.order))
+      .map(([id, p]) => [id, { tier: p.tier, order: p.order, updatedBy: String(p.updatedBy || '匯入').slice(0, 16) }]));
+    if (!confirm('匯入會取代目前的排榜，要繼續嗎？')) return;
+    if (room) {
+      const patch = { ...Object.fromEntries(Object.keys(placements).map(k => [k, null])), ...clean };
+      await fb.update(path('placements'), patch);
+    } else { placements = clean; saveLocal(); render(); }
+    toast('匯入完成');
+  } catch { toast('匯入失敗：檔案格式錯誤，或有歌曲正被移動'); }
+  finally { e.target.value = ''; }
+};
+
+// 啟動
+for (const [t, c] of Object.entries(TIERS)) {
+  $('tiers').insertAdjacentHTML('beforeend', `<div class="row"><div class="tag" style="--c:${c}">${t}</div><div class="list" id="tier-${t}" data-tier="${t}"></div></div>`);
+  $('pickBtns').insertAdjacentHTML('beforeend', `<button data-t="${t}" style="--c:${c}">${t}</button>`);
+}
+$('pickBtns').insertAdjacentHTML('beforeend', '<button data-t="">移回歌曲池</button><button>取消</button>');
+for (let m = 1; m <= 12; m++) $('month').add(new Option(`${m} 月`, m));
+['q', 'month', 'type', 'unranked'].forEach(id => $(id).oninput = () => { limit = PAGE; renderPool(); });
+$('more').onclick = () => { limit += PAGE; renderPool(); };
+$('nick').value = localStorage.getItem('kpop-nick') || '';
+setInterval(() => Object.keys(locks).length && !drag && render(), 10000);
+try {
+  songs = await (await fetch('songs.json')).json();
+  byId = Object.fromEntries(songs.map(s => [s.id, s]));
+  try { placements = JSON.parse(localStorage.getItem('kpop-placements')) || {}; } catch {}
+  render();
+  if (location.hash) join(location.hash.slice(1));
+} catch { toast('讀不到 songs.json，請用本機伺服器開啟（見 README）'); }

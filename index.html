@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 K-Pop 歌曲分級表</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>2026 K-Pop 分級表</h1>
+  <div class="room">
+    <input id="nick" placeholder="暱稱" maxlength="16">
+    <input id="roomId" placeholder="房間碼" maxlength="20">
+    <button id="join">加入房間</button><button id="newRoom">產生房間</button>
+    <span><i id="dot"></i> <span id="status">單機模式</span></span><span id="users"></span>
+    <button id="export">匯出備份</button><label class="btn">匯入備份<input type="file" id="import" accept=".json" hidden></label>
+  </div>
+</header>
+<main id="tiers"></main>
+<section id="pool" data-tier="">
+  <h2>待排歌曲池 <small id="count"></small></h2>
+  <div class="filters">
+    <input id="q" type="search" placeholder="搜尋歌名、歌手、專輯">
+    <select id="month"><option value="">全部月份</option></select>
+    <select id="type">
+      <option value="female">女團＋女 Solo</option><option value="female-group">女團</option><option value="female-solo">女 Solo</option>
+      <option value="male-group">男團</option><option value="male-solo">男 Solo</option><option value="">全部</option>
+    </select>
+    <label><input type="checkbox" id="unranked" checked> 只顯示未排歌曲</label>
+  </div>
+  <div id="poolList" class="list"></div>
+  <button id="more">載入更多</button>
+</section>
+<dialog id="picker"><p id="pickTitle"></p><div id="pickBtns"></div></dialog>
+<aside id="player" hidden>
+  <div class="bar"><span id="now"></span><a id="ytLink" target="_blank" rel="noopener">開 YouTube</a><button id="close" aria-label="關閉播放器">✕</button></div>
+  <div id="yt"></div>
+  <p id="ytError" hidden>無法在此播放，請按上方「開 YouTube」。</p>
+</aside>
+<div id="toast" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

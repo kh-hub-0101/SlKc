@@ -7,12 +7,13 @@
 <body>
 <header>
   <h1>2026 K-Pop 分級表</h1>
+  <div class="top">
+    <div id="bubbles" aria-label="Who is here"></div>
+    <span><i id="dot"></i> <span id="status">單機模式 Offline</span></span>
+    <button id="openLobby">房間 Room</button>
+  </div>
   <div class="room">
-    <input id="nick" placeholder="暱稱" maxlength="16">
-    <input id="roomId" placeholder="房間碼" maxlength="20">
-    <button id="join">加入房間</button><button id="newRoom">產生房間</button>
-    <span><i id="dot"></i> <span id="status">單機模式</span></span><span id="users"></span>
-    <button id="export">匯出備份</button><label class="btn">匯入備份<input type="file" id="import" accept=".json" hidden></label>
+    <button id="export">匯出備份 Export</button><label class="btn">匯入備份 Import<input type="file" id="import" accept=".json" hidden></label>
   </div>
 </header>
 <main id="tiers"></main>
@@ -30,6 +31,18 @@
   <div id="poolList" class="list"></div>
   <button id="more">載入更多</button>
 </section>
+<dialog id="lobby">
+  <h2>房間 Room</h2>
+  <input id="nick" placeholder="你的暱稱 Your name" maxlength="16">
+  <button id="newRoom">建立新房間 Create room</button>
+  <div class="joinRow"><input id="roomId" placeholder="房間碼 Room code" maxlength="20"><button id="join">加入 Join</button></div>
+  <ul id="steps">
+    <li id="s-config">Firebase 設定 Config</li><li id="s-auth">匿名登入 Sign-in</li><li id="s-room">房間讀寫 Room access</li>
+  </ul>
+  <p id="lobbyMsg" role="status"></p>
+  <button id="copy" hidden>複製邀請連結 Copy invite link</button>
+  <form method="dialog"><button>關閉 Close</button></form>
+</dialog>
 <dialog id="picker"><p id="pickTitle"></p><div id="pickBtns"></div></dialog>
 <aside id="player" hidden>
   <div class="bar"><span id="now"></span><a id="ytLink" target="_blank" rel="noopener">開 YouTube</a><button id="close" aria-label="關閉播放器">✕</button></div>
@@ -37,6 +50,12 @@
   <p id="ytError" hidden>無法在此播放，請按上方「開 YouTube」。</p>
 </aside>
 <div id="toast" role="status"></div>
+<script>
+addEventListener('error', e => {
+  if (!document.querySelector('.row')) document.body.insertAdjacentHTML('afterbegin',
+    '<p role="alert"><b>程式無法啟動 App failed to start.</b> Check that firebase-config.js contains only <code>export const firebaseConfig = {...};</code></p>');
+}, { capture: true, once: true });
+</script>
 <script type="module" src="app.js"></script>
 </body>
 </html>

@@ -151,33 +151,77 @@ async function initFirebase() {
   if (fb) return;
   const base = 'https://www.gstatic.com/firebasejs/10.12.2/firebase-';
   const [app, auth, rtdb] = await Promise.all(['app', 'auth', 'database'].map(n => import(`${base}${n}.js`)));
-  const a = app.initializeApp(firebaseConfig);
+  const a = app.getApps()[0] || app.initializeApp(firebaseConfig);
   uid = (await auth.signInAnonymously(auth.getAuth(a))).user.uid;
   fb = rtdb; db = rtdb.getDatabase(a);
   fb.onValue(fb.ref(db, '.info/serverTimeOffset'), s => offset = s.val() || 0);
 }
-async function join(code) {
-  code = code.trim().toUpperCase();
-  if (!/^[A-Z0-9_-]{4,20}$/.test(code)) return toast('房間碼需為 4～20 個英數字');
-  if (!firebaseConfig.apiKey) return toast('請先填寫 firebase-config.js');
-  try { await initFirebase(); } catch { return toast('連線失敗，請檢查 Firebase 設定與匿名登入'); }
-  unsubs.forEach(f => f()); unsubs = [];
-  if (room) fb.remove(path('presence/' + uid));
-  room = code; $('roomId').value = code; placements = {}; locks = {}; render();
-  history.replaceState(null, '', '#' + code); localStorage.setItem('kpop-nick', $('nick').value);
-  const watch = (ref, fn) => unsubs.push(fb.onValue(ref, s => fn(s.val() || {}), () => toast('沒有讀取權限，請檢查資料庫規則')));
-  watch(path('placements'), v => { placements = v; render(); });
-  watch(path('locks'), v => { locks = v; render(); });
-  watch(path('presence'), v => { const n = Object.values(v).map(x => x.name); $('users').textContent = `${n.length} 人在線：${n.join('、')}`; });
-  unsubs.push(fb.onValue(fb.ref(db, '.info/connected'), s => {
-    $('dot').className = s.val() ? 'on' : 'off';
-    $('status').textContent = s.val() ? `已連線 ${room}` : '連線中斷，重試中';
-    if (s.val()) { const me = path('presence/' + uid); fb.onDisconnect(me).remove().then(() => fb.set(me, { name: $('nick').value || '匿名' })); }
+const step = (id, state) => $('s-' + id).className = state;
+const say = m => $('lobbyMsg').textContent = m;
+const within = p => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error('timeout')), 8000))]);
+const myName = () => $('nick').value.trim() || '匿名';
+const HELP = {
+  'auth/operation-not-allowed': 'Enable Anonymous sign-in: Firebase console → Authentication → Sign-in method.',
+  'auth/configuration-not-found': 'Open Authentication in the Firebase console, press Get started, then enable Anonymous.',
+  'auth/api-key-not-valid': 'The apiKey is wrong. Copy the config again from Project settings.',
+  'PERMISSION_DENIED': 'Database rules block access. Publish database.rules.json in Realtime Database → Rules.',
+  'timeout': 'No response. Check that databaseURL matches the URL shown on your Realtime Database page, and your network.'
+};
+const explain = e => {
+  const text = `${e.code || ''} ${e.message || e}`;
+  const hit = Object.keys(HELP).find(k => text.toLowerCase().includes(k.toLowerCase()));
+  return hit ? HELP[hit] : text;
+};
+function bubbles(people) {
+  $('bubbles').replaceChildren(...Object.entries(people).map(([id, p]) => {
+    const el = document.createElement('span');
+    el.textContent = p.name + (id === uid ? '（你 you）' : '');
+    el.style.background = `hsl(${[...id].reduce((n, c) => (n * 31 + c.charCodeAt(0)) % 360, 7)} 75% 80%)`;
+    return el;
   }));
 }
+let busy = false;
+async function join(code, creating) {
+  code = code.trim().toUpperCase();
+  if (busy) return;
+  if (!$('lobby').open) $('lobby').showModal();
+  ['config', 'auth', 'room'].forEach(x => step(x, ''));
+  $('copy').hidden = true;
+  if (!/^[A-Z0-9_-]{4,20}$/.test(code)) return say('房間碼需為 4～20 個英數字 Use 4–20 letters or numbers.');
+  if (!firebaseConfig.apiKey || /YOUR_PROJECT/.test(firebaseConfig.databaseURL)) {
+    step('config', 'bad'); return say('Fill in apiKey and databaseURL in firebase-config.js, then publish again.');
+  }
+  step('config', 'ok'); say('連線中 Connecting…'); busy = true;
+  let at = 'auth';
+  try {
+    await within(initFirebase()); step('auth', 'ok'); at = 'room';
+    const me = fb.ref(db, `rooms/${code}/presence/${uid}`);
+    await within(fb.set(me, { name: myName() }));
+    await within(fb.get(fb.ref(db, `rooms/${code}/placements`)));
+    step('room', 'ok');
+    unsubs.forEach(f => f()); unsubs = [];
+    if (room && room !== code) fb.remove(path('presence/' + uid));
+    room = code; $('roomId').value = code; placements = {}; locks = {}; render();
+    history.replaceState(null, '', '#' + code); localStorage.setItem('kpop-nick', $('nick').value);
+    const watch = (p, fn) => unsubs.push(fb.onValue(path(p), s => fn(s.val() || {}), e => say(explain(e))));
+    watch('placements', v => { placements = v; render(); });
+    watch('locks', v => { locks = v; render(); });
+    watch('presence', bubbles);
+    unsubs.push(fb.onValue(fb.ref(db, '.info/connected'), s => {
+      $('dot').className = s.val() ? 'on' : 'off';
+      $('status').textContent = s.val() ? `房間 Room ${room}` : '重新連線中 Reconnecting…';
+      if (s.val()) { const m = path('presence/' + uid); fb.onDisconnect(m).remove().then(() => fb.set(m, { name: myName() })); }
+    }));
+    say(`${creating ? '已建立 Created' : '已加入 Joined'}：${room}`);
+    $('copy').hidden = false;
+  } catch (e) { step(at, 'bad'); say(explain(e)); }
+  finally { busy = false; }
+}
+$('openLobby').onclick = () => $('lobby').showModal();
 $('join').onclick = () => join($('roomId').value);
-$('newRoom').onclick = () => join([...crypto.getRandomValues(new Uint8Array(8))].map(n => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[n % 32]).join(''));
-$('nick').onchange = () => { localStorage.setItem('kpop-nick', $('nick').value); if (room) fb.set(path('presence/' + uid), { name: $('nick').value || '匿名' }); };
+$('newRoom').onclick = () => join([...crypto.getRandomValues(new Uint8Array(8))].map(n => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[n % 32]).join(''), true);
+$('copy').onclick = () => navigator.clipboard.writeText(location.href).then(() => say('已複製 Copied'), () => say(location.href));
+$('nick').onchange = () => { localStorage.setItem('kpop-nick', $('nick').value); if (room) fb.set(path('presence/' + uid), { name: myName() }); };
 
 // 備份
 $('export').onclick = () => {
@@ -217,4 +261,5 @@ try {
   try { placements = JSON.parse(localStorage.getItem('kpop-placements')) || {}; } catch {}
   render();
   if (location.hash) join(location.hash.slice(1));
+  else $('lobby').showModal();
 } catch { toast('讀不到 songs.json，請用本機伺服器開啟（見 README）'); }

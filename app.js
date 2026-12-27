@@ -23,7 +23,7 @@ function card(s) {
   if (lockedByOther(s.id)) el.dataset.lock = `${locks[s.id].name} 移動中`;
   el.title = `${s.title}／${s.artist}／${s.album || ''}`;
   el.innerHTML = `${s.cover ? `<img src="${esc(s.cover)}" alt="" loading="lazy">` : '<div class="ph"></div>'}
-    <b>${esc(s.title)}</b><span>${esc(s.artist)}</span><span>${type}${p ? `，${esc(p.tier)}` : ''}</span>
+    <b>${esc(s.title)}</b><span>${esc(s.artist)}</span><span>${type}${s.names ? `，${s.names.length} 首` : ''}${p ? `，${esc(p.tier)}` : ''}</span>
     <div class="acts"><button>播放</button><a href="${esc(ytUrl(s))}" target="_blank" rel="noopener">YouTube</a></div>`;
   return el;
 }
@@ -34,14 +34,14 @@ function renderTiers() {
 function renderPool() {
   const q = $('q').value.trim().toLowerCase(), m = +$('month').value, type = $('type').value;
   const list = songs.filter(s =>
-    (!q || `${s.title} ${s.artist} ${s.album}`.toLowerCase().includes(q)) &&
+    (!q || `${s.title} ${s.artist} ${s.album} ${s.names?.join(' ') || ''}`.toLowerCase().includes(q)) &&
     (!m || s.month === m) &&
     (!$('artist').value || s.artist.trim() === $('artist').value) &&
     (!type || `${s.gender}-${s.groupType}`.startsWith(type + (type.includes('-') ? '' : '-'))) &&
     (!$('unranked').checked || !placements[s.id]));
   $('poolList').replaceChildren(...list.slice(0, limit).map(card));
   if (!list.length) $('poolList').textContent = '沒有符合的歌曲，請調整篩選條件。';
-  $('count').textContent = `${list.length} 首`;
+  $('count').textContent = `${list.length} ${mode === 'album' ? '張專輯' : '首'}`;
   $('more').hidden = list.length <= limit;
 }
 const render = () => { renderTiers(); renderPool(); };
@@ -57,6 +57,7 @@ function setCustom(data) {
       youtubeUrl: `https://www.youtube.com/watch?v=${s.youtubeId}`, cover: `https://i.ytimg.com/vi/${s.youtubeId}/hqdefault.jpg` };
   }
   songs = [...base, ...Object.values(custom)];
+  if (mode === 'album') songs = toAlbums(songs);
   byId = Object.fromEntries(songs.map(s => [s.id, s]));
   fillArtists();
   render();
@@ -83,6 +84,27 @@ $('resize').onkeydown = e => {
   if (step) { e.preventDefault(); setWidth($('pool').offsetWidth + step); }
 };
 document.querySelectorAll('[data-w]').forEach(b => b.onclick = () => setWidth(+b.dataset.w));
+// 排名模式：歌曲或專輯（各自獨立的排名）
+let mode = localStorage.getItem('kpop-mode') === 'album' ? 'album' : 'song';
+const hash = text => [...text].reduce((n, c) => Math.imul(n ^ c.codePointAt(0), 16777619) >>> 0, 2166136261).toString(16);
+function toAlbums(list) {
+  const groups = new Map();
+  for (const s of [...list].sort((a, b) => String(a.releaseDate).localeCompare(String(b.releaseDate)))) {
+    const name = (s.album || '').trim() || s.title;
+    const key = `${s.artist.trim()}|${name}`.toLowerCase();
+    if (!groups.has(key)) groups.set(key, { ...s, id: 'al-' + hash(key), title: name, album: name, names: [] });
+    groups.get(key).names.push(s.title);
+  }
+  return [...groups.values()];
+}
+function setMode(m) {
+  mode = m; limit = PAGE; localStorage.setItem('kpop-mode', m);
+  $('modeSong').setAttribute('aria-pressed', m === 'song');
+  $('modeAlbum').setAttribute('aria-pressed', m === 'album');
+  setCustom(custom);
+}
+$('modeSong').onclick = () => setMode('song');
+$('modeAlbum').onclick = () => setMode('album');
 const saveSongs = () => localStorage.setItem('kpop-songs', JSON.stringify(custom));
 const showPool = open => { document.body.classList.toggle('poolOpen', open); $('togglePool').setAttribute('aria-expanded', open); };
 $('togglePool').onclick = () => showPool(!document.body.classList.contains('poolOpen'));
@@ -95,7 +117,7 @@ $('addForm').onsubmit = async e => {
   const v = Object.fromEntries(new FormData(e.target));
   const vid = v.url.match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/)([\w-]{11})/)?.[1];
   if (!vid) return $('addMsg').textContent = '無法辨識 YouTube 連結 Not a YouTube video link.';
-  if (songs.some(s => s.youtubeId === vid)) return $('addMsg').textContent = '這首歌已經在清單中 Already added.';
+  if ([...base, ...Object.values(custom)].some(s => s.youtubeId === vid)) return $('addMsg').textContent = '這首歌已經在清單中 Already added.';
   const [gender, groupType] = v.kind.split('-');
   const id = 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
   const song = { id, title: v.title.trim(), artist: v.artist.trim(), album: v.album.trim(), gender, groupType,
@@ -171,7 +193,7 @@ document.addEventListener('dragend', async () => {
 let picking;
 function openPicker(id) {
   if (lockedByOther(id)) return toast('別人正在移動這首歌');
-  picking = id; $('pickTitle').textContent = `把「${byId[id].title}」放到`; $('picker').showModal();
+  picking = id; $('pickTitle').textContent = `把「${byId[id].title}」放到${byId[id].names ? `（收錄：${byId[id].names.join('、')}）` : ''}`; $('picker').showModal();
 }
 document.addEventListener('click', e => {
   const c = e.target.closest('.card'); if (!c || e.target.closest('a')) return;
@@ -339,7 +361,8 @@ try {
   base = await (await fetch('songs.json')).json();
   try { placements = JSON.parse(localStorage.getItem('kpop-placements')) || {}; } catch {}
   let saved = {}; try { saved = JSON.parse(localStorage.getItem('kpop-songs')) || {}; } catch {}
-  setCustom(saved);
+  custom = saved;
+  setMode(mode);
   if (location.hash) join(location.hash.slice(1));
   else $('lobby').showModal();
 } catch { toast('讀不到 songs.json，請用本機伺服器開啟（見 README）'); }

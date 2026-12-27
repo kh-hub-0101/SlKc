@@ -73,3 +73,5 @@ button,.btn{cursor:pointer}
 #poolList .card{width:auto;min-width:0}
 #artist{width:100%}
 .cols{font-size:12px;margin-bottom:6px}
+[aria-pressed="true"]{background:var(--accent);color:var(--bg);font-weight:700}
+#picker{max-width:min(360px,calc(100vw - 24px))}

@@ -36,6 +36,7 @@ function renderPool() {
   const list = songs.filter(s =>
     (!q || `${s.title} ${s.artist} ${s.album}`.toLowerCase().includes(q)) &&
     (!m || s.month === m) &&
+    (!$('artist').value || s.artist.trim() === $('artist').value) &&
     (!type || `${s.gender}-${s.groupType}`.startsWith(type + (type.includes('-') ? '' : '-'))) &&
     (!$('unranked').checked || !placements[s.id]));
   $('poolList').replaceChildren(...list.slice(0, limit).map(card));
@@ -57,8 +58,31 @@ function setCustom(data) {
   }
   songs = [...base, ...Object.values(custom)];
   byId = Object.fromEntries(songs.map(s => [s.id, s]));
+  fillArtists();
   render();
 }
+// 團體／歌手選單（依目前類型篩選產生）
+function fillArtists() {
+  const sel = $('artist'), keep = sel.value, type = $('type').value;
+  const names = [...new Set(songs.filter(s => !type || `${s.gender}-${s.groupType}`.startsWith(type + (type.includes('-') ? '' : '-')))
+    .map(s => s.artist.trim()))].sort((a, b) => a.localeCompare(b));
+  sel.replaceChildren(new Option('全部團體／歌手 All', ''), ...names.map(n => new Option(n, n)));
+  sel.value = names.includes(keep) ? keep : '';
+}
+// 可調整的側欄寬度
+function setWidth(w) {
+  w = Math.round(Math.max(290, Math.min(w, Math.max(290, innerWidth * 0.7))));
+  document.documentElement.style.setProperty('--pw', w + 'px');
+  localStorage.setItem('kpop-width', w);
+}
+setWidth(+localStorage.getItem('kpop-width') || 310);
+$('resize').onpointerdown = e => { e.preventDefault(); $('resize').setPointerCapture(e.pointerId); };
+$('resize').onpointermove = e => { if ($('resize').hasPointerCapture(e.pointerId)) setWidth(document.documentElement.clientWidth - e.clientX); };
+$('resize').onkeydown = e => {
+  const step = { ArrowLeft: 30, ArrowRight: -30 }[e.key];
+  if (step) { e.preventDefault(); setWidth($('pool').offsetWidth + step); }
+};
+document.querySelectorAll('[data-w]').forEach(b => b.onclick = () => setWidth(+b.dataset.w));
 const saveSongs = () => localStorage.setItem('kpop-songs', JSON.stringify(custom));
 const showPool = open => { document.body.classList.toggle('poolOpen', open); $('togglePool').setAttribute('aria-expanded', open); };
 $('togglePool').onclick = () => showPool(!document.body.classList.contains('poolOpen'));
@@ -307,7 +331,7 @@ for (const [t, c] of Object.entries(TIERS)) {
 }
 $('pickBtns').insertAdjacentHTML('beforeend', '<button data-t="">移回歌曲池</button><button>取消</button>');
 for (let m = 1; m <= 12; m++) $('month').add(new Option(`${m} 月`, m));
-['q', 'month', 'type', 'unranked'].forEach(id => $(id).oninput = () => { limit = PAGE; renderPool(); });
+['q', 'artist', 'month', 'type', 'unranked'].forEach(id => $(id).oninput = () => { if (id === 'type') fillArtists(); limit = PAGE; renderPool(); });
 $('more').onclick = () => { limit += PAGE; renderPool(); };
 $('nick').value = localStorage.getItem('kpop-nick') || '';
 setInterval(() => Object.keys(locks).length && !drag && render(), 10000);

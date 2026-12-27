@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2026 K-Pop 歌曲分級表</title><link rel="stylesheet" href="style.css?v=4">
+<title>2026 K-Pop 歌曲分級表</title><link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header>
@@ -18,10 +18,12 @@
 </header>
 <section id="host" hidden><h2>主持人面板 Host panel</h2><p id="hostCount"></p><ul id="hostList"></ul></section>
 <main id="tiers"></main>
+<div id="resize" role="separator" aria-orientation="vertical" aria-label="調整寬度 Resize song panel" tabindex="0"></div>
 <section id="pool" data-tier="">
   <h2>待排歌曲池 <small id="count"></small> <button id="hidePool">隱藏 Hide ✕</button></h2>
   <div class="filters">
     <input id="q" type="search" placeholder="搜尋歌名、歌手、專輯">
+    <select id="artist" aria-label="Group or artist"></select>
     <select id="month"><option value="">全部月份</option></select>
     <select id="type">
       <option value="female">女團＋女 Solo</option><option value="female-group">女團</option><option value="female-solo">女 Solo</option>
@@ -29,6 +31,7 @@
     </select>
     <label><input type="checkbox" id="unranked" checked> 只顯示未排歌曲</label>
   </div>
+  <div class="cols">每列 Per row <button data-w="310">2</button> <button data-w="430">3</button>　拖曳左邊緣調整寬度</div>
   <div id="poolList" class="list"></div>
   <button id="more">載入更多</button>
 </section>
@@ -74,6 +77,6 @@ addEventListener('error', e => {
     '<p role="alert"><b>程式無法啟動 App failed to start.</b> Check that firebase-config.js contains only <code>export const firebaseConfig = {...};</code></p>');
 }, { capture: true, once: true });
 </script>
-<script type="module" src="app.js?v=4"></script>
+<script type="module" src="app.js?v=5"></script>
 </body>
 </html>

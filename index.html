@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2026 K-Pop 歌曲分級表</title><link rel="stylesheet" href="style.css?v=8">
+<title>2026 K-Pop 歌曲分級表</title><link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <header>
@@ -69,6 +69,7 @@
   </form>
 </dialog>
 <section id="home">
+  <button id="homeTheme" aria-label="Dark or light mode">☀ / ☾</button>
   <h2>想排什麼？Pick your blocks</h2>
   <input id="blockQ" type="search" placeholder="搜尋區塊 Search blocks">
   <h3>類型 Types</h3><div id="typeBlocks" class="blocks"></div>
@@ -90,6 +91,6 @@ addEventListener('error', e => {
     '<p role="alert"><b>程式無法啟動 App failed to start.</b> Check that firebase-config.js contains only <code>export const firebaseConfig = {...};</code></p>');
 }, { capture: true, once: true });
 </script>
-<script type="module" src="app.js?v=8"></script>
+<script type="module" src="app.js?v=9"></script>
 </body>
 </html>

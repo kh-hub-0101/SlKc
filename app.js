@@ -119,7 +119,7 @@ $('home').addEventListener('click', e => {
 // 深色／淺色
 const setTheme = t => { document.documentElement.dataset.theme = t; localStorage.setItem('kpop-theme', t); };
 setTheme(localStorage.getItem('kpop-theme') || 'dark');
-$('theme').onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
+$('theme').onclick = $('homeTheme').onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
 
 // 清除排名（只清目前模式與畫面中的項目，歌曲保留）
 async function writeMany(patch) {

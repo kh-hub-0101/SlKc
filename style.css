@@ -100,3 +100,4 @@ body.poolOpen{padding-bottom:54vh}.poolOpen #resize,.cols{display:none}
 .wrap{display:grid;gap:4px;align-content:start}
 #roomBar{margin-bottom:10px}#roomBar b{font-size:18px;letter-spacing:2px}
 #ask{background:var(--card);color:var(--ink);border-radius:12px}
+#homeTheme{float:right}

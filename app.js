@@ -15,7 +15,8 @@ const ytUrl = s => s.youtubeId ? `https://www.youtube.com/watch?v=${encodeURICom
 const lockedByOther = id => locks[id] && locks[id].uid !== uid && now() - locks[id].at < LOCK_MS;
 const tierList = t => Object.entries(placements).filter(([id, p]) => p.tier === t && byId[id]).sort((a, b) => a[1].order - b[1].order);
 
-function card(s) {
+const cards = new Map(); // 沒有變化的卡片直接沿用，避免整頁圖片閃爍
+function card(s, where) {
   const p = placements[s.id], type = (s.gender === 'female' ? '女' : '男') + (s.groupType === 'group' ? '團' : ' Solo');
   const el = document.createElement('article');
   el.className = 'card' + (lockedByOther(s.id) ? ' locked' : '');
@@ -25,11 +26,14 @@ function card(s) {
   el.innerHTML = `${s.cover ? `<img src="${esc(s.cover)}" alt="" loading="lazy">` : '<div class="ph"></div>'}
     <b>${esc(s.title)}</b><span>${esc(s.artist)}</span><span>${type}${s.names ? `，${s.names.length} 首` : ''}${p ? `，${esc(p.tier)}` : ''}</span>
     <div class="acts"><button>播放</button><a href="${esc(ytUrl(s))}" target="_blank" rel="noopener">YouTube</a></div>`;
+  const key = where + s.id, old = cards.get(key);
+  if (old?.outerHTML === el.outerHTML) return old;
+  cards.set(key, el);
   return el;
 }
 
 function renderTiers() {
-  for (const t in TIERS) $('tier-' + t).replaceChildren(...tierList(t).map(([id]) => card(byId[id])));
+  for (const t in TIERS) $('tier-' + t).replaceChildren(...tierList(t).map(([id]) => card(byId[id], 't')));
 }
 function renderPool() {
   const q = $('q').value.trim().toLowerCase(), m = +$('month').value, type = $('type').value;
@@ -39,7 +43,7 @@ function renderPool() {
     (!$('artist').value || s.artist.trim() === $('artist').value) &&
     (!type || `${s.gender}-${s.groupType}`.startsWith(type + (type.includes('-') ? '' : '-'))) &&
     (!$('unranked').checked || !placements[s.id]));
-  $('poolList').replaceChildren(...list.slice(0, limit).map(card));
+  $('poolList').replaceChildren(...list.slice(0, limit).map(s => card(s, 'p')));
   if (!list.length) $('poolList').textContent = '沒有符合的歌曲，請調整篩選條件。';
   $('count').textContent = `${list.length} ${mode === 'album' ? '張專輯' : '首'}`;
   $('more').hidden = list.length <= limit;
@@ -333,9 +337,9 @@ document.addEventListener('drop', async e => {
   e.preventDefault(); z.classList.remove('over');
   const d = drag, before = e.target.closest('.card')?.dataset.id; d.dropped = true;
   if (before !== d.id) {
-    if (await d.lock) await place(d.id, z.dataset.tier, before); else toast('別人正在移動這首歌');
+    if (lockedByOther(d.id)) toast('別人正在移動這首歌'); else await place(d.id, z.dataset.tier, before);
   }
-  await d.lock; unlock(d.id);
+  if (await d.lock) unlock(d.id);
 });
 document.addEventListener('dragend', async () => {
   const d = drag; drag = null;
@@ -361,9 +365,8 @@ $('pickBtns').onclick = async e => {
   const b = e.target.closest('button'); if (!b) return;
   $('picker').close();
   if (b.dataset.t === undefined) return;
-  const id = picking;
-  if (!await lock(id)) return toast('別人正在移動這首歌');
-  await place(id, b.dataset.t); unlock(id);
+  if (lockedByOther(picking)) return toast('別人正在移動這首歌');
+  await place(picking, b.dataset.t);
 };
 
 // 播放器
@@ -387,6 +390,15 @@ async function play(s) {
   else player.loadVideoById?.(s.youtubeId);
 }
 $('close').onclick = () => { current = {}; player?.stopVideo?.(); $('player').hidden = true; document.body.classList.remove('playing'); };
+
+// 手機鎖屏或切到背景後連線常會停住，回到畫面時立即重新連線
+let hiddenAt = 0;
+const reconnect = () => { if (!room) return; fb.goOffline(db); fb.goOnline(db); };
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) hiddenAt = Date.now();
+  else if (hiddenAt && Date.now() - hiddenAt > 5000) reconnect();
+});
+addEventListener('online', reconnect);
 
 // 房間同步
 async function initFirebase() {
@@ -449,14 +461,20 @@ async function join(code, creating) {
     if (creating) localStorage.setItem('kpop-host-' + code, '1');
     await within(fb.set(fb.ref(db, `rooms/${code}/presence/${uid}`), me(code)));
     await within(fb.get(fb.ref(db, `rooms/${code}/placements`)));
-    if (creating && !blocks.length) blocks = ['y:' + defYear()];
+    const carried = creating && carry ? { songs: custom, placements } : null;
+    if (creating && !blocks.length && !carried) blocks = ['y:' + defYear()];
     if (creating) await within(fb.set(fb.ref(db, `rooms/${code}/setup`), JSON.stringify(blocks)));
     step('room', 'ok');
     unsubs.forEach(f => f()); unsubs = [];
     if (room && room !== code) fb.remove(path('presence/' + uid));
     room = code; $('roomId').value = code; placements = {}; locks = {}; undos.length = 0; $('undo').disabled = true; if (!creating) blocks = []; setCustom({});
+    carry = false;
+    if (carried) try {
+      await within(fb.update(path('songs'), carried.songs));
+      await within(fb.update(path('placements'), carried.placements));
+    } catch { toast('備份未能放入房間，請在房間內再匯入一次 Import again inside the room'); }
     history.replaceState(null, '', '#' + code); localStorage.setItem('kpop-nick', $('nick').value);
-    const watch = (p, fn) => unsubs.push(fb.onValue(path(p), s => fn(s.val() || {}), e => say(explain(e))));
+    const watch = (p, fn) => unsubs.push(fb.onValue(path(p), s => fn(s.val() || {}), e => { say(explain(e)); toast('同步失敗 Sync failed: ' + explain(e)); }));
     watch('setup', v => { try { blocks = typeof v === 'string' ? JSON.parse(v) : []; } catch { blocks = []; } setCustom(custom); });
     watch('songs', setCustom);
     watch('placements', v => { placements = v; render(); });
@@ -490,27 +508,35 @@ $('nick').onchange = () => { localStorage.setItem('kpop-nick', $('nick').value);
 // 備份
 $('export').onclick = () => {
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([JSON.stringify({ version: 1, room, songs: custom, placements }, null, 2)], { type: 'application/json' }));
+  a.href = URL.createObjectURL(new Blob([JSON.stringify({ version: 2, room, mode, blocks, songs: custom, placements }, null, 2)], { type: 'application/json' }));
   a.download = `kpop-tier-${room || 'local'}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 };
-$('import').onchange = async e => {
+let carry = false; // 從備份匯入後建立房間時，一併帶入
+async function importBackup(e) {
   try {
-    const file = JSON.parse(await e.target.files[0].text());
-    const data = file.placements;
-    const clean = Object.fromEntries(Object.entries(data).filter(([id, p]) => /^[\w-]+$/.test(id) && p.tier in TIERS && Number.isFinite(p.order))
+    const picked = e.target.files[0]; if (!picked) return;
+    const file = JSON.parse(await picked.text());
+    const clean = Object.fromEntries(Object.entries(file.placements).filter(([id, p]) => /^[\w-]+$/.test(id) && p.tier in TIERS && Number.isFinite(p.order))
       .map(([id, p]) => [id, { tier: p.tier, order: p.order, updatedBy: String(p.updatedBy || '匯入').slice(0, 16) }]));
-    if (!confirm('匯入會取代目前的排榜，要繼續嗎？')) return;
-    const added = { ...custom, ...file.songs };
-    if (room) { if (file.songs) await fb.update(path('songs'), file.songs); }
-    else { setCustom(added); saveSongs(); }
+    if ((room || Object.keys(placements).length) && !confirm('匯入會取代目前的排榜，要繼續嗎？Replace the current ranking?')) return;
+    const songData = file.songs || {}, ids = Object.keys(clean);
+    // 舊備份沒有記錄區塊與模式：顯示全部歌曲，並由項目代號判斷模式
+    const saved = Array.isArray(file.blocks) ? file.blocks.filter(k => typeof k === 'string' && /^[aty]:/.test(k)) : [];
+    const savedMode = file.mode || (ids.length && ids.every(id => id.startsWith('al-')) ? 'album' : 'song');
     if (room) {
-      const patch = { ...Object.fromEntries(Object.keys(placements).map(k => [k, null])), ...clean };
-      await fb.update(path('placements'), patch);
-    } else { placements = clean; saveLocal(); render(); }
-    toast('匯入完成');
-  } catch { toast('匯入失敗：檔案格式錯誤，或有歌曲正被移動'); }
+      if (Object.keys(songData).length) await fb.update(path('songs'), songData);
+      await fb.update(path('placements'), { ...Object.fromEntries(Object.keys(placements).map(k => [k, null])), ...clean });
+      await fb.set(path('setup'), JSON.stringify(saved));
+      blocks = saved; setMode(savedMode);
+    } else {
+      blocks = saved; setCustom({ ...custom, ...songData }); saveSongs();
+      placements = clean; saveLocal(); setMode(savedMode); carry = true;
+    }
+    showHome(false); toast(`匯入完成 Imported ${ids.length}`);
+  } catch { toast('匯入失敗：檔案格式錯誤，或有歌曲正被移動 Import failed'); }
   finally { e.target.value = ''; }
-};
+}
+$('import').onchange = $('importHome').onchange = importBackup;
 
 // 啟動
 for (const [t, c] of Object.entries(TIERS)) {

@@ -74,7 +74,7 @@
   <input id="blockQ" type="search" placeholder="搜尋區塊 Search blocks">
   <h3>類型 Types</h3><div id="typeBlocks" class="blocks"></div>
   <h3>團體／歌手 Groups and artists</h3><div id="artistBlocks" class="blocks"></div>
-  <footer><span id="picked"></span><button id="apply">套用 Apply</button><button id="create">建立房間 Create room</button><button id="joinHome">加入房間 Join</button></footer>
+  <footer><span id="picked"></span><button id="apply">套用 Apply</button><button id="create">建立房間 Create room</button><button id="joinHome">加入房間 Join</button><label class="btn">匯入備份 Import backup<input type="file" id="importHome" accept=".json" hidden></label></footer>
 </section>
 <dialog id="rank"><h2>排名 Ranking</h2><ol id="rankList"></ol><button id="copyRank">複製文字 Copy</button> <form method="dialog"><button>關閉 Close</button></form></dialog>
 <dialog id="ask"><form method="dialog"><p>你的暱稱 Your nickname</p><input id="askName" maxlength="16" autofocus> <button>進入 Enter</button></form></dialog>
@@ -91,6 +91,6 @@ addEventListener('error', e => {
     '<p role="alert"><b>程式無法啟動 App failed to start.</b> Check that firebase-config.js contains only <code>export const firebaseConfig = {...};</code></p>');
 }, { capture: true, once: true });
 </script>
-<script type="module" src="app.js?v=9"></script>
+<script type="module" src="app.js?v=10"></script>
 </body>
 </html>

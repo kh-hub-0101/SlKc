@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2026 K-Pop 歌曲分級表</title><link rel="stylesheet" href="style.css?v=6">
+<title>2026 K-Pop 歌曲分級表</title><link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <header>
@@ -13,7 +13,10 @@
     <span role="group" aria-label="Ranking mode"><button id="modeSong">按歌曲 Songs</button><button id="modeAlbum">按專輯 Albums</button></span><button id="openAdd">＋ 新增歌曲 Add song</button><button id="togglePool" aria-controls="pool">歌曲池 Songs</button><button id="openLobby">房間 Room</button>
   </div>
   <div class="room">
-    <button id="export">匯出備份 Export</button><label class="btn">匯入備份 Import<input type="file" id="import" accept=".json" hidden></label>
+    <button id="openHome">⌂ 首頁 Home</button><button id="undo" disabled>↶ 復原 Undo</button><button id="openRank">🏆 排名 Ranking</button>
+    <details id="menu"><summary class="btn">⚙ 設定</summary><div>
+      <button id="export">匯出備份 Export</button><label class="btn">匯入備份 Import<input type="file" id="import" accept=".json" hidden></label><button id="image">儲存圖片 Save image</button>
+    </div></details>
   </div>
 </header>
 <section id="host" hidden><h2>主持人面板 Host panel</h2><p id="hostCount"></p><ul id="hostList"></ul></section>
@@ -27,7 +30,7 @@
     <select id="month"><option value="">全部月份</option></select>
     <select id="type">
       <option value="female">女團＋女 Solo</option><option value="female-group">女團</option><option value="female-solo">女 Solo</option>
-      <option value="male-group">男團</option><option value="male-solo">男 Solo</option><option value="">全部</option>
+      <option value="male-group">男團</option><option value="male-solo">男 Solo</option><option value="" selected>全部</option>
     </select>
     <label><input type="checkbox" id="unranked" checked> 只顯示未排歌曲</label>
   </div>
@@ -64,7 +67,15 @@
     <button>新增 Add</button> <button type="button" id="cancelAdd">取消 Cancel</button>
   </form>
 </dialog>
-<dialog id="picker"><p id="pickTitle"></p><div id="pickBtns"></div></dialog>
+<section id="home">
+  <h2>想排什麼？Pick your blocks</h2>
+  <input id="blockQ" type="search" placeholder="搜尋區塊 Search blocks">
+  <h3>類型 Types</h3><div id="typeBlocks" class="blocks"></div>
+  <h3>團體／歌手 Groups and artists</h3><div id="artistBlocks" class="blocks"></div>
+  <footer><span id="picked"></span><button id="apply">套用 Apply</button><button id="create">建立房間 Create room</button><button id="joinHome">加入房間 Join</button></footer>
+</section>
+<dialog id="rank"><h2>排名 Ranking</h2><ol id="rankList"></ol><button id="copyRank">複製文字 Copy</button> <form method="dialog"><button>關閉 Close</button></form></dialog>
+<dialog id="picker"><p id="pickTitle"></p><p id="pickInfo"></p><div id="pickEdit"><button id="editSong">✎ 編輯 Edit</button> <button id="delSong">🗑 刪除 Delete</button></div><div id="pickBtns"></div></dialog>
 <aside id="player" hidden>
   <div class="bar"><span id="now"></span><a id="ytLink" target="_blank" rel="noopener">開 YouTube</a><button id="close" aria-label="關閉播放器">✕</button></div>
   <div id="yt"></div>
@@ -77,6 +88,6 @@ addEventListener('error', e => {
     '<p role="alert"><b>程式無法啟動 App failed to start.</b> Check that firebase-config.js contains only <code>export const firebaseConfig = {...};</code></p>');
 }, { capture: true, once: true });
 </script>
-<script type="module" src="app.js?v=6"></script>
+<script type="module" src="app.js?v=7"></script>
 </body>
 </html>

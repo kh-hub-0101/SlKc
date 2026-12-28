@@ -21,6 +21,7 @@
             ".validate": "newData.hasChildren(['title','artist','youtubeId']) && newData.child('title').val().length <= 80 && newData.child('artist').val().length <= 60"
           }
         },
+        "setup": { ".write": "auth != null", ".validate": "newData.isString() && newData.val().length < 4000" },
         "presence": { "$uid": { ".write": "auth != null && auth.uid === $uid" } }
       }
     }

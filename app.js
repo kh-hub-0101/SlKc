@@ -47,20 +47,119 @@ function renderPool() {
 const render = () => { renderTiers(); renderPool(); };
 
 // 使用者新增的歌曲（雲端資料一律檢查後才使用）
+let blocks = [], editing = null;
+const undos = [], TYPES = { 'female-group': '女團 Female group', 'female-solo': '女 Solo', 'male-group': '男團 Male group', 'male-solo': '男 Solo' };
+const allSongs = () => Object.values(Object.fromEntries([...base, ...Object.values(custom)].map(s => [s.id, s]))).filter(s => !s.hidden);
+const typeKey = s => `t:${s.gender}-${s.groupType}`, artistKey = s => 'a:' + s.artist.trim().toLowerCase();
+const inBlocks = s => !blocks.length || blocks.includes(typeKey(s)) || blocks.includes(artistKey(s));
+const blockName = k => k[0] === 't' ? TYPES[k.slice(2)] : allSongs().find(s => artistKey(s) === k)?.artist || k.slice(2);
+const title = () => document.querySelector('h1').textContent = blocks.length ? blocks.map(blockName).join(' + ') : '2026 K-Pop 分級表';
+function drawHome() {
+  const all = allSongs(), q = $('blockQ').value.trim().toLowerCase();
+  const tile = (key, list) => {
+    const newest = [...list].sort((a, b) => String(b.releaseDate).localeCompare(String(a.releaseDate))).find(s => s.cover);
+    const on = blocks.includes(key), inc = !on && key[0] === 'a' && list.every(s => blocks.includes(typeKey(s)));
+    const b = document.createElement('button');
+    b.className = 'block'; b.dataset.key = key; b.setAttribute('aria-pressed', on);
+    b.innerHTML = `${newest ? `<img src="${esc(newest.cover)}" alt="" loading="lazy">` : '<div class="ph"></div>'}<b>${esc(blockName(key))}</b><small>${list.length} 首${inc ? '・已包含 included' : ''}</small>`;
+    b.hidden = !blockName(key).toLowerCase().includes(q);
+    return b;
+  };
+  $('typeBlocks').replaceChildren(...Object.keys(TYPES).map(t => tile('t:' + t, all.filter(s => typeKey(s) === 't:' + t))));
+  $('artistBlocks').replaceChildren(...[...new Set(all.map(artistKey))].sort().map(k => tile(k, all.filter(s => artistKey(s) === k))));
+  $('picked').textContent = `${blocks.length ? blocks.map(blockName).join(' + ') : '全部歌曲 All'}（${all.filter(inBlocks).length} 首）`;
+}
+const showHome = open => $('home').hidden = !open;
+$('openHome').onclick = () => showHome(true);
+$('blockQ').oninput = drawHome;
+$('home').addEventListener('click', e => {
+  const k = e.target.closest('.block')?.dataset.key; if (!k) return;
+  blocks = blocks.includes(k) ? blocks.filter(x => x !== k) : [...blocks, k];
+  setCustom(custom);
+});
+$('apply').onclick = async () => {
+  if (room) try { await fb.set(path('setup'), JSON.stringify(blocks)); } catch { return toast('請發布新的資料庫規則 Publish the new rules'); }
+  showHome(false);
+};
+$('create').onclick = () => { showHome(false); join(newCode(), true); };
+$('joinHome').onclick = () => { showHome(false); $('lobby').showModal(); };
+
+// 復原、編輯、刪除
+function remember(fn) { undos.push({ room, fn }); $('undo').disabled = false; }
+$('undo').onclick = async () => {
+  const u = undos.pop(); $('undo').disabled = !undos.length;
+  if (u && u.room === room) try { await u.fn(); } catch { toast('無法復原 Could not undo'); }
+};
+async function writePlace(id, value) {
+  if (room) return fb.set(path('placements/' + id), value);
+  value ? placements[id] = value : delete placements[id];
+  saveLocal(); render();
+}
+async function writeSong(id, value) {
+  if (room) return fb.set(path('songs/' + id), value);
+  value ? custom[id] = value : delete custom[id];
+  setCustom(custom); saveSongs();
+}
+async function changeSong(id, value) {
+  const prev = custom[id] || null;
+  await writeSong(id, value); remember(() => writeSong(id, prev));
+}
+$('editSong').onclick = () => {
+  const s = byId[picking], f = $('addForm').elements;
+  editing = s.id; $('picker').close(); $('addMsg').textContent = '編輯中 Editing: ' + s.title;
+  f.title.value = s.title; f.artist.value = s.artist; f.album.value = s.album || ''; f.date.value = s.releaseDate;
+  f.kind.value = `${s.gender}-${s.groupType}`; f.url.value = s.youtubeId ? ytUrl(s) : ''; $('add').showModal();
+};
+$('delSong').onclick = async () => {
+  const s = byId[picking]; $('picker').close();
+  if (confirm(`刪除 Delete「${s.title}」?`)) try { await changeSong(s.id, { ...s, hidden: true }); } catch { toast('刪除失敗 Delete failed'); }
+};
+
+// 排名模式：依等級與列內順序編號
+const ranked = () => Object.keys(TIERS).flatMap(t => tierList(t).map(([id]) => ({ ...byId[id], tier: t })));
+$('openRank').onclick = () => {
+  $('rankList').replaceChildren(...ranked().map(s => Object.assign(document.createElement('li'), { textContent: `[${s.tier}] ${s.title}／${s.artist}` })));
+  $('rank').showModal();
+};
+$('copyRank').onclick = () => navigator.clipboard.writeText(ranked().map((s, i) => `${i + 1}. [${s.tier}] ${s.title} - ${s.artist}`).join('\n')).then(() => toast('已複製 Copied'));
+
+// 儲存分級表圖片（封面載入失敗時用色塊代替）
+const loadImg = src => new Promise(ok => { if (!src) return ok(null); const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
+$('image').onclick = async () => {
+  const rows = Object.keys(TIERS).map(t => [t, tierList(t).map(([id]) => byId[id])]);
+  const c = document.createElement('canvas'), x = c.getContext('2d'), H = l => Math.max(1, Math.ceil(l.length / 6)) * 130;
+  c.width = 1100; c.height = 60 + rows.reduce((n, [, l]) => n + H(l) + 4, 0);
+  x.fillStyle = '#0e0a1f'; x.fillRect(0, 0, c.width, c.height);
+  x.fillStyle = '#fff'; x.font = 'bold 28px sans-serif'; x.fillText(document.querySelector('h1').textContent, 12, 40, 1070);
+  let y = 60;
+  for (const [t, list] of rows) {
+    x.fillStyle = TIERS[t]; x.fillRect(0, y, 100, H(list));
+    x.fillStyle = '#111'; x.font = 'bold 32px sans-serif'; x.fillText(t, 20, y + H(list) / 2 + 10);
+    const imgs = await Promise.all(list.map(s => loadImg(s.cover)));
+    list.forEach((s, i) => {
+      const px = 108 + (i % 6) * 165, py = y + Math.floor(i / 6) * 130 + 6;
+      if (imgs[i]) x.drawImage(imgs[i], 0, 45, 480, 270, px, py, 156, 88); else { x.fillStyle = '#8f7bff'; x.fillRect(px, py, 156, 88); }
+      x.fillStyle = '#fff'; x.font = '14px sans-serif'; x.fillText(s.title, px, py + 104, 156); x.fillText(s.artist, px, py + 120, 156);
+    });
+    y += H(list) + 4;
+  }
+  c.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'tier-list.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); });
+};
+
 function setCustom(data) {
   custom = {};
   for (const [id, s] of Object.entries(data || {})) {
-    if (!/^u[a-z0-9]+$/.test(id) || !/^[\w-]{11}$/.test(s?.youtubeId) || !s.title || !s.artist) continue;
-    custom[id] = { id, title: String(s.title), artist: String(s.artist), album: String(s.album || ''),
+    const vid = String(s?.youtubeId || '');
+    if (!/^[\w-]+$/.test(id) || !/^([\w-]{11})?$/.test(vid) || !s?.title || !s.artist) continue;
+    custom[id] = { id, title: String(s.title), artist: String(s.artist), album: String(s.album || ''), hidden: !!s.hidden,
       gender: s.gender === 'male' ? 'male' : 'female', groupType: s.groupType === 'solo' ? 'solo' : 'group',
-      releaseDate: String(s.releaseDate), month: Number(s.month), youtubeId: s.youtubeId,
-      youtubeUrl: `https://www.youtube.com/watch?v=${s.youtubeId}`, cover: `https://i.ytimg.com/vi/${s.youtubeId}/hqdefault.jpg` };
+      releaseDate: String(s.releaseDate || ''), month: Number(s.month) || 0, youtubeId: vid,
+      cover: vid ? `https://i.ytimg.com/vi/${vid}/hqdefault.jpg` : '' };
   }
-  songs = [...base, ...Object.values(custom)];
+  songs = allSongs().filter(inBlocks);
   if (mode === 'album') songs = toAlbums(songs);
   byId = Object.fromEntries(songs.map(s => [s.id, s]));
-  fillArtists();
-  render();
+  fillArtists(); render(); drawHome(); title();
 }
 // 團體／歌手選單（依目前類型篩選產生）
 function fillArtists() {
@@ -110,24 +209,21 @@ const showPool = open => { document.body.classList.toggle('poolOpen', open); $('
 $('togglePool').onclick = () => showPool(!document.body.classList.contains('poolOpen'));
 $('hidePool').onclick = () => showPool(false);
 showPool(innerWidth > 700);
-$('openAdd').onclick = () => { $('addMsg').textContent = ''; $('add').showModal(); };
+$('openAdd').onclick = () => { editing = null; $('addForm').reset(); $('addMsg').textContent = ''; $('add').showModal(); };
 $('cancelAdd').onclick = () => $('add').close();
 $('addForm').onsubmit = async e => {
   e.preventDefault();
   const v = Object.fromEntries(new FormData(e.target));
   const vid = v.url.match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/)([\w-]{11})/)?.[1];
   if (!vid) return $('addMsg').textContent = '無法辨識 YouTube 連結 Not a YouTube video link.';
-  if ([...base, ...Object.values(custom)].some(s => s.youtubeId === vid)) return $('addMsg').textContent = '這首歌已經在清單中 Already added.';
+  if (allSongs().some(s => s.youtubeId === vid && s.id !== editing)) return $('addMsg').textContent = '這首歌已經在清單中 Already added.';
   const [gender, groupType] = v.kind.split('-');
-  const id = 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-  const song = { id, title: v.title.trim(), artist: v.artist.trim(), album: v.album.trim(), gender, groupType,
-    releaseDate: v.date, month: Number(v.date.slice(5, 7)), youtubeId: vid };
+  const id = editing || 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
   try {
-    if (room) await fb.set(path('songs/' + id), song);
-    else { setCustom({ ...custom, [id]: song }); saveSongs(); }
-    e.target.reset(); $('add').close(); showPool(true);
-    toast(gender === 'male' ? '已新增；請切換類型篩選查看 Added. Change the type filter to see it.' : '已新增 Added');
-  } catch { $('addMsg').textContent = '新增失敗：請先發布新的資料庫規則 Publish the new database rules.'; }
+    await changeSong(id, { id, title: v.title.trim(), artist: v.artist.trim(), album: v.album.trim(), gender, groupType,
+      releaseDate: v.date, month: Number(v.date.slice(5, 7)), youtubeId: vid });
+    e.target.reset(); $('add').close(); toast('已儲存 Saved');
+  } catch { $('addMsg').textContent = '儲存失敗 Save failed. Check the database rules.'; }
 };
 
 // 鎖定：用 transaction 搶鎖，逾時 30 秒視為失效
@@ -152,12 +248,9 @@ async function place(id, tier, beforeId) {
     const order = a == null ? (b == null ? 1000 : b - 1000) : (b == null ? a + 1000 : (a + b) / 2);
     value = { tier, order, updatedBy: $('nick').value || '匿名' };
   }
-  if (room) {
-    try { await fb.set(path('placements/' + id), value); } catch { toast('寫入失敗，這首歌可能正被別人移動'); }
-  } else {
-    value ? placements[id] = value : delete placements[id];
-    saveLocal(); render();
-  }
+  const prev = placements[id] || null;
+  try { await writePlace(id, value); remember(() => writePlace(id, prev)); }
+  catch { toast('寫入失敗，這首歌可能正被別人移動'); }
 }
 const saveLocal = () => localStorage.setItem('kpop-placements', JSON.stringify(placements));
 
@@ -193,7 +286,10 @@ document.addEventListener('dragend', async () => {
 let picking;
 function openPicker(id) {
   if (lockedByOther(id)) return toast('別人正在移動這首歌');
-  picking = id; $('pickTitle').textContent = `把「${byId[id].title}」放到${byId[id].names ? `（收錄：${byId[id].names.join('、')}）` : ''}`; $('picker').showModal();
+  picking = id; $('pickTitle').textContent = `把「${byId[id].title}」放到${byId[id].names ? `（收錄：${byId[id].names.join('、')}）` : ''}`; const x = byId[id];
+  $('pickInfo').textContent = [x.artist, x.album, x.releaseDate].filter(Boolean).join('・');
+  $('pickEdit').hidden = mode === 'album';
+  $('picker').showModal();
 }
 document.addEventListener('click', e => {
   const c = e.target.closest('.card'); if (!c || e.target.closest('a')) return;
@@ -292,12 +388,14 @@ async function join(code, creating) {
     if (creating) localStorage.setItem('kpop-host-' + code, '1');
     await within(fb.set(fb.ref(db, `rooms/${code}/presence/${uid}`), me(code)));
     await within(fb.get(fb.ref(db, `rooms/${code}/placements`)));
+    if (creating && blocks.length) await within(fb.set(fb.ref(db, `rooms/${code}/setup`), JSON.stringify(blocks)));
     step('room', 'ok');
     unsubs.forEach(f => f()); unsubs = [];
     if (room && room !== code) fb.remove(path('presence/' + uid));
-    room = code; $('roomId').value = code; placements = {}; locks = {}; setCustom({});
+    room = code; $('roomId').value = code; placements = {}; locks = {}; undos.length = 0; $('undo').disabled = true; if (!creating) blocks = []; setCustom({});
     history.replaceState(null, '', '#' + code); localStorage.setItem('kpop-nick', $('nick').value);
     const watch = (p, fn) => unsubs.push(fb.onValue(path(p), s => fn(s.val() || {}), e => say(explain(e))));
+    watch('setup', v => { try { blocks = typeof v === 'string' ? JSON.parse(v) : []; } catch { blocks = []; } setCustom(custom); });
     watch('songs', setCustom);
     watch('placements', v => { placements = v; render(); });
     watch('locks', v => { locks = v; render(); });
@@ -363,6 +461,7 @@ try {
   let saved = {}; try { saved = JSON.parse(localStorage.getItem('kpop-songs')) || {}; } catch {}
   custom = saved;
   setMode(mode);
+  if (location.hash) showHome(false);
   if (location.hash) join(location.hash.slice(1));
-  else $('lobby').showModal();
+  else showHome(true);
 } catch { toast('讀不到 songs.json，請用本機伺服器開啟（見 README）'); }

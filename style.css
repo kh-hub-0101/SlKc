@@ -75,3 +75,22 @@ button,.btn{cursor:pointer}
 .cols{font-size:12px;margin-bottom:6px}
 [aria-pressed="true"]{background:var(--accent);color:var(--bg);font-weight:700}
 #picker{max-width:min(360px,calc(100vw - 24px))}
+
+/* 舞台深色主題 */
+:root{color-scheme:dark;--bg:#0d0920;--card:#1d1640;--ink:#f4f1ff;--line:#41347a;--accent:#c58bff}
+body{background:radial-gradient(ellipse at top,#35206b,var(--bg) 60%) fixed}
+[hidden]{display:none!important}
+.room summary{list-style:none}#menu{position:relative}#menu div{position:absolute;z-index:7;display:grid;gap:4px;width:200px;padding:8px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+.row .card{width:132px}
+@media(hover:hover){.card span,.card .acts{display:none!important}.card:hover span,.card:focus-within span{display:block!important}.card:hover .acts,.card:focus-within .acts{display:flex!important}}
+#home{position:fixed;inset:0;z-index:8;overflow:auto;padding:16px 16px 0;background:var(--bg)}
+#home footer{position:sticky;bottom:0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 0;background:var(--bg)}
+.blocks{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.block{display:grid;text-align:left;padding:6px;border-radius:12px}.block img,.block .ph{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.block[aria-pressed="true"]{outline:3px solid var(--accent)}
+#rank,#add{color:var(--ink);background:var(--card);border-radius:12px}#rank{width:420px;max-width:calc(100vw - 24px)}
+/* 手機：歌曲池改為底部面板 */
+@media(max-width:700px){
+#pool{top:auto;left:0;width:auto;max-width:none;height:52vh;border-left:0;border-top:3px solid var(--accent);border-radius:14px 14px 0 0}
+body.poolOpen{padding-bottom:54vh}.poolOpen #resize,.cols{display:none}
+.row .card{width:104px}}

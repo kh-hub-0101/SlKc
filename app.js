@@ -225,6 +225,7 @@ function setCustom(data) {
   if (mode === 'album') songs = toAlbums(songs);
   byId = Object.fromEntries(songs.map(s => [s.id, s]));
   fillArtists(); render(); drawHome(); title();
+  if (!room) localStorage.setItem('kpop-blocks', JSON.stringify(blocks));
 }
 // 團體／歌手選單（依目前類型篩選產生）
 function fillArtists() {
@@ -412,7 +413,7 @@ async function initFirebase() {
 }
 const step = (id, state) => $('s-' + id).className = state;
 const say = m => $('lobbyMsg').textContent = m;
-const within = p => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error('timeout')), 8000))]);
+const within = p => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error('timeout')), 20000))]);
 const myName = () => $('nick').value.trim() || '匿名';
 const me = (code = room) => ({ name: myName(), host: localStorage.getItem('kpop-host-' + code) === '1' });
 function newCode() {
@@ -506,9 +507,16 @@ $('copyCode').onclick = () => copy($('code').textContent);
 $('nick').onchange = () => { localStorage.setItem('kpop-nick', $('nick').value); if (room) fb.set(path('presence/' + uid), me()); };
 
 // 備份
+const getView = () => ({ q: $('q').value, type: $('type').value, artist: $('artist').value, month: $('month').value, unranked: $('unranked').checked });
+function setView(v) {
+  if (!v) return;
+  $('q').value = String(v.q || ''); $('type').value = String(v.type || ''); fillArtists();
+  $('artist').value = String(v.artist || ''); $('month').value = String(v.month || '');
+  $('unranked').checked = v.unranked !== false; limit = PAGE; renderPool();
+}
 $('export').onclick = () => {
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([JSON.stringify({ version: 2, room, mode, blocks, songs: custom, placements }, null, 2)], { type: 'application/json' }));
+  a.href = URL.createObjectURL(new Blob([JSON.stringify({ version: 2, room, mode, blocks, view: getView(), songs: custom, placements }, null, 2)], { type: 'application/json' }));
   a.download = `kpop-tier-${room || 'local'}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 };
 let carry = false; // 從備份匯入後建立房間時，一併帶入
@@ -532,7 +540,8 @@ async function importBackup(e) {
       blocks = saved; setCustom({ ...custom, ...songData }); saveSongs();
       placements = clean; saveLocal(); setMode(savedMode); carry = true;
     }
-    showHome(false); toast(`匯入完成 Imported ${ids.length}`);
+    setView(file.view);
+    showHome(false); scrollTo(0, 0); toast(`匯入完成 Imported ${ids.length}`);
   } catch { toast('匯入失敗：檔案格式錯誤，或有歌曲正被移動 Import failed'); }
   finally { e.target.value = ''; }
 }
@@ -554,6 +563,7 @@ try {
   try { placements = JSON.parse(localStorage.getItem('kpop-placements')) || {}; } catch {}
   let saved = {}; try { saved = JSON.parse(localStorage.getItem('kpop-songs')) || {}; } catch {}
   custom = saved;
+  try { blocks = JSON.parse(localStorage.getItem('kpop-blocks')) || []; } catch {}
   setMode(mode);
   if (location.hash) showHome(false);
   if (location.hash) {

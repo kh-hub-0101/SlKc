@@ -312,19 +312,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=FzVR_fymZw4"
   },
   {
-    "id": "blackpink-whistle-2",
-    "title": "Whistle (Acoustic Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Square Two",
-    "releaseDate": "2016-11-01",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/9iHn_roIApY/hqdefault.jpg",
-    "youtubeId": "9iHn_roIApY",
-    "youtubeUrl": "https://www.youtube.com/watch?v=9iHn_roIApY"
-  },
-  {
     "id": "twice-ice-cream",
     "title": "Ice Cream",
     "artist": "TWICE",
@@ -440,84 +427,6 @@
     "cover": "https://i.ytimg.com/vi/Amq-qlqbjYA/hqdefault.jpg",
     "youtubeId": "Amq-qlqbjYA",
     "youtubeUrl": "https://www.youtube.com/watch?v=Amq-qlqbjYA"
-  },
-  {
-    "id": "blackpink-as-if-it-s-your-last-2",
-    "title": "As If It's Your Last (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Blackpink",
-    "releaseDate": "2017-08-30",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/bUlnjJSeeTQ/hqdefault.jpg",
-    "youtubeId": "bUlnjJSeeTQ",
-    "youtubeUrl": "https://www.youtube.com/watch?v=bUlnjJSeeTQ"
-  },
-  {
-    "id": "blackpink-boombayah-2",
-    "title": "Boombayah (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Blackpink",
-    "releaseDate": "2017-08-30",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/YUF8CdLN8Kw/hqdefault.jpg",
-    "youtubeId": "YUF8CdLN8Kw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=YUF8CdLN8Kw"
-  },
-  {
-    "id": "blackpink-playing-with-fire-2",
-    "title": "Playing with Fire (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Blackpink",
-    "releaseDate": "2017-08-30",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/icBl18twXVw/hqdefault.jpg",
-    "youtubeId": "icBl18twXVw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=icBl18twXVw"
-  },
-  {
-    "id": "blackpink-stay-2",
-    "title": "Stay (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Blackpink",
-    "releaseDate": "2017-08-30",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/-FRvny4G_Dk/hqdefault.jpg",
-    "youtubeId": "-FRvny4G_Dk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=-FRvny4G_Dk"
-  },
-  {
-    "id": "blackpink-whistle-3",
-    "title": "Whistle (Acoustic Version) (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Blackpink",
-    "releaseDate": "2017-08-30",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/9iHn_roIApY/hqdefault.jpg",
-    "youtubeId": "9iHn_roIApY",
-    "youtubeUrl": "https://www.youtube.com/watch?v=9iHn_roIApY"
-  },
-  {
-    "id": "blackpink-whistle-4",
-    "title": "Whistle (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Blackpink",
-    "releaseDate": "2017-08-30",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/mmKZAbr9L-o/hqdefault.jpg",
-    "youtubeId": "mmKZAbr9L-o",
-    "youtubeUrl": "https://www.youtube.com/watch?v=mmKZAbr9L-o"
   },
   {
     "id": "twice-luv-me",
@@ -1001,19 +910,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=OKNXn2qCEws"
   },
   {
-    "id": "blackpink-ddu-du-ddu-du-2",
-    "title": "Ddu-Du Ddu-Du (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Ddu-Du Ddu-Du",
-    "releaseDate": "2018-08-22",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/H7D8USG9pE4/hqdefault.jpg",
-    "youtubeId": "H7D8USG9pE4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=H7D8USG9pE4"
-  },
-  {
     "id": "twice-bdz",
     "title": "BDZ",
     "artist": "TWICE",
@@ -1352,19 +1248,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=v8zTRXCgF1Y"
   },
   {
-    "id": "blackpink-ddu-du-ddu-du-3",
-    "title": "Ddu-Du Ddu-Du (Remix)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Kill This Love",
-    "releaseDate": "2019-04-05",
-    "month": 4,
-    "cover": "https://i.ytimg.com/vi/IHNzOHi8sJs/hqdefault.jpg",
-    "youtubeId": "IHNzOHi8sJs",
-    "youtubeUrl": "https://www.youtube.com/watch?v=IHNzOHi8sJs"
-  },
-  {
     "id": "blackpink-don-t-know-what-to-do",
     "title": "Don't Know What to Do",
     "artist": "BLACKPINK",
@@ -1534,19 +1417,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=4aaml8qpQHg"
   },
   {
-    "id": "itzy-dalla-dalla-2",
-    "title": "Dalla Dalla (DallasK Remix)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "It'z Icy",
-    "releaseDate": "2019-07-29",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/fw8l3YUpae8/hqdefault.jpg",
-    "youtubeId": "fw8l3YUpae8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=fw8l3YUpae8"
-  },
-  {
     "id": "itzy-icy",
     "title": "Icy",
     "artist": "ITZY",
@@ -1573,19 +1443,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=fNc43M1_TPU"
   },
   {
-    "id": "itzy-want-it-2",
-    "title": "Want It? (Imad Royal Remix)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "It'z Icy",
-    "releaseDate": "2019-07-29",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/SFP8S-LDlsA/hqdefault.jpg",
-    "youtubeId": "SFP8S-LDlsA",
-    "youtubeUrl": "https://www.youtube.com/watch?v=SFP8S-LDlsA"
-  },
-  {
     "id": "i-dle-for-you",
     "title": "For You",
     "artist": "i-dle",
@@ -1599,32 +1456,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=ECNNYh57CH4"
   },
   {
-    "id": "i-dle-hann-2",
-    "title": "HANN (Alone) (Japanese Ver.)",
-    "artist": "i-dle",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Latata",
-    "releaseDate": "2019-07-31",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/OKNXn2qCEws/hqdefault.jpg",
-    "youtubeId": "OKNXn2qCEws",
-    "youtubeUrl": "https://www.youtube.com/watch?v=OKNXn2qCEws"
-  },
-  {
-    "id": "i-dle-latata-2",
-    "title": "LATATA (Japanese Ver.)",
-    "artist": "i-dle",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Latata",
-    "releaseDate": "2019-07-31",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/ypNJMDlJvY4/hqdefault.jpg",
-    "youtubeId": "ypNJMDlJvY4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=ypNJMDlJvY4"
-  },
-  {
     "id": "i-dle-light-my-fire",
     "title": "Light My Fire",
     "artist": "i-dle",
@@ -1636,19 +1467,6 @@
     "cover": "https://i.ytimg.com/vi/qH_BFCZhiVI/hqdefault.jpg",
     "youtubeId": "qH_BFCZhiVI",
     "youtubeUrl": "https://www.youtube.com/watch?v=qH_BFCZhiVI"
-  },
-  {
-    "id": "i-dle-maze-2",
-    "title": "Maze (Japanese Ver.)",
-    "artist": "i-dle",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Latata",
-    "releaseDate": "2019-07-31",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/Q-R2o8yHVVk/hqdefault.jpg",
-    "youtubeId": "Q-R2o8yHVVk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Q-R2o8yHVVk"
   },
   {
     "id": "twice-21-29",
@@ -1727,71 +1545,6 @@
     "cover": "https://i.ytimg.com/vi/NNWADYNmENM/hqdefault.jpg",
     "youtubeId": "NNWADYNmENM",
     "youtubeUrl": "https://www.youtube.com/watch?v=NNWADYNmENM"
-  },
-  {
-    "id": "blackpink-ddu-du-ddu-du-4",
-    "title": "Ddu-Du Ddu-Du (Remix) (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Kill This Love -JP Ver.-",
-    "releaseDate": "2019-10-16",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/IHNzOHi8sJs/hqdefault.jpg",
-    "youtubeId": "IHNzOHi8sJs",
-    "youtubeUrl": "https://www.youtube.com/watch?v=IHNzOHi8sJs"
-  },
-  {
-    "id": "blackpink-don-t-know-what-to-do-2",
-    "title": "Don't Know What to Do (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Kill This Love -JP Ver.-",
-    "releaseDate": "2019-10-16",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/bqzDuRz_P7g/hqdefault.jpg",
-    "youtubeId": "bqzDuRz_P7g",
-    "youtubeUrl": "https://www.youtube.com/watch?v=bqzDuRz_P7g"
-  },
-  {
-    "id": "blackpink-hope-not-2",
-    "title": "Hope Not (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Kill This Love -JP Ver.-",
-    "releaseDate": "2019-10-16",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/-Vx90EoNIgk/hqdefault.jpg",
-    "youtubeId": "-Vx90EoNIgk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=-Vx90EoNIgk"
-  },
-  {
-    "id": "blackpink-kick-it-2",
-    "title": "Kick It (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Kill This Love -JP Ver.-",
-    "releaseDate": "2019-10-16",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/Kw8riYDlxo4/hqdefault.jpg",
-    "youtubeId": "Kw8riYDlxo4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Kw8riYDlxo4"
-  },
-  {
-    "id": "blackpink-kill-this-love-2",
-    "title": "Kill This Love (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Kill This Love -JP Ver.-",
-    "releaseDate": "2019-10-16",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/X-aaDs5heQ4/hqdefault.jpg",
-    "youtubeId": "X-aaDs5heQ4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=X-aaDs5heQ4"
   },
   {
     "id": "twice-be-ok",
@@ -2080,32 +1833,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=om3n2ni8luE"
   },
   {
-    "id": "i-dle-oh-my-god-2",
-    "title": "Oh My God (English Ver.)",
-    "artist": "i-dle",
-    "gender": "female",
-    "groupType": "group",
-    "album": "I Trust",
-    "releaseDate": "2020-04-06",
-    "month": 4,
-    "cover": "https://i.ytimg.com/vi/AdSQi7-xT8Y/hqdefault.jpg",
-    "youtubeId": "AdSQi7-xT8Y",
-    "youtubeUrl": "https://www.youtube.com/watch?v=AdSQi7-xT8Y"
-  },
-  {
-    "id": "i-dle-latata-3",
-    "title": "LATATA (English Version)",
-    "artist": "i-dle",
-    "gender": "female",
-    "groupType": "group",
-    "album": "LATATA (English Version)",
-    "releaseDate": "2020-05-15",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/rxlQ5OgscMo/hqdefault.jpg",
-    "youtubeId": "rxlQ5OgscMo",
-    "youtubeUrl": "https://www.youtube.com/watch?v=rxlQ5OgscMo"
-  },
-  {
     "id": "twice-don-t-call-me-again",
     "title": "Don't Call Me Again",
     "artist": "TWICE",
@@ -2314,45 +2041,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=Jsdo5PtMrIs"
   },
   {
-    "id": "i-dle-dumdi-dumdi-2",
-    "title": "Dumdi Dumdi (Japanese Ver.)",
-    "artist": "i-dle",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Oh My God",
-    "releaseDate": "2020-08-26",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/n0T5Bg0F4Ps/hqdefault.jpg",
-    "youtubeId": "n0T5Bg0F4Ps",
-    "youtubeUrl": "https://www.youtube.com/watch?v=n0T5Bg0F4Ps"
-  },
-  {
-    "id": "i-dle-oh-my-god-3",
-    "title": "Oh My God (Japanese Ver.)",
-    "artist": "i-dle",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Oh My God",
-    "releaseDate": "2020-08-26",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/u7wSlAgEcvg/hqdefault.jpg",
-    "youtubeId": "u7wSlAgEcvg",
-    "youtubeUrl": "https://www.youtube.com/watch?v=u7wSlAgEcvg"
-  },
-  {
-    "id": "i-dle-senorita-2",
-    "title": "Senorita (Japanese Ver.)",
-    "artist": "i-dle",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Oh My God",
-    "releaseDate": "2020-08-26",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/7sqh7LRJx_g/hqdefault.jpg",
-    "youtubeId": "7sqh7LRJx_g",
-    "youtubeUrl": "https://www.youtube.com/watch?v=7sqh7LRJx_g"
-  },
-  {
     "id": "i-dle-tung-tung",
     "title": "Tung-Tung (Empty)",
     "artist": "i-dle",
@@ -2364,19 +2052,6 @@
     "cover": "https://i.ytimg.com/vi/TKpzx1E3ywI/hqdefault.jpg",
     "youtubeId": "TKpzx1E3ywI",
     "youtubeUrl": "https://www.youtube.com/watch?v=TKpzx1E3ywI"
-  },
-  {
-    "id": "i-dle-uh-oh-2",
-    "title": "Uh-Oh (Japanese Ver.)",
-    "artist": "i-dle",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Oh My God",
-    "releaseDate": "2020-08-26",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/aIDDre3KS_A/hqdefault.jpg",
-    "youtubeId": "aIDDre3KS_A",
-    "youtubeUrl": "https://www.youtube.com/watch?v=aIDDre3KS_A"
   },
   {
     "id": "blackpink-ice-cream",
@@ -2808,19 +2483,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=Scp3jc_kh_8"
   },
   {
-    "id": "itzy-trust-me-2",
-    "title": "Trust Me (MIDZY) (English Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Trust Me (MIDZY)",
-    "releaseDate": "2021-03-20",
-    "month": 3,
-    "cover": "https://i.ytimg.com/vi/Scp3jc_kh_8/hqdefault.jpg",
-    "youtubeId": "Scp3jc_kh_8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Scp3jc_kh_8"
-  },
-  {
     "id": "stayc-asap-2",
     "title": "ASAP",
     "artist": "STAYC",
@@ -2962,19 +2624,6 @@
     "cover": "https://i.ytimg.com/vi/44TcFBoycL8/hqdefault.jpg",
     "youtubeId": "44TcFBoycL8",
     "youtubeUrl": "https://www.youtube.com/watch?v=44TcFBoycL8"
-  },
-  {
-    "id": "itzy-in-the-morning-2",
-    "title": "In the Morning (English Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "In the Morning (English Ver.)",
-    "releaseDate": "2021-05-14",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/3ZIQz5FMdyE/hqdefault.jpg",
-    "youtubeId": "3ZIQz5FMdyE",
-    "youtubeUrl": "https://www.youtube.com/watch?v=3ZIQz5FMdyE"
   },
   {
     "id": "aespa-next-level",
@@ -3211,58 +2860,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=iwv8rJqbsqA"
   },
   {
-    "id": "blackpink-how-you-like-that-2",
-    "title": "How You Like That (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "The Album -JP Ver.-",
-    "releaseDate": "2021-08-03",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/ioNng23DkIM/hqdefault.jpg",
-    "youtubeId": "ioNng23DkIM",
-    "youtubeUrl": "https://www.youtube.com/watch?v=ioNng23DkIM"
-  },
-  {
-    "id": "blackpink-lovesick-girls-2",
-    "title": "Lovesick Girls (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "The Album -JP Ver.-",
-    "releaseDate": "2021-08-03",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/dyRsYk0LyA8/hqdefault.jpg",
-    "youtubeId": "dyRsYk0LyA8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=dyRsYk0LyA8"
-  },
-  {
-    "id": "blackpink-pretty-savage-2",
-    "title": "Pretty Savage (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "The Album -JP Ver.-",
-    "releaseDate": "2021-08-03",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/gU2HqP4NxUs/hqdefault.jpg",
-    "youtubeId": "gU2HqP4NxUs",
-    "youtubeUrl": "https://www.youtube.com/watch?v=gU2HqP4NxUs"
-  },
-  {
-    "id": "blackpink-you-never-know-2",
-    "title": "You Never Know (Japanese Version)",
-    "artist": "BLACKPINK",
-    "gender": "female",
-    "groupType": "group",
-    "album": "The Album -JP Ver.-",
-    "releaseDate": "2021-08-03",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/4Kk_iaaHd_Y/hqdefault.jpg",
-    "youtubeId": "4Kk_iaaHd_Y",
-    "youtubeUrl": "https://www.youtube.com/watch?v=4Kk_iaaHd_Y"
-  },
-  {
     "id": "itzy-joyful-moment",
     "title": "Joyful MomenT",
     "artist": "ITZY",
@@ -3367,19 +2964,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=91EfQzmS81o"
   },
   {
-    "id": "itzy-dalla-dalla-3",
-    "title": "Dalla Dalla (Inst.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Crazy in Love",
-    "releaseDate": "2021-09-24",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/pNfTK39k55U/hqdefault.jpg",
-    "youtubeId": "pNfTK39k55U",
-    "youtubeUrl": "https://www.youtube.com/watch?v=pNfTK39k55U"
-  },
-  {
     "id": "itzy-gas-me-up",
     "title": "Gas Me Up",
     "artist": "ITZY",
@@ -3393,32 +2977,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=AQrU6TrkwvA"
   },
   {
-    "id": "itzy-icy-2",
-    "title": "Icy (Inst.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Crazy in Love",
-    "releaseDate": "2021-09-24",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/OCCQ9OaEeqY/hqdefault.jpg",
-    "youtubeId": "OCCQ9OaEeqY",
-    "youtubeUrl": "https://www.youtube.com/watch?v=OCCQ9OaEeqY"
-  },
-  {
-    "id": "itzy-in-the-morning-3",
-    "title": "In the Morning (Inst.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Crazy in Love",
-    "releaseDate": "2021-09-24",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/_ysomCGaZLw/hqdefault.jpg",
-    "youtubeId": "_ysomCGaZLw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=_ysomCGaZLw"
-  },
-  {
     "id": "itzy-loco",
     "title": "Loco",
     "artist": "ITZY",
@@ -3430,32 +2988,6 @@
     "cover": "https://i.ytimg.com/vi/ytTlH0EpSqI/hqdefault.jpg",
     "youtubeId": "ytTlH0EpSqI",
     "youtubeUrl": "https://www.youtube.com/watch?v=ytTlH0EpSqI"
-  },
-  {
-    "id": "itzy-loco-2",
-    "title": "Loco (English Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Crazy in Love",
-    "releaseDate": "2021-09-24",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/-6gdPbihCNk/hqdefault.jpg",
-    "youtubeId": "-6gdPbihCNk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=-6gdPbihCNk"
-  },
-  {
-    "id": "itzy-loco-3",
-    "title": "Loco (Inst.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Crazy in Love",
-    "releaseDate": "2021-09-24",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/kLX_fr8bdV0/hqdefault.jpg",
-    "youtubeId": "kLX_fr8bdV0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=kLX_fr8bdV0"
   },
   {
     "id": "itzy-love-is",
@@ -3484,19 +3016,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=q_a2fyIMIOI"
   },
   {
-    "id": "itzy-not-shy-2",
-    "title": "Not Shy (Inst.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Crazy in Love",
-    "releaseDate": "2021-09-24",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/3jr3uvczVlI/hqdefault.jpg",
-    "youtubeId": "3jr3uvczVlI",
-    "youtubeUrl": "https://www.youtube.com/watch?v=3jr3uvczVlI"
-  },
-  {
     "id": "itzy-sooo-lucky",
     "title": "Sooo Lucky",
     "artist": "ITZY",
@@ -3521,19 +3040,6 @@
     "cover": "https://i.ytimg.com/vi/rZAkkGtntbQ/hqdefault.jpg",
     "youtubeId": "rZAkkGtntbQ",
     "youtubeUrl": "https://www.youtube.com/watch?v=rZAkkGtntbQ"
-  },
-  {
-    "id": "itzy-wannabe-2",
-    "title": "Wannabe (Inst.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Crazy in Love",
-    "releaseDate": "2021-09-24",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/n7BTTe9vJMs/hqdefault.jpg",
-    "youtubeId": "n7BTTe9vJMs",
-    "youtubeUrl": "https://www.youtube.com/watch?v=n7BTTe9vJMs"
   },
   {
     "id": "twice-the-feels",
@@ -4069,32 +3575,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=72OyXqT_VFA"
   },
   {
-    "id": "itzy-spice-2",
-    "title": "Spice (Inst.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Voltage",
-    "releaseDate": "2022-04-06",
-    "month": 4,
-    "cover": "https://i.ytimg.com/vi/xlTZKsqP3_E/hqdefault.jpg",
-    "youtubeId": "xlTZKsqP3_E",
-    "youtubeUrl": "https://www.youtube.com/watch?v=xlTZKsqP3_E"
-  },
-  {
-    "id": "itzy-voltage-2",
-    "title": "Voltage (Inst.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Voltage",
-    "releaseDate": "2022-04-06",
-    "month": 4,
-    "cover": "https://i.ytimg.com/vi/krzf1hkFAZA/hqdefault.jpg",
-    "youtubeId": "krzf1hkFAZA",
-    "youtubeUrl": "https://www.youtube.com/watch?v=krzf1hkFAZA"
-  },
-  {
     "id": "le-blue-flame",
     "title": "Blue Flame",
     "artist": "LE SSERAFIM",
@@ -4197,32 +3677,6 @@
     "cover": "https://i.ytimg.com/vi/BpCvYeK5hcE/hqdefault.jpg",
     "youtubeId": "BpCvYeK5hcE",
     "youtubeUrl": "https://www.youtube.com/watch?v=BpCvYeK5hcE"
-  },
-  {
-    "id": "aespa-life-s-too-short",
-    "title": "Life's Too Short (English Version)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Life's Too Short",
-    "releaseDate": "2022-06-24",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/8_qkTGOcBHU/hqdefault.jpg",
-    "youtubeId": "8_qkTGOcBHU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=8_qkTGOcBHU"
-  },
-  {
-    "id": "aespa-life-s-too-short-2",
-    "title": "Life's Too Short (Instrumental)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Life's Too Short",
-    "releaseDate": "2022-06-24",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/-jgL2IcQinQ/hqdefault.jpg",
-    "youtubeId": "-jgL2IcQinQ",
-    "youtubeUrl": "https://www.youtube.com/watch?v=-jgL2IcQinQ"
   },
   {
     "id": "aespa-girls",
@@ -4340,19 +3794,6 @@
     "cover": "https://i.ytimg.com/vi/dAGn9NaeQoE/hqdefault.jpg",
     "youtubeId": "dAGn9NaeQoE",
     "youtubeUrl": "https://www.youtube.com/watch?v=dAGn9NaeQoE"
-  },
-  {
-    "id": "itzy-sneakers-2",
-    "title": "Sneakers (English Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Checkmate",
-    "releaseDate": "2022-07-15",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/Zs52wqWAwFs/hqdefault.jpg",
-    "youtubeId": "Zs52wqWAwFs",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Zs52wqWAwFs"
   },
   {
     "id": "itzy-what-i-want",
@@ -4836,19 +4277,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=JNqluYsjzac"
   },
   {
-    "id": "itzy-blah-blah-blah-2",
-    "title": "Blah Blah Blah (Inst.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Blah Blah Blah",
-    "releaseDate": "2022-10-05",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/F-QTb-0wRGk/hqdefault.jpg",
-    "youtubeId": "F-QTb-0wRGk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=F-QTb-0wRGk"
-  },
-  {
     "id": "itzy-can-t-tie-me-down",
     "title": "Can't Tie Me Down",
     "artist": "ITZY",
@@ -4860,19 +4288,6 @@
     "cover": "https://i.ytimg.com/vi/GI2dl_ezBm8/hqdefault.jpg",
     "youtubeId": "GI2dl_ezBm8",
     "youtubeUrl": "https://www.youtube.com/watch?v=GI2dl_ezBm8"
-  },
-  {
-    "id": "itzy-can-t-tie-me-down-2",
-    "title": "Can't Tie Me Down (Inst.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Blah Blah Blah",
-    "releaseDate": "2022-10-05",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/fPE1T-8Qe2Q/hqdefault.jpg",
-    "youtubeId": "fPE1T-8Qe2Q",
-    "youtubeUrl": "https://www.youtube.com/watch?v=fPE1T-8Qe2Q"
   },
   {
     "id": "i-dle-change",
@@ -5018,19 +4433,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=lqvbB4kFxq4"
   },
   {
-    "id": "ive-eleven-2",
-    "title": "Eleven (Japanese version)",
-    "artist": "IVE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Eleven -Japanese ver.-",
-    "releaseDate": "2022-10-19",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/DWu4rnZhqyU/hqdefault.jpg",
-    "youtubeId": "DWu4rnZhqyU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=DWu4rnZhqyU"
-  },
-  {
     "id": "ive-queen-of-hearts",
     "title": "Queen of Hearts",
     "artist": "IVE",
@@ -5148,32 +4550,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=_Xs1ZCMfa2Y"
   },
   {
-    "id": "ive-love-dive-2",
-    "title": "Love Dive (Japanese version)",
-    "artist": "IVE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Love Dive -Japanese ver.-",
-    "releaseDate": "2023-01-16",
-    "month": 1,
-    "cover": "https://i.ytimg.com/vi/OrLqrD8RYrU/hqdefault.jpg",
-    "youtubeId": "OrLqrD8RYrU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=OrLqrD8RYrU"
-  },
-  {
-    "id": "le-blue-flame-2",
-    "title": "Blue Flame (Japanese ver.)",
-    "artist": "LE SSERAFIM",
-    "gender": "female",
-    "groupType": "group",
-    "album": "FEARLESS (Japanese single)",
-    "releaseDate": "2023-01-25",
-    "month": 1,
-    "cover": "https://i.ytimg.com/vi/tlnt99YK0ss/hqdefault.jpg",
-    "youtubeId": "tlnt99YK0ss",
-    "youtubeUrl": "https://www.youtube.com/watch?v=tlnt99YK0ss"
-  },
-  {
     "id": "le-choices",
     "title": "Choices",
     "artist": "LE SSERAFIM",
@@ -5185,32 +4561,6 @@
     "cover": "https://i.ytimg.com/vi/U-cLjWYZxtA/hqdefault.jpg",
     "youtubeId": "U-cLjWYZxtA",
     "youtubeUrl": "https://www.youtube.com/watch?v=U-cLjWYZxtA"
-  },
-  {
-    "id": "le-fearless-2",
-    "title": "FEARLESS (Japanese ver.)",
-    "artist": "LE SSERAFIM",
-    "gender": "female",
-    "groupType": "group",
-    "album": "FEARLESS (Japanese single)",
-    "releaseDate": "2023-01-25",
-    "month": 1,
-    "cover": "https://i.ytimg.com/vi/DiGnWwgLAfE/hqdefault.jpg",
-    "youtubeId": "DiGnWwgLAfE",
-    "youtubeUrl": "https://www.youtube.com/watch?v=DiGnWwgLAfE"
-  },
-  {
-    "id": "stayc-poppy-2",
-    "title": "Poppy (Korean Ver.)",
-    "artist": "STAYC",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Teddy Bear",
-    "releaseDate": "2023-02-14",
-    "month": 2,
-    "cover": "https://i.ytimg.com/vi/LHA6ahGEFEY/hqdefault.jpg",
-    "youtubeId": "LHA6ahGEFEY",
-    "youtubeUrl": "https://www.youtube.com/watch?v=LHA6ahGEFEY"
   },
   {
     "id": "stayc-teddy-bear-2",
@@ -5538,19 +4888,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=DriF-yior0k"
   },
   {
-    "id": "le-blue-flame-3",
-    "title": "Blue Flame (2023 Ver.)",
-    "artist": "LE SSERAFIM",
-    "gender": "female",
-    "groupType": "group",
-    "album": "UNFORGIVEN",
-    "releaseDate": "2023-05-01",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/kCg618KS4WM/hqdefault.jpg",
-    "youtubeId": "kCg618KS4WM",
-    "youtubeUrl": "https://www.youtube.com/watch?v=kCg618KS4WM"
-  },
-  {
     "id": "le-burn-the-bridge",
     "title": "Burn the Bridge",
     "artist": "LE SSERAFIM",
@@ -5575,19 +4912,6 @@
     "cover": "https://i.ytimg.com/vi/dZs_cLHfnNA/hqdefault.jpg",
     "youtubeId": "dZs_cLHfnNA",
     "youtubeUrl": "https://www.youtube.com/watch?v=dZs_cLHfnNA"
-  },
-  {
-    "id": "le-fearless-3",
-    "title": "FEARLESS (2023 Ver.)",
-    "artist": "LE SSERAFIM",
-    "gender": "female",
-    "groupType": "group",
-    "album": "UNFORGIVEN",
-    "releaseDate": "2023-05-01",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/82gb0tGRCvk/hqdefault.jpg",
-    "youtubeId": "82gb0tGRCvk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=82gb0tGRCvk"
   },
   {
     "id": "le-fearnot",
@@ -5640,19 +4964,6 @@
     "cover": "https://i.ytimg.com/vi/wrRu7R7eEBo/hqdefault.jpg",
     "youtubeId": "wrRu7R7eEBo",
     "youtubeUrl": "https://www.youtube.com/watch?v=wrRu7R7eEBo"
-  },
-  {
-    "id": "le-the-world-is-my-oyster-2",
-    "title": "The World Is My Oyster (2023 Ver.)",
-    "artist": "LE SSERAFIM",
-    "gender": "female",
-    "groupType": "group",
-    "album": "UNFORGIVEN",
-    "releaseDate": "2023-05-01",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/lUL7bX_Fa1c/hqdefault.jpg",
-    "youtubeId": "lUL7bX_Fa1c",
-    "youtubeUrl": "https://www.youtube.com/watch?v=lUL7bX_Fa1c"
   },
   {
     "id": "le-unforgiven",
@@ -5850,19 +5161,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=7HDeem-JaSY"
   },
   {
-    "id": "ive-after-like-2",
-    "title": "After Like (Japanese version)",
-    "artist": "IVE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Wave",
-    "releaseDate": "2023-05-31",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/F0B7HDiY-10/hqdefault.jpg",
-    "youtubeId": "F0B7HDiY-10",
-    "youtubeUrl": "https://www.youtube.com/watch?v=F0B7HDiY-10"
-  },
-  {
     "id": "ive-classic",
     "title": "Classic",
     "artist": "IVE",
@@ -5874,19 +5172,6 @@
     "cover": "https://i.ytimg.com/vi/AmmU6Ifj7-0/hqdefault.jpg",
     "youtubeId": "AmmU6Ifj7-0",
     "youtubeUrl": "https://www.youtube.com/watch?v=AmmU6Ifj7-0"
-  },
-  {
-    "id": "ive-take-it-2",
-    "title": "Take It (Japanese version)",
-    "artist": "IVE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Wave",
-    "releaseDate": "2023-05-31",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/4pjWi5POJvI/hqdefault.jpg",
-    "youtubeId": "4pjWi5POJvI",
-    "youtubeUrl": "https://www.youtube.com/watch?v=4pjWi5POJvI"
   },
   {
     "id": "newjeans-be-who-you-are",
@@ -5926,19 +5211,6 @@
     "cover": "https://i.ytimg.com/vi/JBj9IwyVhBs/hqdefault.jpg",
     "youtubeId": "JBj9IwyVhBs",
     "youtubeUrl": "https://www.youtube.com/watch?v=JBj9IwyVhBs"
-  },
-  {
-    "id": "newjeans-zero-2",
-    "title": "Zero (J.I.D Remix)",
-    "artist": "NewJeans",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Zero (J.I.D Remix)",
-    "releaseDate": "2023-06-20",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/q17INs4_GuA/hqdefault.jpg",
-    "youtubeId": "q17INs4_GuA",
-    "youtubeUrl": "https://www.youtube.com/watch?v=q17INs4_GuA"
   },
   {
     "id": "kiss-bye-my-neverland",
@@ -6292,19 +5564,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=IRs0Ur8Tnkw"
   },
   {
-    "id": "le-antifragile-japanese-ver",
-    "title": "ANTIFRAGILE -Japanese ver.-",
-    "artist": "LE SSERAFIM",
-    "gender": "female",
-    "groupType": "group",
-    "album": "UNFORGIVEN (Japanese single)",
-    "releaseDate": "2023-08-23",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/hfXEhPaiSQY/hqdefault.jpg",
-    "youtubeId": "hfXEhPaiSQY",
-    "youtubeUrl": "https://www.youtube.com/watch?v=hfXEhPaiSQY"
-  },
-  {
     "id": "le-jewelry",
     "title": "Jewelry (Prod. imase)",
     "artist": "LE SSERAFIM",
@@ -6316,19 +5575,6 @@
     "cover": "https://i.ytimg.com/vi/Raf9odbiu8g/hqdefault.jpg",
     "youtubeId": "Raf9odbiu8g",
     "youtubeUrl": "https://www.youtube.com/watch?v=Raf9odbiu8g"
-  },
-  {
-    "id": "le-unforgiven-japanese-ver",
-    "title": "UNFORGIVEN (feat. Nile Rodgers, Ado) -Japanese ver.-",
-    "artist": "LE SSERAFIM",
-    "gender": "female",
-    "groupType": "group",
-    "album": "UNFORGIVEN (Japanese single)",
-    "releaseDate": "2023-08-23",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/vMddOrUGwDw/hqdefault.jpg",
-    "youtubeId": "vMddOrUGwDw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=vMddOrUGwDw"
   },
   {
     "id": "blackpink-the-girls",
@@ -6487,19 +5733,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=nYCPs5LMLcU"
   },
   {
-    "id": "itzy-superpowers-2",
-    "title": "Superpowers (Inst.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Strong Girl Nam-soon OST Part.1",
-    "releaseDate": "2023-10-08",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/NbKzmIWisu4/hqdefault.jpg",
-    "youtubeId": "NbKzmIWisu4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=NbKzmIWisu4"
-  },
-  {
     "id": "ive-baddie",
     "title": "Baddie",
     "artist": "IVE",
@@ -6552,19 +5785,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=RPJLhHNr-uI"
   },
   {
-    "id": "itzy-cheshire-2",
-    "title": "Cheshire (Japanese Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Ringo",
-    "releaseDate": "2023-10-18",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/6-ODGdMZ6Qs/hqdefault.jpg",
-    "youtubeId": "6-ODGdMZ6Qs",
-    "youtubeUrl": "https://www.youtube.com/watch?v=6-ODGdMZ6Qs"
-  },
-  {
     "id": "itzy-playlist",
     "title": "Playlist",
     "artist": "ITZY",
@@ -6576,19 +5796,6 @@
     "cover": "https://i.ytimg.com/vi/HUhKClXva_s/hqdefault.jpg",
     "youtubeId": "HUhKClXva_s",
     "youtubeUrl": "https://www.youtube.com/watch?v=HUhKClXva_s"
-  },
-  {
-    "id": "itzy-sneakers-3",
-    "title": "Sneakers (Japanese Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Ringo",
-    "releaseDate": "2023-10-18",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/YKzDpSlRlgU/hqdefault.jpg",
-    "youtubeId": "YKzDpSlRlgU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=YKzDpSlRlgU"
   },
   {
     "id": "itzy-style",
@@ -6615,19 +5822,6 @@
     "cover": "https://i.ytimg.com/vi/5S1nsJs2O6s/hqdefault.jpg",
     "youtubeId": "5S1nsJs2O6s",
     "youtubeUrl": "https://www.youtube.com/watch?v=5S1nsJs2O6s"
-  },
-  {
-    "id": "itzy-trust-me-3",
-    "title": "Trust Me (MIDZY) (Japanese Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Ringo",
-    "releaseDate": "2023-10-18",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/AwyCBRQs_34/hqdefault.jpg",
-    "youtubeId": "AwyCBRQs_34",
-    "youtubeUrl": "https://www.youtube.com/watch?v=AwyCBRQs_34"
   },
   {
     "id": "qwer-discord",
@@ -6875,19 +6069,6 @@
     "cover": "https://i.ytimg.com/vi/8yhKh2eGkcA/hqdefault.jpg",
     "youtubeId": "8yhKh2eGkcA",
     "youtubeUrl": "https://www.youtube.com/watch?v=8yhKh2eGkcA"
-  },
-  {
-    "id": "newjeans-our-night-is-more-beautiful-than-your-day-2",
-    "title": "Our Night Is More Beautiful Than Your Day (Instrumental)",
-    "artist": "NewJeans",
-    "gender": "female",
-    "groupType": "group",
-    "album": "My Demon OST",
-    "releaseDate": "2023-11-24",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/8qH-9y5-XhE/hqdefault.jpg",
-    "youtubeId": "8qH-9y5-XhE",
-    "youtubeUrl": "https://www.youtube.com/watch?v=8qH-9y5-XhE"
   },
   {
     "id": "babymonster-batter-up-3",
@@ -7800,34 +6981,8 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=8ExNmYax-ms"
   },
   {
-    "id": "itzy-algorhythm-3",
-    "title": "Algorhythm (Inst.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Algorhythm",
-    "releaseDate": "2024-05-15",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/8ExNmYax-ms/hqdefault.jpg",
-    "youtubeId": "8ExNmYax-ms",
-    "youtubeUrl": "https://www.youtube.com/watch?v=8ExNmYax-ms"
-  },
-  {
     "id": "itzy-no-biggie",
     "title": "No Biggie",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Algorhythm",
-    "releaseDate": "2024-05-15",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/hvnK8d9vhl8/hqdefault.jpg",
-    "youtubeId": "hvnK8d9vhl8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=hvnK8d9vhl8"
-  },
-  {
-    "id": "itzy-no-biggie-2",
-    "title": "No Biggie (Inst.)",
     "artist": "ITZY",
     "gender": "female",
     "groupType": "group",
@@ -7852,19 +7007,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=_8z6tRLKSIY"
   },
   {
-    "id": "newjeans-bubble-gum-2",
-    "title": "Bubble Gum (Instrumental)",
-    "artist": "NewJeans",
-    "gender": "female",
-    "groupType": "group",
-    "album": "How Sweet",
-    "releaseDate": "2024-05-24",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/Elq9yHuz4ZU/hqdefault.jpg",
-    "youtubeId": "Elq9yHuz4ZU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Elq9yHuz4ZU"
-  },
-  {
     "id": "newjeans-how-sweet",
     "title": "How Sweet",
     "artist": "NewJeans",
@@ -7876,19 +7018,6 @@
     "cover": "https://i.ytimg.com/vi/Ec0Z1v7jKDQ/hqdefault.jpg",
     "youtubeId": "Ec0Z1v7jKDQ",
     "youtubeUrl": "https://www.youtube.com/watch?v=Ec0Z1v7jKDQ"
-  },
-  {
-    "id": "newjeans-how-sweet-2",
-    "title": "How Sweet (Instrumental)",
-    "artist": "NewJeans",
-    "gender": "female",
-    "groupType": "group",
-    "album": "How Sweet",
-    "releaseDate": "2024-05-24",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/Pn6NvSeI8Og/hqdefault.jpg",
-    "youtubeId": "Pn6NvSeI8Og",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Pn6NvSeI8Og"
   },
   {
     "id": "kiss-sixth-sense",
@@ -8034,19 +7163,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=m6pTbEz4w3o"
   },
   {
-    "id": "newjeans-right-now-2",
-    "title": "Right Now (Instrumental)",
-    "artist": "NewJeans",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Supernatural",
-    "releaseDate": "2024-06-21",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/ck6MiZYXF6Q/hqdefault.jpg",
-    "youtubeId": "ck6MiZYXF6Q",
-    "youtubeUrl": "https://www.youtube.com/watch?v=ck6MiZYXF6Q"
-  },
-  {
     "id": "newjeans-supernatural",
     "title": "Supernatural",
     "artist": "NewJeans",
@@ -8058,19 +7174,6 @@
     "cover": "https://i.ytimg.com/vi/cT9wIINtBwA/hqdefault.jpg",
     "youtubeId": "cT9wIINtBwA",
     "youtubeUrl": "https://www.youtube.com/watch?v=cT9wIINtBwA"
-  },
-  {
-    "id": "newjeans-supernatural-2",
-    "title": "Supernatural (Instrumental)",
-    "artist": "NewJeans",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Supernatural",
-    "releaseDate": "2024-06-21",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/uwlpTFqRChQ/hqdefault.jpg",
-    "youtubeId": "uwlpTFqRChQ",
-    "youtubeUrl": "https://www.youtube.com/watch?v=uwlpTFqRChQ"
   },
   {
     "id": "ive-summer-festa",
@@ -8541,32 +7644,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=D-geLVTaBAo"
   },
   {
-    "id": "babymonster-batter-up-4",
-    "title": "Batter Up (Japanese Ver.)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Batter Up -JP Ver.-",
-    "releaseDate": "2024-08-16",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/cw2zo9eKPUc/hqdefault.jpg",
-    "youtubeId": "cw2zo9eKPUc",
-    "youtubeUrl": "https://www.youtube.com/watch?v=cw2zo9eKPUc"
-  },
-  {
-    "id": "rescene-yoyo-2",
-    "title": "YoYo (Japanese Ver.)",
-    "artist": "RESCENE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "YoYo (Japanese Ver.)",
-    "releaseDate": "2024-08-16",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/aBSy1bFUa9s/hqdefault.jpg",
-    "youtubeId": "aBSy1bFUa9s",
-    "youtubeUrl": "https://www.youtube.com/watch?v=aBSy1bFUa9s"
-  },
-  {
     "id": "nmixx-beat-beat",
     "title": "Beat Beat",
     "artist": "NMIXX",
@@ -8684,45 +7761,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=QtEAzATVnVI"
   },
   {
-    "id": "ive-baddie-2",
-    "title": "Baddie (Japanese version)",
-    "artist": "IVE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Alive",
-    "releaseDate": "2024-08-28",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/wl6dsv8Hi3w/hqdefault.jpg",
-    "youtubeId": "wl6dsv8Hi3w",
-    "youtubeUrl": "https://www.youtube.com/watch?v=wl6dsv8Hi3w"
-  },
-  {
-    "id": "ive-i-am-2",
-    "title": "I Am (Japanese version)",
-    "artist": "IVE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Alive",
-    "releaseDate": "2024-08-28",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/6ZUIwj3FgUY/hqdefault.jpg",
-    "youtubeId": "6ZUIwj3FgUY",
-    "youtubeUrl": "https://www.youtube.com/watch?v=6ZUIwj3FgUY"
-  },
-  {
-    "id": "ive-off-the-record-2",
-    "title": "Off the Record (Japanese version)",
-    "artist": "IVE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Alive",
-    "releaseDate": "2024-08-28",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/3gSPwQM___c/hqdefault.jpg",
-    "youtubeId": "3gSPwQM___c",
-    "youtubeUrl": "https://www.youtube.com/watch?v=3gSPwQM___c"
-  },
-  {
     "id": "le-1-800-hot-n-fun",
     "title": "1-800-hot-n-fun",
     "artist": "LE SSERAFIM",
@@ -8799,19 +7837,6 @@
     "cover": "https://i.ytimg.com/vi/jpLHg-AsQV0/hqdefault.jpg",
     "youtubeId": "jpLHg-AsQV0",
     "youtubeUrl": "https://www.youtube.com/watch?v=jpLHg-AsQV0"
-  },
-  {
-    "id": "aespa-we-go-2",
-    "title": "We Go (English Version)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "We Go (English Version)",
-    "releaseDate": "2024-09-20",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/OxKtsRR6qPg/hqdefault.jpg",
-    "youtubeId": "OxKtsRR6qPg",
-    "youtubeUrl": "https://www.youtube.com/watch?v=OxKtsRR6qPg"
   },
   {
     "id": "qwer-fake-idol",
@@ -8983,45 +8008,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=PfE_bxJ5k2o"
   },
   {
-    "id": "itzy-born-to-be-2",
-    "title": "BORN TO BE (Final Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Gold",
-    "releaseDate": "2024-10-15",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/4R7vRFGJr3k/hqdefault.jpg",
-    "youtubeId": "4R7vRFGJr3k",
-    "youtubeUrl": "https://www.youtube.com/watch?v=4R7vRFGJr3k"
-  },
-  {
-    "id": "itzy-dynamite-2",
-    "title": "Dynamite (Final Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Gold",
-    "releaseDate": "2024-10-15",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/mIGgvjhBOV4/hqdefault.jpg",
-    "youtubeId": "mIGgvjhBOV4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=mIGgvjhBOV4"
-  },
-  {
-    "id": "itzy-escalator-2",
-    "title": "Escalator (Final Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Gold",
-    "releaseDate": "2024-10-15",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/ID1Usp0HI5g/hqdefault.jpg",
-    "youtubeId": "ID1Usp0HI5g",
-    "youtubeUrl": "https://www.youtube.com/watch?v=ID1Usp0HI5g"
-  },
-  {
     "id": "itzy-five",
     "title": "FIVE",
     "artist": "ITZY",
@@ -9061,19 +8047,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=X0Tza9ND2Bw"
   },
   {
-    "id": "itzy-mr-vampire-2",
-    "title": "Mr. Vampire (Final Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Gold",
-    "releaseDate": "2024-10-15",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/Vg2L9-1LEtE/hqdefault.jpg",
-    "youtubeId": "Vg2L9-1LEtE",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Vg2L9-1LEtE"
-  },
-  {
     "id": "itzy-supernatural",
     "title": "Supernatural",
     "artist": "ITZY",
@@ -9087,19 +8060,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=9gVZaJ56gRQ"
   },
   {
-    "id": "itzy-untouchable-2",
-    "title": "UNTOUCHABLE (Final Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Gold",
-    "releaseDate": "2024-10-15",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/pcELTlBtQxo/hqdefault.jpg",
-    "youtubeId": "pcELTlBtQxo",
-    "youtubeUrl": "https://www.youtube.com/watch?v=pcELTlBtQxo"
-  },
-  {
     "id": "itzy-vay",
     "title": "VAY (feat. Changbin of Stray Kids)",
     "artist": "ITZY",
@@ -9111,19 +8071,6 @@
     "cover": "https://i.ytimg.com/vi/EjHYRIQs-S0/hqdefault.jpg",
     "youtubeId": "EjHYRIQs-S0",
     "youtubeUrl": "https://www.youtube.com/watch?v=EjHYRIQs-S0"
-  },
-  {
-    "id": "ive-will-2",
-    "title": "Will (Korean version)",
-    "artist": "IVE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Will -Korean version-",
-    "releaseDate": "2024-10-15",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/T2W_t6cfIrw/hqdefault.jpg",
-    "youtubeId": "T2W_t6cfIrw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=T2W_t6cfIrw"
   },
   {
     "id": "kiss-back-to-me",
@@ -9360,32 +8307,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=HdmcYh1r7Q4"
   },
   {
-    "id": "itzy-gold-2",
-    "title": "GOLD (English Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "GOLD (English Ver.)",
-    "releaseDate": "2024-10-25",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/0j0VIkpc9KY/hqdefault.jpg",
-    "youtubeId": "0j0VIkpc9KY",
-    "youtubeUrl": "https://www.youtube.com/watch?v=0j0VIkpc9KY"
-  },
-  {
-    "id": "itzy-imaginary-friend-2",
-    "title": "Imaginary Friend (English Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "GOLD (English Ver.)",
-    "releaseDate": "2024-10-25",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/Ya0DvyGfzkk/hqdefault.jpg",
-    "youtubeId": "Ya0DvyGfzkk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Ya0DvyGfzkk"
-  },
-  {
     "id": "twice-mamushi",
     "title": "Mamushi (Remix)",
     "artist": "TWICE",
@@ -9555,19 +8476,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=yiTKYG16l04"
   },
   {
-    "id": "rescene-uhuh-2",
-    "title": "UhUh (Japanese Ver.)",
-    "artist": "RESCENE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "UhUh (Japanese Ver.)",
-    "releaseDate": "2024-12-04",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/YcDYrBJ3yjw/hqdefault.jpg",
-    "youtubeId": "YcDYrBJ3yjw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=YcDYrBJ3yjw"
-  },
-  {
     "id": "twice-keeper",
     "title": "Keeper",
     "artist": "TWICE",
@@ -9644,32 +8552,6 @@
     "cover": "https://i.ytimg.com/vi/lcOz_NEUO0E/hqdefault.jpg",
     "youtubeId": "lcOz_NEUO0E",
     "youtubeUrl": "https://www.youtube.com/watch?v=lcOz_NEUO0E"
-  },
-  {
-    "id": "le-crazy-japanese-ver",
-    "title": "CRAZY -Japanese ver.-",
-    "artist": "LE SSERAFIM",
-    "gender": "female",
-    "groupType": "group",
-    "album": "CRAZY (Japanese single)",
-    "releaseDate": "2024-12-11",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/tsS69gld8Ls/hqdefault.jpg",
-    "youtubeId": "tsS69gld8Ls",
-    "youtubeUrl": "https://www.youtube.com/watch?v=tsS69gld8Ls"
-  },
-  {
-    "id": "le-easy-japanese-ver",
-    "title": "EASY -Japanese ver.-",
-    "artist": "LE SSERAFIM",
-    "gender": "female",
-    "groupType": "group",
-    "album": "CRAZY (Japanese single)",
-    "releaseDate": "2024-12-11",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/4OWB1NPkLDc/hqdefault.jpg",
-    "youtubeId": "4OWB1NPkLDc",
-    "youtubeUrl": "https://www.youtube.com/watch?v=4OWB1NPkLDc"
   },
   {
     "id": "le-star-signs",
@@ -9906,19 +8788,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=z870wMChkbg"
   },
   {
-    "id": "illit-almond-chocolate-2",
-    "title": "Almond Chocolate (Korean Ver.)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Almond Chocolate (Korean Ver.)",
-    "releaseDate": "2025-03-10",
-    "month": 3,
-    "cover": "https://i.ytimg.com/vi/qjebIv8FYMI/hqdefault.jpg",
-    "youtubeId": "qjebIv8FYMI",
-    "youtubeUrl": "https://www.youtube.com/watch?v=qjebIv8FYMI"
-  },
-  {
     "id": "newjeans-i-feel-coke",
     "title": "I Feel Coke",
     "artist": "NewJeans",
@@ -10101,19 +8970,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=xxet2UkVgSM"
   },
   {
-    "id": "aespa-whiplash-6",
-    "title": "Whiplash (English Version)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Whiplash (English Version)",
-    "releaseDate": "2025-03-27",
-    "month": 3,
-    "cover": "https://i.ytimg.com/vi/dmO8k1-lhYg/hqdefault.jpg",
-    "youtubeId": "dmO8k1-lhYg",
-    "youtubeUrl": "https://www.youtube.com/watch?v=dmO8k1-lhYg"
-  },
-  {
     "id": "twice-we-pray",
     "title": "We Pray (TWICE Version)",
     "artist": "TWICE",
@@ -10190,19 +9046,6 @@
     "cover": "https://i.ytimg.com/vi/lcpVk4dHL-U/hqdefault.jpg",
     "youtubeId": "lcpVk4dHL-U",
     "youtubeUrl": "https://www.youtube.com/watch?v=lcpVk4dHL-U"
-  },
-  {
-    "id": "qwer-discord-2",
-    "title": "Discord (Japanese Ver.)",
-    "artist": "QWER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Discord (Japanese Ver.)",
-    "releaseDate": "2025-05-10",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/FOP5Y-OJB1I/hqdefault.jpg",
-    "youtubeId": "FOP5Y-OJB1I",
-    "youtubeUrl": "https://www.youtube.com/watch?v=FOP5Y-OJB1I"
   },
   {
     "id": "meovv-drop-top",
@@ -10634,19 +9477,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=HFZUAXhdnHk"
   },
   {
-    "id": "le-hot-japanese-ver",
-    "title": "HOT -Japanese ver.-",
-    "artist": "LE SSERAFIM",
-    "gender": "female",
-    "groupType": "group",
-    "album": "DIFFERENT",
-    "releaseDate": "2025-06-24",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/07EmzLOyv5Y/hqdefault.jpg",
-    "youtubeId": "07EmzLOyv5Y",
-    "youtubeUrl": "https://www.youtube.com/watch?v=07EmzLOyv5Y"
-  },
-  {
     "id": "le-kawaii",
     "title": "Kawaii (Prod. Gen Hoshino)",
     "artist": "LE SSERAFIM",
@@ -10671,45 +9501,6 @@
     "cover": "https://i.ytimg.com/vi/Nccdjke18WE/hqdefault.jpg",
     "youtubeId": "Nccdjke18WE",
     "youtubeUrl": "https://www.youtube.com/watch?v=Nccdjke18WE"
-  },
-  {
-    "id": "aespa-dirty-work-2",
-    "title": "Dirty Work (English Version)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Dirty Work",
-    "releaseDate": "2025-06-27",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/Nccdjke18WE/hqdefault.jpg",
-    "youtubeId": "Nccdjke18WE",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Nccdjke18WE"
-  },
-  {
-    "id": "aespa-dirty-work-3",
-    "title": "Dirty Work (feat. Flo Milli)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Dirty Work",
-    "releaseDate": "2025-06-27",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/clsPwXUeZFk/hqdefault.jpg",
-    "youtubeId": "clsPwXUeZFk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=clsPwXUeZFk"
-  },
-  {
-    "id": "aespa-dirty-work-4",
-    "title": "Dirty Work (Instrumental)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Dirty Work",
-    "releaseDate": "2025-06-27",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/Lkz0cndSC_A/hqdefault.jpg",
-    "youtubeId": "Lkz0cndSC_A",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Lkz0cndSC_A"
   },
   {
     "id": "babymonster-hot-sauce-2",
@@ -10881,19 +9672,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=Mk-lWh31BK4"
   },
   {
-    "id": "aespa-dark-arts-2",
-    "title": "Dark Arts (Instrumental)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Dark Arts",
-    "releaseDate": "2025-07-15",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/aXQfXJ_zO24/hqdefault.jpg",
-    "youtubeId": "aXQfXJ_zO24",
-    "youtubeUrl": "https://www.youtube.com/watch?v=aXQfXJ_zO24"
-  },
-  {
     "id": "stayc-boy",
     "title": "BOY",
     "artist": "STAYC",
@@ -10946,19 +9724,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=fsMWdnx_wuI"
   },
   {
-    "id": "ive-accendio-2",
-    "title": "Accendio (Japanese version)",
-    "artist": "IVE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Be Alright",
-    "releaseDate": "2025-07-30",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/nq7OtpzbAac/hqdefault.jpg",
-    "youtubeId": "nq7OtpzbAac",
-    "youtubeUrl": "https://www.youtube.com/watch?v=nq7OtpzbAac"
-  },
-  {
     "id": "ive-be-alright",
     "title": "Be Alright",
     "artist": "IVE",
@@ -10970,45 +9735,6 @@
     "cover": "https://i.ytimg.com/vi/gC7cURZsiH8/hqdefault.jpg",
     "youtubeId": "gC7cURZsiH8",
     "youtubeUrl": "https://www.youtube.com/watch?v=gC7cURZsiH8"
-  },
-  {
-    "id": "ive-blue-heart-2",
-    "title": "Blue Heart (Japanese version)",
-    "artist": "IVE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Be Alright",
-    "releaseDate": "2025-07-30",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/DxfaFpkZFd4/hqdefault.jpg",
-    "youtubeId": "DxfaFpkZFd4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=DxfaFpkZFd4"
-  },
-  {
-    "id": "ive-wow-2",
-    "title": "Wow (Japanese version)",
-    "artist": "IVE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Be Alright",
-    "releaseDate": "2025-07-30",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/Wjpk_UDju5U/hqdefault.jpg",
-    "youtubeId": "Wjpk_UDju5U",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Wjpk_UDju5U"
-  },
-  {
-    "id": "illit-jellyous-2",
-    "title": "Jellyous (feat. Sophie Powers)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Jellyous",
-    "releaseDate": "2025-08-01",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/omlhd5Xm-zU/hqdefault.jpg",
-    "youtubeId": "omlhd5Xm-zU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=omlhd5Xm-zU"
   },
   {
     "id": "twice-superstars",
@@ -11219,19 +9945,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=a_f-Bf4P4DE"
   },
   {
-    "id": "illit-do-the-dance-2",
-    "title": "Do the Dance (Japanese Ver.)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Toki Yo Tomare",
-    "releaseDate": "2025-09-01",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/Ga7eSUkFZBQ/hqdefault.jpg",
-    "youtubeId": "Ga7eSUkFZBQ",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Ga7eSUkFZBQ"
-  },
-  {
     "id": "illit-toki-yo-tomare",
     "title": "Toki Yo Tomare",
     "artist": "ILLIT",
@@ -11336,32 +10049,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=OOeh9-kViHk"
   },
   {
-    "id": "aespa-rich-man-2",
-    "title": "Rich Man (English Version)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Rich Man (English Version)",
-    "releaseDate": "2025-09-12",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/afaBdMRxN-g/hqdefault.jpg",
-    "youtubeId": "afaBdMRxN-g",
-    "youtubeUrl": "https://www.youtube.com/watch?v=afaBdMRxN-g"
-  },
-  {
-    "id": "aespa-rich-man-3",
-    "title": "Rich Man (feat. Sevdaliza)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Rich Man (English Version)",
-    "releaseDate": "2025-09-12",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/9I9ZmURjmRM/hqdefault.jpg",
-    "youtubeId": "9I9ZmURjmRM",
-    "youtubeUrl": "https://www.youtube.com/watch?v=9I9ZmURjmRM"
-  },
-  {
     "id": "aespa-dollhouse-world",
     "title": "Dollhouse World",
     "artist": "aespa",
@@ -11401,19 +10088,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=FlpiE5vpEzY"
   },
   {
-    "id": "i-dle-fate-2",
-    "title": "Fate (Japanese Ver.)",
-    "artist": "i-dle",
-    "gender": "female",
-    "groupType": "group",
-    "album": "i-dle",
-    "releaseDate": "2025-10-03",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/ATK7gAaZTOM/hqdefault.jpg",
-    "youtubeId": "ATK7gAaZTOM",
-    "youtubeUrl": "https://www.youtube.com/watch?v=ATK7gAaZTOM"
-  },
-  {
     "id": "i-dle-invincible",
     "title": "Invincible",
     "artist": "i-dle",
@@ -11425,19 +10099,6 @@
     "cover": "https://i.ytimg.com/vi/BiaPFyAu7t0/hqdefault.jpg",
     "youtubeId": "BiaPFyAu7t0",
     "youtubeUrl": "https://www.youtube.com/watch?v=BiaPFyAu7t0"
-  },
-  {
-    "id": "i-dle-queencard-2",
-    "title": "Queencard (Japanese Ver.)",
-    "artist": "i-dle",
-    "gender": "female",
-    "groupType": "group",
-    "album": "i-dle",
-    "releaseDate": "2025-10-03",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/FnDu_-mgV2M/hqdefault.jpg",
-    "youtubeId": "FnDu_-mgV2M",
-    "youtubeUrl": "https://www.youtube.com/watch?v=FnDu_-mgV2M"
   },
   {
     "id": "i-dle-where-do-we-go",
@@ -11466,32 +10127,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=h_S_Un3YoFo"
   },
   {
-    "id": "itzy-girls-will-be-girls-2",
-    "title": "Girls Will Be Girls (Japanese Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Collector",
-    "releaseDate": "2025-10-08",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/8rtcD6ypoWk/hqdefault.jpg",
-    "youtubeId": "8rtcD6ypoWk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=8rtcD6ypoWk"
-  },
-  {
-    "id": "itzy-gold-3",
-    "title": "GOLD (Japanese Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Collector",
-    "releaseDate": "2025-10-08",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/B9CWcAqb6YA/hqdefault.jpg",
-    "youtubeId": "B9CWcAqb6YA",
-    "youtubeUrl": "https://www.youtube.com/watch?v=B9CWcAqb6YA"
-  },
-  {
     "id": "itzy-i-i-know-me",
     "title": "I. I. Know Me",
     "artist": "ITZY",
@@ -11503,32 +10138,6 @@
     "cover": "https://i.ytimg.com/vi/UqBrsVOiaMo/hqdefault.jpg",
     "youtubeId": "UqBrsVOiaMo",
     "youtubeUrl": "https://www.youtube.com/watch?v=UqBrsVOiaMo"
-  },
-  {
-    "id": "itzy-imaginary-friend-3",
-    "title": "Imaginary Friend (Japanese Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Collector",
-    "releaseDate": "2025-10-08",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/ooOeZv09pr0/hqdefault.jpg",
-    "youtubeId": "ooOeZv09pr0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=ooOeZv09pr0"
-  },
-  {
-    "id": "itzy-no-biggie-3",
-    "title": "No Biggie (Final Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Collector",
-    "releaseDate": "2025-10-08",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/hvnK8d9vhl8/hqdefault.jpg",
-    "youtubeId": "hvnK8d9vhl8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=hvnK8d9vhl8"
   },
   {
     "id": "itzy-out-of-season",
@@ -11895,32 +10504,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=TvVtYaqCni8"
   },
   {
-    "id": "le-spaghetti-3",
-    "title": "SPAGHETTI (feat. j-hope of BTS) (English ver.)",
-    "artist": "LE SSERAFIM",
-    "gender": "female",
-    "groupType": "group",
-    "album": "SPAGHETTI",
-    "releaseDate": "2025-10-24",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/Qzs3rT4MwNw/hqdefault.jpg",
-    "youtubeId": "Qzs3rT4MwNw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Qzs3rT4MwNw"
-  },
-  {
-    "id": "le-spaghetti-2",
-    "title": "SPAGHETTI (Member ver.)",
-    "artist": "LE SSERAFIM",
-    "gender": "female",
-    "groupType": "group",
-    "album": "SPAGHETTI",
-    "releaseDate": "2025-10-24",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/8Cp-8gZ4mnE/hqdefault.jpg",
-    "youtubeId": "8Cp-8gZ4mnE",
-    "youtubeUrl": "https://www.youtube.com/watch?v=8Cp-8gZ4mnE"
-  },
-  {
     "id": "illit-secret-quest",
     "title": "Secret Quest",
     "artist": "ILLIT",
@@ -11945,71 +10528,6 @@
     "cover": "https://i.ytimg.com/vi/j6OqLm0lQ68/hqdefault.jpg",
     "youtubeId": "j6OqLm0lQ68",
     "youtubeUrl": "https://www.youtube.com/watch?v=j6OqLm0lQ68"
-  },
-  {
-    "id": "kiss-midas-touch-2",
-    "title": "Midas Touch (Japanese Ver.)",
-    "artist": "KISS OF LIFE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "TOKYO MISSION START",
-    "releaseDate": "2025-11-05",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/7kMOgwe-DCo/hqdefault.jpg",
-    "youtubeId": "7kMOgwe-DCo",
-    "youtubeUrl": "https://www.youtube.com/watch?v=7kMOgwe-DCo"
-  },
-  {
-    "id": "kiss-nobody-knows-2",
-    "title": "Nobody Knows (Remix)",
-    "artist": "KISS OF LIFE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "TOKYO MISSION START",
-    "releaseDate": "2025-11-05",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/byl5tbmKjh8/hqdefault.jpg",
-    "youtubeId": "byl5tbmKjh8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=byl5tbmKjh8"
-  },
-  {
-    "id": "kiss-r-e-m-2",
-    "title": "R.E.M (Remix)",
-    "artist": "KISS OF LIFE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "TOKYO MISSION START",
-    "releaseDate": "2025-11-05",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/t2K_xnDqHZs/hqdefault.jpg",
-    "youtubeId": "t2K_xnDqHZs",
-    "youtubeUrl": "https://www.youtube.com/watch?v=t2K_xnDqHZs"
-  },
-  {
-    "id": "kiss-shhh-2",
-    "title": "Shhh (Japanese Ver.)",
-    "artist": "KISS OF LIFE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "TOKYO MISSION START",
-    "releaseDate": "2025-11-05",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/1w_8Mfp_30Q/hqdefault.jpg",
-    "youtubeId": "1w_8Mfp_30Q",
-    "youtubeUrl": "https://www.youtube.com/watch?v=1w_8Mfp_30Q"
-  },
-  {
-    "id": "kiss-sticky-2",
-    "title": "Sticky (Japanese Ver.)",
-    "artist": "KISS OF LIFE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "TOKYO MISSION START",
-    "releaseDate": "2025-11-05",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/mU-QQZqQEe0/hqdefault.jpg",
-    "youtubeId": "mU-QQZqQEe0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=mU-QQZqQEe0"
   },
   {
     "id": "itzy-8-bit-heart",
@@ -12140,19 +10658,6 @@
     "cover": "https://i.ytimg.com/vi/1Zw8RQmVJoM/hqdefault.jpg",
     "youtubeId": "1Zw8RQmVJoM",
     "youtubeUrl": "https://www.youtube.com/watch?v=1Zw8RQmVJoM"
-  },
-  {
-    "id": "kiss-lucky-2",
-    "title": "Lucky (Korean Ver.)",
-    "artist": "KISS OF LIFE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Lucky (Korean Ver.)",
-    "releaseDate": "2025-11-18",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/uy9ufNDDIs8/hqdefault.jpg",
-    "youtubeId": "uy9ufNDDIs8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=uy9ufNDDIs8"
   },
   {
     "id": "illit-not-cute-anymore",
@@ -12779,19 +11284,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=DYgE3SGPEqk"
   },
   {
-    "id": "stayc-stereotype",
-    "title": "STEREOTYPE (Chinese ver.)",
-    "artist": "STAYC",
-    "gender": "female",
-    "groupType": "group",
-    "album": "STEREOTYPE (Chinese ver.)",
-    "releaseDate": "2026-02-05",
-    "month": 2,
-    "cover": "https://i.ytimg.com/vi/dEbfxySVg0w/hqdefault.jpg",
-    "youtubeId": "dEbfxySVg0w",
-    "youtubeUrl": "https://www.youtube.com/watch?v=dEbfxySVg0w"
-  },
-  {
     "id": "jennie-dracula",
     "title": "Dracula (JENNIE Remix)",
     "artist": "JENNIE",
@@ -12816,19 +11308,6 @@
     "cover": "https://i.ytimg.com/vi/Cj1DkOrjLDg/hqdefault.jpg",
     "youtubeId": "Cj1DkOrjLDg",
     "youtubeUrl": "https://www.youtube.com/watch?v=Cj1DkOrjLDg"
-  },
-  {
-    "id": "wendy-my-everything-2",
-    "title": "My Everything (Inst.)",
-    "artist": "WENDY",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "No tail to tell, Pt. 5 (Original Soundtrack)",
-    "releaseDate": "2026-02-07",
-    "month": 2,
-    "cover": "https://i.ytimg.com/vi/eiGZqx9e-Ms/hqdefault.jpg",
-    "youtubeId": "eiGZqx9e-Ms",
-    "youtubeUrl": "https://www.youtube.com/watch?v=eiGZqx9e-Ms"
   },
   {
     "id": "chung-ha-save-me",
@@ -12948,84 +11427,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=uo7Mg9pJskw"
   },
   {
-    "id": "stayc-asap",
-    "title": "ASAP (Japanese Ver.)",
-    "artist": "STAYC",
-    "gender": "female",
-    "groupType": "group",
-    "album": "STAY ALIVE",
-    "releaseDate": "2026-02-11",
-    "month": 2,
-    "cover": "https://i.ytimg.com/vi/nntRIiGYAdE/hqdefault.jpg",
-    "youtubeId": "nntRIiGYAdE",
-    "youtubeUrl": "https://www.youtube.com/watch?v=nntRIiGYAdE"
-  },
-  {
-    "id": "stayc-bebe",
-    "title": "BEBE (Japanese Ver.)",
-    "artist": "STAYC",
-    "gender": "female",
-    "groupType": "group",
-    "album": "STAY ALIVE",
-    "releaseDate": "2026-02-11",
-    "month": 2,
-    "cover": "https://i.ytimg.com/vi/Vktq7JZJscs/hqdefault.jpg",
-    "youtubeId": "Vktq7JZJscs",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Vktq7JZJscs"
-  },
-  {
-    "id": "stayc-bubble",
-    "title": "Bubble (Japanese Ver.)",
-    "artist": "STAYC",
-    "gender": "female",
-    "groupType": "group",
-    "album": "STAY ALIVE",
-    "releaseDate": "2026-02-11",
-    "month": 2,
-    "cover": "https://i.ytimg.com/vi/qSi6tAYhGxE/hqdefault.jpg",
-    "youtubeId": "qSi6tAYhGxE",
-    "youtubeUrl": "https://www.youtube.com/watch?v=qSi6tAYhGxE"
-  },
-  {
-    "id": "stayc-cheeky-icy-thang",
-    "title": "Cheeky Icy Thang (Japanese Ver.)",
-    "artist": "STAYC",
-    "gender": "female",
-    "groupType": "group",
-    "album": "STAY ALIVE",
-    "releaseDate": "2026-02-11",
-    "month": 2,
-    "cover": "https://i.ytimg.com/vi/XAIwObznKss/hqdefault.jpg",
-    "youtubeId": "XAIwObznKss",
-    "youtubeUrl": "https://www.youtube.com/watch?v=XAIwObznKss"
-  },
-  {
-    "id": "stayc-gpt",
-    "title": "GPT (Japanese Ver.)",
-    "artist": "STAYC",
-    "gender": "female",
-    "groupType": "group",
-    "album": "STAY ALIVE",
-    "releaseDate": "2026-02-11",
-    "month": 2,
-    "cover": "https://i.ytimg.com/vi/ND6ucvW8tkU/hqdefault.jpg",
-    "youtubeId": "ND6ucvW8tkU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=ND6ucvW8tkU"
-  },
-  {
-    "id": "stayc-i-want-it",
-    "title": "I WANT IT (Japanese Ver.)",
-    "artist": "STAYC",
-    "gender": "female",
-    "groupType": "group",
-    "album": "STAY ALIVE",
-    "releaseDate": "2026-02-11",
-    "month": 2,
-    "cover": "https://i.ytimg.com/vi/JCaZ8H-Ldp0/hqdefault.jpg",
-    "youtubeId": "JCaZ8H-Ldp0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=JCaZ8H-Ldp0"
-  },
-  {
     "id": "stayc-lit",
     "title": "LIT",
     "artist": "STAYC",
@@ -13115,45 +11516,6 @@
     "cover": "https://i.ytimg.com/vi/Ecbhr2ytMVs/hqdefault.jpg",
     "youtubeId": "Ecbhr2ytMVs",
     "youtubeUrl": "https://www.youtube.com/watch?v=Ecbhr2ytMVs"
-  },
-  {
-    "id": "stayc-stay-with-me",
-    "title": "Stay WITH me (Japanese Ver.)",
-    "artist": "STAYC",
-    "gender": "female",
-    "groupType": "group",
-    "album": "STAY ALIVE",
-    "releaseDate": "2026-02-11",
-    "month": 2,
-    "cover": "https://i.ytimg.com/vi/vJiFqqvFGGE/hqdefault.jpg",
-    "youtubeId": "vJiFqqvFGGE",
-    "youtubeUrl": "https://www.youtube.com/watch?v=vJiFqqvFGGE"
-  },
-  {
-    "id": "stayc-stereotype-2",
-    "title": "STEREOTYPE (Japanese Ver.)",
-    "artist": "STAYC",
-    "gender": "female",
-    "groupType": "group",
-    "album": "STAY ALIVE",
-    "releaseDate": "2026-02-11",
-    "month": 2,
-    "cover": "https://i.ytimg.com/vi/jhawTr6McU4/hqdefault.jpg",
-    "youtubeId": "jhawTr6McU4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=jhawTr6McU4"
-  },
-  {
-    "id": "stayc-teddy-bear",
-    "title": "Teddy Bear (Japanese Ver.)",
-    "artist": "STAYC",
-    "gender": "female",
-    "groupType": "group",
-    "album": "STAY ALIVE",
-    "releaseDate": "2026-02-11",
-    "month": 2,
-    "cover": "https://i.ytimg.com/vi/2Tc76nm7fO8/hqdefault.jpg",
-    "youtubeId": "2Tc76nm7fO8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=2Tc76nm7fO8"
   },
   {
     "id": "stayc-tell-me-now",
@@ -13481,19 +11843,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=c70TkZH7fr0"
   },
   {
-    "id": "rescene-busy-boy-2",
-    "title": "Busy Boy (Inst.)",
-    "artist": "RESCENE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "[RESCENE X ???]",
-    "releaseDate": "2026-02-27",
-    "month": 2,
-    "cover": "https://i.ytimg.com/vi/1gvTKPTYLE8/hqdefault.jpg",
-    "youtubeId": "1gvTKPTYLE8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=1gvTKPTYLE8"
-  },
-  {
     "id": "rescene-higher",
     "title": "Higher",
     "artist": "RESCENE",
@@ -13509,19 +11858,6 @@
   {
     "id": "wendy-emotions",
     "title": "EMOTIONS",
-    "artist": "WENDY",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "EMOTIONS",
-    "releaseDate": "2026-02-27",
-    "month": 2,
-    "cover": "https://i.ytimg.com/vi/RdNZqHm0-i8/hqdefault.jpg",
-    "youtubeId": "RdNZqHm0-i8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=RdNZqHm0-i8"
-  },
-  {
-    "id": "wendy-emotions-2",
-    "title": "EMOTIONS (Inst.)",
     "artist": "WENDY",
     "gender": "female",
     "groupType": "solo",
@@ -13598,19 +11934,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=ICjKneyzXKc"
   },
   {
-    "id": "h1-key-not-like-a-movie-2",
-    "title": "Not Like a Movie",
-    "artist": "H1-KEY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Lovechapter",
-    "releaseDate": "2026-03-05",
-    "month": 3,
-    "cover": "https://i.ytimg.com/vi/izGJjwhCEaI/hqdefault.jpg",
-    "youtubeId": "izGJjwhCEaI",
-    "youtubeUrl": "https://www.youtube.com/watch?v=izGJjwhCEaI"
-  },
-  {
     "id": "h1-key-romantic-limit-exceeded",
     "title": "Romantic Limit Exceeded",
     "artist": "H1-KEY",
@@ -13663,34 +11986,8 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=JtkIh-MQjvc"
   },
   {
-    "id": "jennie-damn-right",
-    "title": "Damn Right (Just JENNIE)",
-    "artist": "JENNIE",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Ruby (The Complete Collection)",
-    "releaseDate": "2026-03-06",
-    "month": 3,
-    "cover": "https://i.ytimg.com/vi/JtkIh-MQjvc/hqdefault.jpg",
-    "youtubeId": "JtkIh-MQjvc",
-    "youtubeUrl": "https://www.youtube.com/watch?v=JtkIh-MQjvc"
-  },
-  {
     "id": "jennie-extral-2",
     "title": "ExtraL (feat. Doechii)",
-    "artist": "JENNIE",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Ruby (The Complete Collection)",
-    "releaseDate": "2026-03-06",
-    "month": 3,
-    "cover": "https://i.ytimg.com/vi/Fm9a1BmPWNU/hqdefault.jpg",
-    "youtubeId": "Fm9a1BmPWNU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Fm9a1BmPWNU"
-  },
-  {
-    "id": "jennie-extral",
-    "title": "ExtraL (Just JENNIE)",
     "artist": "JENNIE",
     "gender": "female",
     "groupType": "solo",
@@ -13741,19 +12038,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=47XRNKTEE2M"
   },
   {
-    "id": "jennie-handlebars",
-    "title": "Handlebars (Just JENNIE)",
-    "artist": "JENNIE",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Ruby (The Complete Collection)",
-    "releaseDate": "2026-03-06",
-    "month": 3,
-    "cover": "https://i.ytimg.com/vi/47XRNKTEE2M/hqdefault.jpg",
-    "youtubeId": "47XRNKTEE2M",
-    "youtubeUrl": "https://www.youtube.com/watch?v=47XRNKTEE2M"
-  },
-  {
     "id": "jennie-intro-jane-with-fkj",
     "title": "Intro : JANE with FKJ",
     "artist": "JENNIE",
@@ -13780,47 +12064,8 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=9xq3BYnGPwo"
   },
   {
-    "id": "jennie-like-jennie-2",
-    "title": "like JENNIE (EDM Remix)",
-    "artist": "JENNIE",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Ruby (The Complete Collection)",
-    "releaseDate": "2026-03-06",
-    "month": 3,
-    "cover": "https://i.ytimg.com/vi/2hGSbrl2kWA/hqdefault.jpg",
-    "youtubeId": "2hGSbrl2kWA",
-    "youtubeUrl": "https://www.youtube.com/watch?v=2hGSbrl2kWA"
-  },
-  {
-    "id": "jennie-like-jennie-3",
-    "title": "like JENNIE (Extended Remix)",
-    "artist": "JENNIE",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Ruby (The Complete Collection)",
-    "releaseDate": "2026-03-06",
-    "month": 3,
-    "cover": "https://i.ytimg.com/vi/9xq3BYnGPwo/hqdefault.jpg",
-    "youtubeId": "9xq3BYnGPwo",
-    "youtubeUrl": "https://www.youtube.com/watch?v=9xq3BYnGPwo"
-  },
-  {
     "id": "jennie-love-hangover-2",
     "title": "Love Hangover (feat. Dominic Fike)",
-    "artist": "JENNIE",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Ruby (The Complete Collection)",
-    "releaseDate": "2026-03-06",
-    "month": 3,
-    "cover": "https://i.ytimg.com/vi/HfTsVbtZ8Bk/hqdefault.jpg",
-    "youtubeId": "HfTsVbtZ8Bk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=HfTsVbtZ8Bk"
-  },
-  {
-    "id": "jennie-love-hangover",
-    "title": "Love Hangover (Just JENNIE)",
     "artist": "JENNIE",
     "gender": "female",
     "groupType": "solo",
@@ -14053,32 +12298,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=M7RRVzID9lo"
   },
   {
-    "id": "rescene-busy-boy-3",
-    "title": "Busy Boy (Galantis Remix)",
-    "artist": "RESCENE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Busy Boy (Galantis Remix)",
-    "releaseDate": "2026-03-12",
-    "month": 3,
-    "cover": "https://i.ytimg.com/vi/tSCde4Aa2lg/hqdefault.jpg",
-    "youtubeId": "tSCde4Aa2lg",
-    "youtubeUrl": "https://www.youtube.com/watch?v=tSCde4Aa2lg"
-  },
-  {
-    "id": "yena-catch-catch-2",
-    "title": "Catch Catch (Sped Up)",
-    "artist": "Yena",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Catch Catch (Sped Up)",
-    "releaseDate": "2026-03-17",
-    "month": 3,
-    "cover": "https://i.ytimg.com/vi/ZTXWmB--TUA/hqdefault.jpg",
-    "youtubeId": "ZTXWmB--TUA",
-    "youtubeUrl": "https://www.youtube.com/watch?v=ZTXWmB--TUA"
-  },
-  {
     "id": "yuna-b-boy",
     "title": "B-Boy",
     "artist": "Yuna",
@@ -14220,32 +12439,6 @@
     "cover": "https://i.ytimg.com/vi/-aORF79U4FE/hqdefault.jpg",
     "youtubeId": "-aORF79U4FE",
     "youtubeUrl": "https://www.youtube.com/watch?v=-aORF79U4FE"
-  },
-  {
-    "id": "hearts2hearts-rude-4",
-    "title": "RUDE! (Silly Silky Remix)",
-    "artist": "Hearts2Hearts",
-    "gender": "female",
-    "groupType": "group",
-    "album": "iScreaM Vol.39 : RUDE! Remixes",
-    "releaseDate": "2026-03-27",
-    "month": 3,
-    "cover": "https://i.ytimg.com/vi/BHzuNVhoIFw/hqdefault.jpg",
-    "youtubeId": "BHzuNVhoIFw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=BHzuNVhoIFw"
-  },
-  {
-    "id": "hearts2hearts-rude-5",
-    "title": "RUDE! (yunji Remix)",
-    "artist": "Hearts2Hearts",
-    "gender": "female",
-    "groupType": "group",
-    "album": "iScreaM Vol.39 : RUDE! Remixes",
-    "releaseDate": "2026-03-27",
-    "month": 3,
-    "cover": "https://i.ytimg.com/vi/EU8zYwRc9js/hqdefault.jpg",
-    "youtubeId": "EU8zYwRc9js",
-    "youtubeUrl": "https://www.youtube.com/watch?v=EU8zYwRc9js"
   },
   {
     "id": "irene-best-believe",
@@ -14456,19 +12649,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=xP_nrIzsH-8"
   },
   {
-    "id": "somin-backseat-2",
-    "title": "Backseat (Inst.)",
-    "artist": "Somin",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Unveil",
-    "releaseDate": "2026-04-02",
-    "month": 4,
-    "cover": "https://i.ytimg.com/vi/A8ZIrOQWLEQ/hqdefault.jpg",
-    "youtubeId": "A8ZIrOQWLEQ",
-    "youtubeUrl": "https://www.youtube.com/watch?v=A8ZIrOQWLEQ"
-  },
-  {
     "id": "somin-closure",
     "title": "Closure",
     "artist": "Somin",
@@ -14625,19 +12805,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=YEMBk076jGM"
   },
   {
-    "id": "illit-bubee-2",
-    "title": "Bubee (Korean Ver.)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Bubee (Korean Ver.)",
-    "releaseDate": "2026-04-13",
-    "month": 4,
-    "cover": "https://i.ytimg.com/vi/2QzmWUOD94w/hqdefault.jpg",
-    "youtubeId": "2QzmWUOD94w",
-    "youtubeUrl": "https://www.youtube.com/watch?v=2QzmWUOD94w"
-  },
-  {
     "id": "miyeon-bloom-again",
     "title": "Bloom Again (Prod by Yoon Ilsang)",
     "artist": "Miyeon",
@@ -14649,19 +12816,6 @@
     "cover": "https://i.ytimg.com/vi/KaOumNboHz4/hqdefault.jpg",
     "youtubeId": "KaOumNboHz4",
     "youtubeUrl": "https://www.youtube.com/watch?v=KaOumNboHz4"
-  },
-  {
-    "id": "miyeon-bloom-again-2",
-    "title": "Bloom Again (Prod by Yoon Ilsang) (Instrumental)",
-    "artist": "Miyeon",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Bloom Again",
-    "releaseDate": "2026-04-13",
-    "month": 4,
-    "cover": "https://i.ytimg.com/vi/NYhrMoXOEkM/hqdefault.jpg",
-    "youtubeId": "NYhrMoXOEkM",
-    "youtubeUrl": "https://www.youtube.com/watch?v=NYhrMoXOEkM"
   },
   {
     "id": "ifeye-forever-us",
@@ -14820,19 +12974,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=_4MOByKY5eM"
   },
   {
-    "id": "yves-nail-2",
-    "title": "NAIL (feat. Lolo Zouaï)",
-    "artist": "Yves",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Nail",
-    "releaseDate": "2026-04-17",
-    "month": 4,
-    "cover": "https://i.ytimg.com/vi/04l_GY_v5Wk/hqdefault.jpg",
-    "youtubeId": "04l_GY_v5Wk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=04l_GY_v5Wk"
-  },
-  {
     "id": "i-dle-hide-and-seek",
     "title": "HIDE AND SEEK",
     "artist": "i-dle",
@@ -14859,19 +13000,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=a2grcJdfXmY"
   },
   {
-    "id": "yena-catch-catch-3",
-    "title": "Catch Catch (Chinese Ver.)",
-    "artist": "Yena",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Catch Catch (Chinese Ver.)",
-    "releaseDate": "2026-04-25",
-    "month": 4,
-    "cover": "https://i.ytimg.com/vi/eV25pep1Eng/hqdefault.jpg",
-    "youtubeId": "eV25pep1Eng",
-    "youtubeUrl": "https://www.youtube.com/watch?v=eV25pep1Eng"
-  },
-  {
     "id": "taeyeon-pieces",
     "title": "Pieces",
     "artist": "TAEYEON",
@@ -14883,19 +13011,6 @@
     "cover": "https://i.ytimg.com/vi/gPntEbv7lws/hqdefault.jpg",
     "youtubeId": "gPntEbv7lws",
     "youtubeUrl": "https://www.youtube.com/watch?v=gPntEbv7lws"
-  },
-  {
-    "id": "taeyeon-pieces-2",
-    "title": "Pieces (Inst.)",
-    "artist": "TAEYEON",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "We Are All Trying Here (Original Soundtrack) Part.3",
-    "releaseDate": "2026-04-26",
-    "month": 4,
-    "cover": "https://i.ytimg.com/vi/DRKdYveYJEY/hqdefault.jpg",
-    "youtubeId": "DRKdYveYJEY",
-    "youtubeUrl": "https://www.youtube.com/watch?v=DRKdYveYJEY"
   },
   {
     "id": "qwer-bad-habit",
@@ -15184,19 +13299,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=m1ADZtQbStU"
   },
   {
-    "id": "jennie-dracula-2",
-    "title": "Dracula (JENNIE Remix Instrumental)",
-    "artist": "JENNIE",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Dracula (with JENNIE) + Instrumental",
-    "releaseDate": "2026-05-01",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/7dcFOFNBMyw/hqdefault.jpg",
-    "youtubeId": "7dcFOFNBMyw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=7dcFOFNBMyw"
-  },
-  {
     "id": "babymonster-choom",
     "title": "Choom",
     "artist": "BABYMONSTER",
@@ -15327,19 +13429,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=f8viaSz6hiU"
   },
   {
-    "id": "billlie-soupasta-2",
-    "title": "SOUPASTA (unconscious remix)",
-    "artist": "Billlie",
-    "gender": "female",
-    "groupType": "group",
-    "album": "The Collective Soul and Unconscious: Chapter Two",
-    "releaseDate": "2026-05-06",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/VMZLZcpXhB0/hqdefault.jpg",
-    "youtubeId": "VMZLZcpXhB0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=VMZLZcpXhB0"
-  },
-  {
     "id": "billlie-tbd",
     "title": "TBD",
     "artist": "Billlie",
@@ -15366,19 +13455,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=sHRSiPhOT28"
   },
   {
-    "id": "billlie-work-2",
-    "title": "WORK (anonymous remix)",
-    "artist": "Billlie",
-    "gender": "female",
-    "groupType": "group",
-    "album": "The Collective Soul and Unconscious: Chapter Two",
-    "releaseDate": "2026-05-06",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/U3Mi6xgb1ow/hqdefault.jpg",
-    "youtubeId": "U3Mi6xgb1ow",
-    "youtubeUrl": "https://www.youtube.com/watch?v=U3Mi6xgb1ow"
-  },
-  {
     "id": "billlie-zap",
     "title": "ZAP",
     "artist": "Billlie",
@@ -15390,19 +13466,6 @@
     "cover": "https://i.ytimg.com/vi/iqCx5RfI6Tw/hqdefault.jpg",
     "youtubeId": "iqCx5RfI6Tw",
     "youtubeUrl": "https://www.youtube.com/watch?v=iqCx5RfI6Tw"
-  },
-  {
-    "id": "billlie-zap-2",
-    "title": "ZAP (ultraviolet remix)",
-    "artist": "Billlie",
-    "gender": "female",
-    "groupType": "group",
-    "album": "The Collective Soul and Unconscious: Chapter Two",
-    "releaseDate": "2026-05-06",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/e6nGat8EVOI/hqdefault.jpg",
-    "youtubeId": "e6nGat8EVOI",
-    "youtubeUrl": "https://www.youtube.com/watch?v=e6nGat8EVOI"
   },
   {
     "id": "nayeon-love-is-enough",
@@ -15429,32 +13492,6 @@
     "cover": "https://i.ytimg.com/vi/_ap9VI9sEVY/hqdefault.jpg",
     "youtubeId": "_ap9VI9sEVY",
     "youtubeUrl": "https://www.youtube.com/watch?v=_ap9VI9sEVY"
-  },
-  {
-    "id": "aespa-wda",
-    "title": "WDA (Whole Different Animal)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Lemonade",
-    "releaseDate": "2026-05-11",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/iTJSbJtS8MU/hqdefault.jpg",
-    "youtubeId": "iTJSbJtS8MU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=iTJSbJtS8MU"
-  },
-  {
-    "id": "aespa-wda-2",
-    "title": "WDA (Whole Different Animal) (feat. G-Dragon)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "WDA (Whole Different Animal)",
-    "releaseDate": "2026-05-11",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/iTJSbJtS8MU/hqdefault.jpg",
-    "youtubeId": "iTJSbJtS8MU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=iTJSbJtS8MU"
   },
   {
     "id": "nmixx-different-girl",
@@ -15522,32 +13559,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=HvbggieqqUk"
   },
   {
-    "id": "jennie-dracula-3",
-    "title": "Dracula (JENNIE Remix - Boys Noize Disko Version)",
-    "artist": "JENNIE",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Dracula (with JENNIE) (Boys Noize Disko Version)",
-    "releaseDate": "2026-05-12",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/NiNXwI_Y1So/hqdefault.jpg",
-    "youtubeId": "NiNXwI_Y1So",
-    "youtubeUrl": "https://www.youtube.com/watch?v=NiNXwI_Y1So"
-  },
-  {
-    "id": "itzy-asylum",
-    "title": "Asylum",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Motto",
-    "releaseDate": "2026-05-18",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/cmbBWMjqdfY/hqdefault.jpg",
-    "youtubeId": "cmbBWMjqdfY",
-    "youtubeUrl": "https://www.youtube.com/watch?v=cmbBWMjqdfY"
-  },
-  {
     "id": "itzy-asylum-2",
     "title": "Asylum (LIA)",
     "artist": "ITZY",
@@ -15572,19 +13583,6 @@
     "cover": "https://i.ytimg.com/vi/2tSwKws79s8/hqdefault.jpg",
     "youtubeId": "2tSwKws79s8",
     "youtubeUrl": "https://www.youtube.com/watch?v=2tSwKws79s8"
-  },
-  {
-    "id": "itzy-look",
-    "title": "LOOK",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Motto",
-    "releaseDate": "2026-05-18",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/DWTxFRw9rl0/hqdefault.jpg",
-    "youtubeId": "DWTxFRw9rl0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=DWTxFRw9rl0"
   },
   {
     "id": "itzy-look-2",
@@ -15613,19 +13611,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=1jKnI_ib8c8"
   },
   {
-    "id": "itzy-pocket",
-    "title": "Pocket",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Motto",
-    "releaseDate": "2026-05-18",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/R2R_sk1yrQs/hqdefault.jpg",
-    "youtubeId": "R2R_sk1yrQs",
-    "youtubeUrl": "https://www.youtube.com/watch?v=R2R_sk1yrQs"
-  },
-  {
     "id": "itzy-pocket-2",
     "title": "Pocket (YEJI)",
     "artist": "ITZY",
@@ -15639,19 +13624,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=R2R_sk1yrQs"
   },
   {
-    "id": "itzy-tangerine",
-    "title": "Tangerine",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Motto",
-    "releaseDate": "2026-05-18",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/HFvvX_KrLS0/hqdefault.jpg",
-    "youtubeId": "HFvvX_KrLS0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=HFvvX_KrLS0"
-  },
-  {
     "id": "itzy-tangerine-2",
     "title": "Tangerine (YUNA)",
     "artist": "ITZY",
@@ -15663,19 +13635,6 @@
     "cover": "https://i.ytimg.com/vi/HFvvX_KrLS0/hqdefault.jpg",
     "youtubeId": "HFvvX_KrLS0",
     "youtubeUrl": "https://www.youtube.com/watch?v=HFvvX_KrLS0"
-  },
-  {
-    "id": "itzy-undefined",
-    "title": "Undefined",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Motto",
-    "releaseDate": "2026-05-18",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/BPJayDTuF38/hqdefault.jpg",
-    "youtubeId": "BPJayDTuF38",
-    "youtubeUrl": "https://www.youtube.com/watch?v=BPJayDTuF38"
   },
   {
     "id": "itzy-undefined-2",
@@ -15808,58 +13767,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=safzyuZNCGI"
   },
   {
-    "id": "itzy-motto-2",
-    "title": "Motto (Band Version)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Motto (Remixes)",
-    "releaseDate": "2026-05-22",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/57_uK73Bl8o/hqdefault.jpg",
-    "youtubeId": "57_uK73Bl8o",
-    "youtubeUrl": "https://www.youtube.com/watch?v=57_uK73Bl8o"
-  },
-  {
-    "id": "itzy-motto-3",
-    "title": "Motto (English Version)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Motto (Remixes)",
-    "releaseDate": "2026-05-22",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/sO_1HFO36QM/hqdefault.jpg",
-    "youtubeId": "sO_1HFO36QM",
-    "youtubeUrl": "https://www.youtube.com/watch?v=sO_1HFO36QM"
-  },
-  {
-    "id": "itzy-motto-4",
-    "title": "Motto (Instrumental)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Motto (Remixes)",
-    "releaseDate": "2026-05-22",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/MnkUJKOL8d8/hqdefault.jpg",
-    "youtubeId": "MnkUJKOL8d8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=MnkUJKOL8d8"
-  },
-  {
-    "id": "itzy-motto-5",
-    "title": "Motto (Unplugged Version)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Motto (Remixes)",
-    "releaseDate": "2026-05-22",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/1xPU_eML_bE/hqdefault.jpg",
-    "youtubeId": "1xPU_eML_bE",
-    "youtubeUrl": "https://www.youtube.com/watch?v=1xPU_eML_bE"
-  },
-  {
     "id": "le-sserafim-boompala",
     "title": "BOOMPALA",
     "artist": "LE SSERAFIM",
@@ -15990,19 +13897,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=OZtckkkd7HI"
   },
   {
-    "id": "ive-attitude",
-    "title": "Attitude (Japanese version)",
-    "artist": "IVE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Lucid Dream",
-    "releaseDate": "2026-05-27",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/EeV96djcwlg/hqdefault.jpg",
-    "youtubeId": "EeV96djcwlg",
-    "youtubeUrl": "https://www.youtube.com/watch?v=EeV96djcwlg"
-  },
-  {
     "id": "ive-jigsaw",
     "title": "Jigsaw",
     "artist": "IVE",
@@ -16014,32 +13908,6 @@
     "cover": "https://i.ytimg.com/vi/1cH5w9nHrRM/hqdefault.jpg",
     "youtubeId": "1cH5w9nHrRM",
     "youtubeUrl": "https://www.youtube.com/watch?v=1cH5w9nHrRM"
-  },
-  {
-    "id": "ive-rebel-heart",
-    "title": "Rebel Heart (Japanese version)",
-    "artist": "IVE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Lucid Dream",
-    "releaseDate": "2026-05-27",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/1R_bTTXfMCM/hqdefault.jpg",
-    "youtubeId": "1R_bTTXfMCM",
-    "youtubeUrl": "https://www.youtube.com/watch?v=1R_bTTXfMCM"
-  },
-  {
-    "id": "ive-thank-u",
-    "title": "Thank U (Japanese version)",
-    "artist": "IVE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Lucid Dream",
-    "releaseDate": "2026-05-27",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/UaCn-PGZfEs/hqdefault.jpg",
-    "youtubeId": "UaCn-PGZfEs",
-    "youtubeUrl": "https://www.youtube.com/watch?v=UaCn-PGZfEs"
   },
   {
     "id": "aespa-til-we-die",
@@ -16107,19 +13975,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=83C3TZ4Zm_o"
   },
   {
-    "id": "aespa-lemonade-2",
-    "title": "LEMONADE (Feat. Becky G)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Lemonade",
-    "releaseDate": "2026-05-29",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/9eQpTdEeZcE/hqdefault.jpg",
-    "youtubeId": "9eQpTdEeZcE",
-    "youtubeUrl": "https://www.youtube.com/watch?v=9eQpTdEeZcE"
-  },
-  {
     "id": "aespa-my-plan",
     "title": "My Plan",
     "artist": "aespa",
@@ -16172,17 +14027,17 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=xcFbyuzd9S8"
   },
   {
-    "id": "aespa-switchblade-2",
-    "title": "Switchblade (feat. Ty Dolla $ign)",
+    "id": "aespa-wda",
+    "title": "WDA (Whole Different Animal) (feat. G-Dragon)",
     "artist": "aespa",
     "gender": "female",
     "groupType": "group",
     "album": "Lemonade",
     "releaseDate": "2026-05-29",
     "month": 5,
-    "cover": "https://i.ytimg.com/vi/sVwYpHqdt3o/hqdefault.jpg",
-    "youtubeId": "sVwYpHqdt3o",
-    "youtubeUrl": "https://www.youtube.com/watch?v=sVwYpHqdt3o"
+    "cover": "https://i.ytimg.com/vi/iTJSbJtS8MU/hqdefault.jpg",
+    "youtubeId": "iTJSbJtS8MU",
+    "youtubeUrl": "https://www.youtube.com/watch?v=iTJSbJtS8MU"
   },
   {
     "id": "nmixx-caution",
@@ -16191,19 +14046,6 @@
     "gender": "female",
     "groupType": "group",
     "album": "K-Pops! (Music from and inspired by K-Pops! Motion Picture)",
-    "releaseDate": "2026-05-29",
-    "month": 5,
-    "cover": "https://i.ytimg.com/vi/eJd4ii5avNw/hqdefault.jpg",
-    "youtubeId": "eJd4ii5avNw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=eJd4ii5avNw"
-  },
-  {
-    "id": "nmixx-caution-2",
-    "title": "Caution (feat. Anderson .Paak)",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "K-POPS! (Music from and inspired by K-POPS! Motion Picture)",
     "releaseDate": "2026-05-29",
     "month": 5,
     "cover": "https://i.ytimg.com/vi/eJd4ii5avNw/hqdefault.jpg",
@@ -16222,19 +14064,6 @@
     "cover": "https://i.ytimg.com/vi/2EAJtSD0iAQ/hqdefault.jpg",
     "youtubeId": "2EAJtSD0iAQ",
     "youtubeUrl": "https://www.youtube.com/watch?v=2EAJtSD0iAQ"
-  },
-  {
-    "id": "aespa-lemonade-3",
-    "title": "LEMONADE (Zedd Remix)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "LEMONADE (Zedd Remix)",
-    "releaseDate": "2026-06-01",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/014lTQq10Bg/hqdefault.jpg",
-    "youtubeId": "014lTQq10Bg",
-    "youtubeUrl": "https://www.youtube.com/watch?v=014lTQq10Bg"
   },
   {
     "id": "fifty-fifty-carry-on",
@@ -16471,32 +14300,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=yWrc0WQ8jDY"
   },
   {
-    "id": "aespa-lemonade-4",
-    "title": "LEMONADE (Marlon Hoffstadt Remix)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "LEMONADE (Marlon Hoffstadt Remix)",
-    "releaseDate": "2026-06-02",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/4fFC_UDkLTA/hqdefault.jpg",
-    "youtubeId": "4fFC_UDkLTA",
-    "youtubeUrl": "https://www.youtube.com/watch?v=4fFC_UDkLTA"
-  },
-  {
-    "id": "aespa-lemonade-5",
-    "title": "LEMONADE (2Spade Remix)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "LEMONADE (2Spade Remix)",
-    "releaseDate": "2026-06-03",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/WS43sKm2dhs/hqdefault.jpg",
-    "youtubeId": "WS43sKm2dhs",
-    "youtubeUrl": "https://www.youtube.com/watch?v=WS43sKm2dhs"
-  },
-  {
     "id": "mamamoo-4-flowers",
     "title": "4 Flowers",
     "artist": "MAMAMOO",
@@ -16508,45 +14311,6 @@
     "cover": "https://i.ytimg.com/vi/PVzSI9PpkXc/hqdefault.jpg",
     "youtubeId": "PVzSI9PpkXc",
     "youtubeUrl": "https://www.youtube.com/watch?v=PVzSI9PpkXc"
-  },
-  {
-    "id": "mamamoo-4-flowers-2",
-    "title": "4 Flowers (Acoustic Remix)",
-    "artist": "MAMAMOO",
-    "gender": "female",
-    "groupType": "group",
-    "album": "4ward",
-    "releaseDate": "2026-06-04",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/56gK_eTxs3g/hqdefault.jpg",
-    "youtubeId": "56gK_eTxs3g",
-    "youtubeUrl": "https://www.youtube.com/watch?v=56gK_eTxs3g"
-  },
-  {
-    "id": "mamamoo-4-flowers-3",
-    "title": "4 Flowers (Inst.)",
-    "artist": "MAMAMOO",
-    "gender": "female",
-    "groupType": "group",
-    "album": "4ward",
-    "releaseDate": "2026-06-04",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/2NgOWXJ00p4/hqdefault.jpg",
-    "youtubeId": "2NgOWXJ00p4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=2NgOWXJ00p4"
-  },
-  {
-    "id": "mamamoo-4-flowers-4",
-    "title": "4 Flowers (Latin Remix)",
-    "artist": "MAMAMOO",
-    "gender": "female",
-    "groupType": "group",
-    "album": "4ward",
-    "releaseDate": "2026-06-04",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/_lZFtPn3S9o/hqdefault.jpg",
-    "youtubeId": "_lZFtPn3S9o",
-    "youtubeUrl": "https://www.youtube.com/watch?v=_lZFtPn3S9o"
   },
   {
     "id": "mamamoo-blooming",
@@ -16705,32 +14469,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=27C4pfRsf9g"
   },
   {
-    "id": "le-iconic-by-mistake-2",
-    "title": "ICONIC BY MISTAKE (Clean Edit)",
-    "artist": "LE SSERAFIM, ILLIT, KATSEYE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "ICONIC BY MISTAKE",
-    "releaseDate": "2026-06-12",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/__Eekse-djw/hqdefault.jpg",
-    "youtubeId": "__Eekse-djw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=__Eekse-djw"
-  },
-  {
-    "id": "le-iconic-by-mistake-3",
-    "title": "ICONIC BY MISTAKE (Instrumental)",
-    "artist": "LE SSERAFIM, ILLIT, KATSEYE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "ICONIC BY MISTAKE",
-    "releaseDate": "2026-06-12",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/tv5qmCP0c1A/hqdefault.jpg",
-    "youtubeId": "tv5qmCP0c1A",
-    "youtubeUrl": "https://www.youtube.com/watch?v=tv5qmCP0c1A"
-  },
-  {
     "id": "stayc-2-l0ve",
     "title": "2 L0VE",
     "artist": "STAYC",
@@ -16887,19 +14625,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=1VqxWNwgf5Q"
   },
   {
-    "id": "hearts2hearts-rude-2",
-    "title": "RUDE!",
-    "artist": "Hearts2Hearts",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Lemon Tang",
-    "releaseDate": "2026-06-22",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/F7sGJVUrkjQ/hqdefault.jpg",
-    "youtubeId": "F7sGJVUrkjQ",
-    "youtubeUrl": "https://www.youtube.com/watch?v=F7sGJVUrkjQ"
-  },
-  {
     "id": "hearts2hearts-secret-recipe",
     "title": "Secret Recipe",
     "artist": "Hearts2Hearts",
@@ -17043,19 +14768,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=tlxrIrffr0k"
   },
   {
-    "id": "taeyeon-bansanka-2",
-    "title": "Bansanka (Inst.)",
-    "artist": "TAEYEON",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "J-POP REMAKE Vol.1",
-    "releaseDate": "2026-06-29",
-    "month": 6,
-    "cover": "https://i.ytimg.com/vi/Qx8vK8ergy0/hqdefault.jpg",
-    "youtubeId": "Qx8vK8ergy0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Qx8vK8ergy0"
-  },
-  {
     "id": "choi-yoojung-perfect-target",
     "title": "Perfect Target",
     "artist": "Choi Yoojung",
@@ -17173,19 +14885,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=cVA96fkEcNY"
   },
   {
-    "id": "chuu-rule-2",
-    "title": "RULE (feat. Heize) (Inst.)",
-    "artist": "CHUU",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "RULE",
-    "releaseDate": "2026-07-02",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/_4uUgLF8Ljw/hqdefault.jpg",
-    "youtubeId": "_4uUgLF8Ljw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=_4uUgLF8Ljw"
-  },
-  {
     "id": "kiss-of-life-break-it",
     "title": "BREAK IT",
     "artist": "KISS OF LIFE",
@@ -17236,45 +14935,6 @@
     "cover": "https://i.ytimg.com/vi/tZOwVCYt6HM/hqdefault.jpg",
     "youtubeId": "tZOwVCYt6HM",
     "youtubeUrl": "https://www.youtube.com/watch?v=tZOwVCYt6HM"
-  },
-  {
-    "id": "i-dle-mono-2",
-    "title": "Mono (feat. skaiwater)",
-    "artist": "i-dle",
-    "gender": "female",
-    "groupType": "group",
-    "album": "We made",
-    "releaseDate": "2026-07-06",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/fADfH9K2N6k/hqdefault.jpg",
-    "youtubeId": "fADfH9K2N6k",
-    "youtubeUrl": "https://www.youtube.com/watch?v=fADfH9K2N6k"
-  },
-  {
-    "id": "i-dle-mono-4",
-    "title": "Mono (feat. skaiwater) (Mono ver.)",
-    "artist": "i-dle",
-    "gender": "female",
-    "groupType": "group",
-    "album": "We made",
-    "releaseDate": "2026-07-06",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/DYgE3SGPEqk/hqdefault.jpg",
-    "youtubeId": "DYgE3SGPEqk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=DYgE3SGPEqk"
-  },
-  {
-    "id": "i-dle-mono-3",
-    "title": "Mono (feat. skaiwater) (Mono ver.) (CD Only)",
-    "artist": "i-dle",
-    "gender": "female",
-    "groupType": "group",
-    "album": "We made",
-    "releaseDate": "2026-07-06",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/C_YXA1bL3O0/hqdefault.jpg",
-    "youtubeId": "C_YXA1bL3O0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=C_YXA1bL3O0"
   },
   {
     "id": "i-dle-morning",
@@ -17509,19 +15169,6 @@
     "cover": "https://i.ytimg.com/vi/tz91MH4Ving/hqdefault.jpg",
     "youtubeId": "tz91MH4Ving",
     "youtubeUrl": "https://www.youtube.com/watch?v=tz91MH4Ving"
-  },
-  {
-    "id": "aespa-lemonade-6",
-    "title": "LEMONADE (Zedd Extended Mix)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "LEMONADE (Zedd Extended Mix)",
-    "releaseDate": "2026-07-14",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/014lTQq10Bg/hqdefault.jpg",
-    "youtubeId": "014lTQq10Bg",
-    "youtubeUrl": "https://www.youtube.com/watch?v=014lTQq10Bg"
   },
   {
     "id": "sunmi-forever-july",
@@ -17901,97 +15548,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=edJxw9I8j5k"
   },
   {
-    "id": "illit-i-got-your-back",
-    "title": "I Got Your Back (feat. Jisoo, Momoka of HANA)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "I Got Your Back",
-    "releaseDate": "2026-07-26",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/_Pk6xfju3l0/hqdefault.jpg",
-    "youtubeId": "_Pk6xfju3l0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=_Pk6xfju3l0"
-  },
-  {
-    "id": "illit-i-got-your-back-3",
-    "title": "I Got Your Back (Korean Ver.) (feat. JISOO, MOMOKA of HANA)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "I Got Your Back",
-    "releaseDate": "2026-07-26",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/jGvihirVVQg/hqdefault.jpg",
-    "youtubeId": "jGvihirVVQg",
-    "youtubeUrl": "https://www.youtube.com/watch?v=jGvihirVVQg"
-  },
-  {
-    "id": "illit-i-got-your-back-2",
-    "title": "I Got Your Back (Korean Ver.) (feat. Jisoo, Momoka of HANA) (CD only)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "I Got Your Back",
-    "releaseDate": "2026-07-26",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/jGvihirVVQg/hqdefault.jpg",
-    "youtubeId": "jGvihirVVQg",
-    "youtubeUrl": "https://www.youtube.com/watch?v=jGvihirVVQg"
-  },
-  {
-    "id": "illit-sunday-morning-2",
-    "title": "Sunday Morning",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "I Got Your Back",
-    "releaseDate": "2026-07-26",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/QNDQ6bCEgvY/hqdefault.jpg",
-    "youtubeId": "QNDQ6bCEgvY",
-    "youtubeUrl": "https://www.youtube.com/watch?v=QNDQ6bCEgvY"
-  },
-  {
-    "id": "qwer-show-down-3",
-    "title": "SHOW DOWN (KR Version)",
-    "artist": "QWER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "To Be Continued",
-    "releaseDate": "2026-07-28",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/uqPtMoO6POs/hqdefault.jpg",
-    "youtubeId": "uqPtMoO6POs",
-    "youtubeUrl": "https://www.youtube.com/watch?v=uqPtMoO6POs"
-  },
-  {
-    "id": "qwer-to-be-continued-3",
-    "title": "To Be Continued (KR Version)",
-    "artist": "QWER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "To Be Continued",
-    "releaseDate": "2026-07-28",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/xaCqxwuYa8k/hqdefault.jpg",
-    "youtubeId": "xaCqxwuYa8k",
-    "youtubeUrl": "https://www.youtube.com/watch?v=xaCqxwuYa8k"
-  },
-  {
-    "id": "qwer-show-down-2",
-    "title": "SHOW DOWN (Korean ver.)",
-    "artist": "QWER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "To Be Continued",
-    "releaseDate": "2026-07-29",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/uqPtMoO6POs/hqdefault.jpg",
-    "youtubeId": "uqPtMoO6POs",
-    "youtubeUrl": "https://www.youtube.com/watch?v=uqPtMoO6POs"
-  },
-  {
     "id": "qwer-to-be-continued",
     "title": "To Be Continued",
     "artist": "QWER",
@@ -18003,19 +15559,6 @@
     "cover": "https://i.ytimg.com/vi/_4TDl0RPfnE/hqdefault.jpg",
     "youtubeId": "_4TDl0RPfnE",
     "youtubeUrl": "https://www.youtube.com/watch?v=_4TDl0RPfnE"
-  },
-  {
-    "id": "qwer-to-be-continued-2",
-    "title": "To Be Continued (Korean ver.)",
-    "artist": "QWER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "To Be Continued",
-    "releaseDate": "2026-07-29",
-    "month": 7,
-    "cover": "https://i.ytimg.com/vi/xaCqxwuYa8k/hqdefault.jpg",
-    "youtubeId": "xaCqxwuYa8k",
-    "youtubeUrl": "https://www.youtube.com/watch?v=xaCqxwuYa8k"
   },
   {
     "id": "red-velvet-hawaii",
@@ -18213,32 +15756,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=chl0R8C4NJ8"
   },
   {
-    "id": "hearts2hearts-lemon-tang-2",
-    "title": "Lemon Tang (Japanese Ver.)",
-    "artist": "Hearts2Hearts",
-    "gender": "female",
-    "groupType": "group",
-    "album": "ICONIC HEART",
-    "releaseDate": "2026-08-10",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/GyvbBYLzGJk/hqdefault.jpg",
-    "youtubeId": "GyvbBYLzGJk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=GyvbBYLzGJk"
-  },
-  {
-    "id": "hearts2hearts-rude-3",
-    "title": "RUDE! (Japanese Ver.)",
-    "artist": "Hearts2Hearts",
-    "gender": "female",
-    "groupType": "group",
-    "album": "ICONIC HEART",
-    "releaseDate": "2026-08-10",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/r13VjeHj8z0/hqdefault.jpg",
-    "youtubeId": "r13VjeHj8z0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=r13VjeHj8z0"
-  },
-  {
     "id": "kiiikiii-blue-hour",
     "title": "Blue Hour",
     "artist": "KiiiKiii",
@@ -18395,19 +15912,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=sSpUBzuoz9o"
   },
   {
-    "id": "illit-i-got-your-back-5",
-    "title": "I Got Your Back (Korean Ver.)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "I Got Your Back (Korean Ver.)",
-    "releaseDate": "2026-08-17",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/jGvihirVVQg/hqdefault.jpg",
-    "youtubeId": "jGvihirVVQg",
-    "youtubeUrl": "https://www.youtube.com/watch?v=jGvihirVVQg"
-  },
-  {
     "id": "tiffany-young-codes",
     "title": "Codes",
     "artist": "Tiffany Young",
@@ -18538,19 +16042,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=V08BRJwwhPs"
   },
   {
-    "id": "tiffany-young-summer-s-not-over-2",
-    "title": "Summer's Not Over (KOR Ver.)",
-    "artist": "Tiffany Young",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Edge of Calm",
-    "releaseDate": "2026-08-20",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/vWNpkUFpU90/hqdefault.jpg",
-    "youtubeId": "vWNpkUFpU90",
-    "youtubeUrl": "https://www.youtube.com/watch?v=vWNpkUFpU90"
-  },
-  {
     "id": "jennie-face",
     "title": "Face",
     "artist": "JENNIE",
@@ -18616,32 +16107,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=BKhZc5xqYE4"
   },
   {
-    "id": "red-surfin-boy",
-    "title": "Surfin' Boy (Flamingosis Remix)",
-    "artist": "Red Velvet",
-    "gender": "female",
-    "groupType": "group",
-    "album": "iScreaM Vol.40 : Surfin' Boy Remixes",
-    "releaseDate": "2026-08-28",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/ml6TH31qvzU/hqdefault.jpg",
-    "youtubeId": "ml6TH31qvzU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=ml6TH31qvzU"
-  },
-  {
-    "id": "red-surfin-boy-2",
-    "title": "Surfin' Boy (RAKUNELAMA Remix)",
-    "artist": "Red Velvet",
-    "gender": "female",
-    "groupType": "group",
-    "album": "iScreaM Vol.40 : Surfin' Boy Remixes",
-    "releaseDate": "2026-08-28",
-    "month": 8,
-    "cover": "https://i.ytimg.com/vi/NZP153MUpHY/hqdefault.jpg",
-    "youtubeId": "NZP153MUpHY",
-    "youtubeUrl": "https://www.youtube.com/watch?v=NZP153MUpHY"
-  },
-  {
     "id": "hyorisoo-lowkey-in-love",
     "title": "Lowkey in Love",
     "artist": "HYORISOO",
@@ -18694,19 +16159,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=ts7-qWkpKYA"
   },
   {
-    "id": "chungha-m-xico-2",
-    "title": "México (Versión Español)",
-    "artist": "Chungha",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "México",
-    "releaseDate": "2026-09-01",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/Kdr0PmDKyj0/hqdefault.jpg",
-    "youtubeId": "Kdr0PmDKyj0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Kdr0PmDKyj0"
-  },
-  {
     "id": "kwon-eunbi-dejavu",
     "title": "DEJAVU",
     "artist": "Kwon Eunbi",
@@ -18720,34 +16172,8 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=74PtgzSSWR8"
   },
   {
-    "id": "kwon-eunbi-dejavu-2",
-    "title": "DEJAVU (Instrumental)",
-    "artist": "Kwon Eunbi",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "DEJAVU",
-    "releaseDate": "2026-09-03",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/CNFcUMTExPs/hqdefault.jpg",
-    "youtubeId": "CNFcUMTExPs",
-    "youtubeUrl": "https://www.youtube.com/watch?v=CNFcUMTExPs"
-  },
-  {
     "id": "jisoo-click",
     "title": "CLICK",
-    "artist": "JISOO",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "CLICK",
-    "releaseDate": "2026-09-04",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/sf02ugzPFE4/hqdefault.jpg",
-    "youtubeId": "sf02ugzPFE4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=sf02ugzPFE4"
-  },
-  {
-    "id": "jisoo-click-2",
-    "title": "CLICK (Instrumental)",
     "artist": "JISOO",
     "gender": "female",
     "groupType": "solo",
@@ -19019,45 +16445,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=qCOvn2GVn6g"
   },
   {
-    "id": "kiss-break-it",
-    "title": "BREAK IT (English Ver.)",
-    "artist": "KISS OF LIFE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "SWEAT -JAPANESE EP-",
-    "releaseDate": "2026-09-16",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/8il57Jrkasw/hqdefault.jpg",
-    "youtubeId": "8il57Jrkasw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=8il57Jrkasw"
-  },
-  {
-    "id": "kiss-igloo",
-    "title": "Igloo (Remix)",
-    "artist": "KISS OF LIFE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "SWEAT -JAPANESE EP-",
-    "releaseDate": "2026-09-16",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/r68LsXv8xK0/hqdefault.jpg",
-    "youtubeId": "r68LsXv8xK0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=r68LsXv8xK0"
-  },
-  {
-    "id": "kiss-sweat",
-    "title": "SWEAT (Japanese Ver.)",
-    "artist": "KISS OF LIFE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "SWEAT -JAPANESE EP-",
-    "releaseDate": "2026-09-16",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/dsGK0HZZx1k/hqdefault.jpg",
-    "youtubeId": "dsGK0HZZx1k",
-    "youtubeUrl": "https://www.youtube.com/watch?v=dsGK0HZZx1k"
-  },
-  {
     "id": "kiss-was-it-you",
     "title": "Was It You",
     "artist": "KISS OF LIFE",
@@ -19069,19 +16456,6 @@
     "cover": "https://i.ytimg.com/vi/MgCkuxj7g4M/hqdefault.jpg",
     "youtubeId": "MgCkuxj7g4M",
     "youtubeUrl": "https://www.youtube.com/watch?v=MgCkuxj7g4M"
-  },
-  {
-    "id": "kiss-who-is-she",
-    "title": "Who is she (Japanese Ver.)",
-    "artist": "KISS OF LIFE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "SWEAT -JAPANESE EP-",
-    "releaseDate": "2026-09-16",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/ygYPwsjyCzQ/hqdefault.jpg",
-    "youtubeId": "ygYPwsjyCzQ",
-    "youtubeUrl": "https://www.youtube.com/watch?v=ygYPwsjyCzQ"
   },
   {
     "id": "ros-new-trick",
@@ -19110,19 +16484,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=m8wbH22ZEus"
   },
   {
-    "id": "illit-swingin-magic-2",
-    "title": "Swingin' Magic (Korean Ver.)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Swingin' Magic",
-    "releaseDate": "2026-09-21",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/6Xr3nCSxs_A/hqdefault.jpg",
-    "youtubeId": "6Xr3nCSxs_A",
-    "youtubeUrl": "https://www.youtube.com/watch?v=6Xr3nCSxs_A"
-  },
-  {
     "id": "qwer-dreamer",
     "title": "Dreamer",
     "artist": "QWER",
@@ -19149,73 +16510,8 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=6LqPvN7syds"
   },
   {
-    "id": "aespa-whiplash",
-    "title": "Whiplash (DANTE Remix)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "ScreaM Rookies 2 : Whiplash (Remixes)",
-    "releaseDate": "2026-09-23",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/mpiqboYdm40/hqdefault.jpg",
-    "youtubeId": "mpiqboYdm40",
-    "youtubeUrl": "https://www.youtube.com/watch?v=mpiqboYdm40"
-  },
-  {
-    "id": "aespa-whiplash-2",
-    "title": "Whiplash (MILLIM Remix)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "ScreaM Rookies 2 : Whiplash (Remixes)",
-    "releaseDate": "2026-09-23",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/WEkkhHjPFyE/hqdefault.jpg",
-    "youtubeId": "WEkkhHjPFyE",
-    "youtubeUrl": "https://www.youtube.com/watch?v=WEkkhHjPFyE"
-  },
-  {
-    "id": "aespa-whiplash-3",
-    "title": "Whiplash (SETO Remix)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "ScreaM Rookies 2 : Whiplash (Remixes)",
-    "releaseDate": "2026-09-23",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/nDjP8oeF2R4/hqdefault.jpg",
-    "youtubeId": "nDjP8oeF2R4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=nDjP8oeF2R4"
-  },
-  {
-    "id": "aespa-whiplash-4",
-    "title": "Whiplash (SJH Remix)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "ScreaM Rookies 2 : Whiplash (Remixes)",
-    "releaseDate": "2026-09-23",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/oojEX-tVLZY/hqdefault.jpg",
-    "youtubeId": "oojEX-tVLZY",
-    "youtubeUrl": "https://www.youtube.com/watch?v=oojEX-tVLZY"
-  },
-  {
     "id": "minzy-calling",
     "title": "Calling",
-    "artist": "MINZY",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Calling",
-    "releaseDate": "2026-09-28",
-    "month": 9,
-    "cover": "https://i.ytimg.com/vi/4qthjcSqlKE/hqdefault.jpg",
-    "youtubeId": "4qthjcSqlKE",
-    "youtubeUrl": "https://www.youtube.com/watch?v=4qthjcSqlKE"
-  },
-  {
-    "id": "minzy-calling-2",
-    "title": "Calling (Eng Ver.)",
     "artist": "MINZY",
     "gender": "female",
     "groupType": "solo",
@@ -19344,19 +16640,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=16RfOon7X5U"
   },
   {
-    "id": "hearts2hearts-iconic-heart-2",
-    "title": "ICONIC HEART (Korean Ver.)",
-    "artist": "Hearts2Hearts",
-    "gender": "female",
-    "groupType": "group",
-    "album": "ICONIC HEART (Korean Ver.)",
-    "releaseDate": "2026-10-05",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/DK_dr_n2rM4/hqdefault.jpg",
-    "youtubeId": "DK_dr_n2rM4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=DK_dr_n2rM4"
-  },
-  {
     "id": "chuu-i-love-you",
     "title": "I Love You",
     "artist": "Chuu",
@@ -19370,19 +16653,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=sKCKEW0KWdc"
   },
   {
-    "id": "chuu-i-love-you-2",
-    "title": "I Love You (Inst.)",
-    "artist": "Chuu",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "I Love You",
-    "releaseDate": "2026-10-07",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/G-6_alyQB58/hqdefault.jpg",
-    "youtubeId": "G-6_alyQB58",
-    "youtubeUrl": "https://www.youtube.com/watch?v=G-6_alyQB58"
-  },
-  {
     "id": "young-posse-go-ahead",
     "title": "GO AHEAD",
     "artist": "YOUNG POSSE",
@@ -19394,19 +16664,6 @@
     "cover": "https://i.ytimg.com/vi/O5_6y3XyRaI/hqdefault.jpg",
     "youtubeId": "O5_6y3XyRaI",
     "youtubeUrl": "https://www.youtube.com/watch?v=O5_6y3XyRaI"
-  },
-  {
-    "id": "young-go-ahead",
-    "title": "GO AHEAD (Instrumental)",
-    "artist": "YOUNG POSSE",
-    "gender": "female",
-    "groupType": "group",
-    "album": "GO AHEAD",
-    "releaseDate": "2026-10-07",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/CTTJFCkMsOQ/hqdefault.jpg",
-    "youtubeId": "CTTJFCkMsOQ",
-    "youtubeUrl": "https://www.youtube.com/watch?v=CTTJFCkMsOQ"
   },
   {
     "id": "lee-chaeyeon-my-voice",
@@ -19578,32 +16835,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=hmjWvBGT0cw"
   },
   {
-    "id": "hearts2hearts-next-chapter-3",
-    "title": "Next Chapter (Inst.)",
-    "artist": "Hearts2Hearts",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Next Chapter",
-    "releaseDate": "2026-10-16",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/lu9GinsuyUQ/hqdefault.jpg",
-    "youtubeId": "lu9GinsuyUQ",
-    "youtubeUrl": "https://www.youtube.com/watch?v=lu9GinsuyUQ"
-  },
-  {
-    "id": "hearts2hearts-next-chapter-2",
-    "title": "Next Chapter (Instrumental)",
-    "artist": "Hearts2Hearts",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Next Chapter",
-    "releaseDate": "2026-10-16",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/Bl50T6BRYFc/hqdefault.jpg",
-    "youtubeId": "Bl50T6BRYFc",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Bl50T6BRYFc"
-  },
-  {
     "id": "ive-crumbs",
     "title": "CRUMBS",
     "artist": "IVE",
@@ -19695,19 +16926,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=roHWN9fL2SM"
   },
   {
-    "id": "nmixx-hot-n-unbothered",
-    "title": "Hot 'n Unbothered",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Strange Muse",
-    "releaseDate": "2026-10-19",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/Ttkuuf4corU/hqdefault.jpg",
-    "youtubeId": "Ttkuuf4corU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Ttkuuf4corU"
-  },
-  {
     "id": "nmixx-hot-n-unbothered-2",
     "title": "Hot 'n Unbothered (SULLYOON, BAE)",
     "artist": "NMIXX",
@@ -19747,19 +16965,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=zuS4oIxy2iA"
   },
   {
-    "id": "nmixx-sing-to-the-moon",
-    "title": "Sing to the Moon",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Strange Muse",
-    "releaseDate": "2026-10-19",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/H6Uv2xfdo0I/hqdefault.jpg",
-    "youtubeId": "H6Uv2xfdo0I",
-    "youtubeUrl": "https://www.youtube.com/watch?v=H6Uv2xfdo0I"
-  },
-  {
     "id": "nmixx-sing-to-the-moon-2",
     "title": "Sing to the Moon (LILY, HAEWON)",
     "artist": "NMIXX",
@@ -19771,19 +16976,6 @@
     "cover": "https://i.ytimg.com/vi/H6Uv2xfdo0I/hqdefault.jpg",
     "youtubeId": "H6Uv2xfdo0I",
     "youtubeUrl": "https://www.youtube.com/watch?v=H6Uv2xfdo0I"
-  },
-  {
-    "id": "nmixx-whip",
-    "title": "WHIP",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Strange Muse",
-    "releaseDate": "2026-10-19",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/TiTK9siBt0g/hqdefault.jpg",
-    "youtubeId": "TiTK9siBt0g",
-    "youtubeUrl": "https://www.youtube.com/watch?v=TiTK9siBt0g"
   },
   {
     "id": "nmixx-whip-2",
@@ -19981,19 +17173,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=6ruo4VVRjvo"
   },
   {
-    "id": "nmixx-blue-valentine",
-    "title": "Blue Valentine (Japanese ver.)",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Blue Valentine (Japanese ver.)",
-    "releaseDate": "2026-10-28",
-    "month": 10,
-    "cover": "https://i.ytimg.com/vi/HH26R9NhT8Y/hqdefault.jpg",
-    "youtubeId": "HH26R9NhT8Y",
-    "youtubeUrl": "https://www.youtube.com/watch?v=HH26R9NhT8Y"
-  },
-  {
     "id": "jisoo-addicted",
     "title": "ADDICTED",
     "artist": "JISOO",
@@ -20111,19 +17290,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=2XlhGJ-D6AA"
   },
   {
-    "id": "boa-hohaba-2",
-    "title": "Hohaba (Instrumental)",
-    "artist": "BoA",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Hohaba",
-    "releaseDate": "2026-11-04",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/wa6OrvUciRk/hqdefault.jpg",
-    "youtubeId": "wa6OrvUciRk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=wa6OrvUciRk"
-  },
-  {
     "id": "boa-there-for-you",
     "title": "There for You",
     "artist": "BoA",
@@ -20163,19 +17329,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=xAOT6ISD9jo"
   },
   {
-    "id": "fifty-eeny-meeny-miny-moe",
-    "title": "Eeny Meeny Miny Moe (Eng. ver.)",
-    "artist": "FIFTY FIFTY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Too Much Part 1",
-    "releaseDate": "2026-11-04",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/BXiRrkG6JVo/hqdefault.jpg",
-    "youtubeId": "BXiRrkG6JVo",
-    "youtubeUrl": "https://www.youtube.com/watch?v=BXiRrkG6JVo"
-  },
-  {
     "id": "fifty-skittlez",
     "title": "Skittlez",
     "artist": "FIFTY FIFTY",
@@ -20200,84 +17353,6 @@
     "cover": "https://i.ytimg.com/vi/ljiyzFgkiKE/hqdefault.jpg",
     "youtubeId": "ljiyzFgkiKE",
     "youtubeUrl": "https://www.youtube.com/watch?v=ljiyzFgkiKE"
-  },
-  {
-    "id": "illit-you-re-under-arrest-2",
-    "title": "You're Under Arrest (Club Remix)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "You're Under Arrest (Remixes)",
-    "releaseDate": "2026-11-06",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/57HKmSZED3E/hqdefault.jpg",
-    "youtubeId": "57HKmSZED3E",
-    "youtubeUrl": "https://www.youtube.com/watch?v=57HKmSZED3E"
-  },
-  {
-    "id": "illit-you-re-under-arrest-3",
-    "title": "You're Under Arrest (Hyper Remix)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "You're Under Arrest (Remixes)",
-    "releaseDate": "2026-11-06",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/h-tPBbXGYFI/hqdefault.jpg",
-    "youtubeId": "h-tPBbXGYFI",
-    "youtubeUrl": "https://www.youtube.com/watch?v=h-tPBbXGYFI"
-  },
-  {
-    "id": "illit-you-re-under-arrest-4",
-    "title": "You're Under Arrest (Kids Remix)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "You're Under Arrest (Remixes)",
-    "releaseDate": "2026-11-06",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/AZdn2mqFHAg/hqdefault.jpg",
-    "youtubeId": "AZdn2mqFHAg",
-    "youtubeUrl": "https://www.youtube.com/watch?v=AZdn2mqFHAg"
-  },
-  {
-    "id": "illit-you-re-under-arrest-5",
-    "title": "You're Under Arrest (Slowed+Reverb)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "You're Under Arrest (Remixes)",
-    "releaseDate": "2026-11-06",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/-FXAvpHtPhc/hqdefault.jpg",
-    "youtubeId": "-FXAvpHtPhc",
-    "youtubeUrl": "https://www.youtube.com/watch?v=-FXAvpHtPhc"
-  },
-  {
-    "id": "illit-you-re-under-arrest-6",
-    "title": "You're Under Arrest (Sped Up)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "You're Under Arrest (Remixes)",
-    "releaseDate": "2026-11-06",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/YA44S9C4dB0/hqdefault.jpg",
-    "youtubeId": "YA44S9C4dB0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=YA44S9C4dB0"
-  },
-  {
-    "id": "illit-you-re-under-arrest-7",
-    "title": "You're Under Arrest (Whistle Remix)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "You're Under Arrest (Remixes)",
-    "releaseDate": "2026-11-06",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/v06yzMeaXJo/hqdefault.jpg",
-    "youtubeId": "v06yzMeaXJo",
-    "youtubeUrl": "https://www.youtube.com/watch?v=v06yzMeaXJo"
   },
   {
     "id": "jennie-someone-to-hold",
@@ -20321,19 +17396,6 @@
   {
     "id": "wendy-even-that-is-love",
     "title": "Even That Is Love",
-    "artist": "WENDY",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "100 Days of Deception, Pt. 5 (Original Soundtrack)",
-    "releaseDate": "2026-11-08",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/QhKlEnkk96k/hqdefault.jpg",
-    "youtubeId": "QhKlEnkk96k",
-    "youtubeUrl": "https://www.youtube.com/watch?v=QhKlEnkk96k"
-  },
-  {
-    "id": "wendy-even-that-is-love-2",
-    "title": "Even That Is Love (Inst.)",
     "artist": "WENDY",
     "gender": "female",
     "groupType": "solo",
@@ -20423,19 +17485,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=Oh8Gy7MXJ1k"
   },
   {
-    "id": "chaeryeong-lovesick-2",
-    "title": "Lovesick (English Ver.)",
-    "artist": "Chaeryeong",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Lovesick (English Ver.)",
-    "releaseDate": "2026-11-13",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/gFKV6EjK_dA/hqdefault.jpg",
-    "youtubeId": "gFKV6EjK_dA",
-    "youtubeUrl": "https://www.youtube.com/watch?v=gFKV6EjK_dA"
-  },
-  {
     "id": "h1-key-unbelievable",
     "title": "Unbelievable",
     "artist": "H1-KEY",
@@ -20475,19 +17524,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=dB3qKFheU-w"
   },
   {
-    "id": "yena-sakuranbo-2",
-    "title": "Sakuranbo (Instrumental)",
-    "artist": "Yena",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "J-POP REMAKE Vol.5",
-    "releaseDate": "2026-11-17",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/dB3qKFheU-w/hqdefault.jpg",
-    "youtubeId": "dB3qKFheU-w",
-    "youtubeUrl": "https://www.youtube.com/watch?v=dB3qKFheU-w"
-  },
-  {
     "id": "lisa-leave-with-me",
     "title": "Leave With Me",
     "artist": "LISA",
@@ -20512,19 +17548,6 @@
     "cover": "https://i.ytimg.com/vi/aCRr5rASMGY/hqdefault.jpg",
     "youtubeId": "aCRr5rASMGY",
     "youtubeUrl": "https://www.youtube.com/watch?v=aCRr5rASMGY"
-  },
-  {
-    "id": "aespa-kiss-n-tell-2",
-    "title": "KISS N TELL (☆Taku Takahashi Remix)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "KISS N TELL (☆Taku Takahashi Remix)",
-    "releaseDate": "2026-11-20",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/dqxU9-wXIW4/hqdefault.jpg",
-    "youtubeId": "dqxU9-wXIW4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=dqxU9-wXIW4"
   },
   {
     "id": "cl-iconic",
@@ -20800,32 +17823,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=UPwKwJuV8mw"
   },
   {
-    "id": "aespa-kiss-n-tell-3",
-    "title": "KISS N TELL (English Ver.)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "KISS N TELL (English Ver.)",
-    "releaseDate": "2026-11-27",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/70F5Bq8kPLg/hqdefault.jpg",
-    "youtubeId": "70F5Bq8kPLg",
-    "youtubeUrl": "https://www.youtube.com/watch?v=70F5Bq8kPLg"
-  },
-  {
-    "id": "aespa-kiss-n-tell-4",
-    "title": "Kiss n Tell (English Version)",
-    "artist": "aespa",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Kiss n Tell (English Version)",
-    "releaseDate": "2026-11-27",
-    "month": 11,
-    "cover": "https://i.ytimg.com/vi/70F5Bq8kPLg/hqdefault.jpg",
-    "youtubeId": "70F5Bq8kPLg",
-    "youtubeUrl": "https://www.youtube.com/watch?v=70F5Bq8kPLg"
-  },
-  {
     "id": "taeyeon-cheers",
     "title": "Cheers",
     "artist": "TAEYEON",
@@ -21060,97 +18057,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=_1MtvIBYI8c"
   },
   {
-    "id": "joy-oxygen-2",
-    "title": "Oxygen (Inst.)",
-    "artist": "JOY",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "One of a Kind Romance (Original Soundtrack) Pt.4",
-    "releaseDate": "2026-12-07",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/W6WKAM_yyp8/hqdefault.jpg",
-    "youtubeId": "W6WKAM_yyp8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=W6WKAM_yyp8"
-  },
-  {
-    "id": "nmixx-cool",
-    "title": "COOL (Your rainbow) (Reboot Ver.)",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Winter Special Album",
-    "releaseDate": "2026-12-07",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/fm3PxnN3atk/hqdefault.jpg",
-    "youtubeId": "fm3PxnN3atk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=fm3PxnN3atk"
-  },
-  {
-    "id": "nmixx-dice",
-    "title": "DICE (Reboot Ver.)",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Winter Special Album",
-    "releaseDate": "2026-12-07",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/y3Yk7nPn3DM/hqdefault.jpg",
-    "youtubeId": "y3Yk7nPn3DM",
-    "youtubeUrl": "https://www.youtube.com/watch?v=y3Yk7nPn3DM"
-  },
-  {
-    "id": "nmixx-funky-glitter-christmas",
-    "title": "Funky Glitter Christmas (Band Ver.)",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Winter Special Album",
-    "releaseDate": "2026-12-07",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/yrT0-gqF60g/hqdefault.jpg",
-    "youtubeId": "yrT0-gqF60g",
-    "youtubeUrl": "https://www.youtube.com/watch?v=yrT0-gqF60g"
-  },
-  {
-    "id": "nmixx-funky-glitter-christmas-2",
-    "title": "Funky Glitter Christmas (Reboot Ver.)",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Winter Special Album",
-    "releaseDate": "2026-12-07",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/zBbR_AieR14/hqdefault.jpg",
-    "youtubeId": "zBbR_AieR14",
-    "youtubeUrl": "https://www.youtube.com/watch?v=zBbR_AieR14"
-  },
-  {
-    "id": "nmixx-o-o",
-    "title": "O.O (Reboot Ver.)",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Winter Special Album",
-    "releaseDate": "2026-12-07",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/VftUNMh6lmU/hqdefault.jpg",
-    "youtubeId": "VftUNMh6lmU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=VftUNMh6lmU"
-  },
-  {
-    "id": "nmixx-tank",
-    "title": "TANK (Reboot Ver.)",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Winter Special Album",
-    "releaseDate": "2026-12-07",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/iKLU_cHPHdY/hqdefault.jpg",
-    "youtubeId": "iKLU_cHPHdY",
-    "youtubeUrl": "https://www.youtube.com/watch?v=iKLU_cHPHdY"
-  },
-  {
     "id": "chuu-christmas-tree",
     "title": "Christmas Tree",
     "artist": "CHUU",
@@ -21162,32 +18068,6 @@
     "cover": "https://i.ytimg.com/vi/eKe0xMRN5_A/hqdefault.jpg",
     "youtubeId": "eKe0xMRN5_A",
     "youtubeUrl": "https://www.youtube.com/watch?v=eKe0xMRN5_A"
-  },
-  {
-    "id": "chuu-christmas-tree-2",
-    "title": "Christmas Tree (Inst.)",
-    "artist": "Chuu",
-    "gender": "female",
-    "groupType": "solo",
-    "album": "Christmas Tree",
-    "releaseDate": "2026-12-08",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/iUDZMh4Tq9k/hqdefault.jpg",
-    "youtubeId": "iUDZMh4Tq9k",
-    "youtubeUrl": "https://www.youtube.com/watch?v=iUDZMh4Tq9k"
-  },
-  {
-    "id": "nmixx-birthday-wish-2",
-    "title": "Birthday Wish (Japanese ver.)",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "N=MIXX",
-    "releaseDate": "2026-12-09",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/jG6Q6-hzOzU/hqdefault.jpg",
-    "youtubeId": "jG6Q6-hzOzU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=jG6Q6-hzOzU"
   },
   {
     "id": "nmixx-blue-valentine-2",
@@ -21216,19 +18096,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=3SW3yPR4RK0"
   },
   {
-    "id": "nmixx-dash-2",
-    "title": "DASH (Japanese ver.)",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "N=MIXX",
-    "releaseDate": "2026-12-09",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/hBPObstLOgg/hqdefault.jpg",
-    "youtubeId": "hBPObstLOgg",
-    "youtubeUrl": "https://www.youtube.com/watch?v=hBPObstLOgg"
-  },
-  {
     "id": "nmixx-know-about-me",
     "title": "KNOW ABOUT ME",
     "artist": "NMIXX",
@@ -21240,19 +18107,6 @@
     "cover": "https://i.ytimg.com/vi/Juc9F74_sJ8/hqdefault.jpg",
     "youtubeId": "Juc9F74_sJ8",
     "youtubeUrl": "https://www.youtube.com/watch?v=Juc9F74_sJ8"
-  },
-  {
-    "id": "nmixx-know-about-me-2",
-    "title": "KNOW ABOUT ME (Japanese ver.)",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "N=MIXX",
-    "releaseDate": "2026-12-09",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/Wvqz8BXwcZg/hqdefault.jpg",
-    "youtubeId": "Wvqz8BXwcZg",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Wvqz8BXwcZg"
   },
   {
     "id": "nmixx-love-me-like-this",
@@ -21268,19 +18122,6 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=Vt4JMe-I0cE"
   },
   {
-    "id": "nmixx-love-me-like-this-2",
-    "title": "Love Me Like This (Japanese ver.)",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "N=MIXX",
-    "releaseDate": "2026-12-09",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/Mpk23eCOqtU/hqdefault.jpg",
-    "youtubeId": "Mpk23eCOqtU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Mpk23eCOqtU"
-  },
-  {
     "id": "nmixx-o-o-2",
     "title": "O.O",
     "artist": "NMIXX",
@@ -21292,19 +18133,6 @@
     "cover": "https://i.ytimg.com/vi/Qet_yin83Os/hqdefault.jpg",
     "youtubeId": "Qet_yin83Os",
     "youtubeUrl": "https://www.youtube.com/watch?v=Qet_yin83Os"
-  },
-  {
-    "id": "nmixx-o-o-3",
-    "title": "O.O (Japanese ver.)",
-    "artist": "NMIXX",
-    "gender": "female",
-    "groupType": "group",
-    "album": "N=MIXX",
-    "releaseDate": "2026-12-09",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/c4stM2gU6qc/hqdefault.jpg",
-    "youtubeId": "c4stM2gU6qc",
-    "youtubeUrl": "https://www.youtube.com/watch?v=c4stM2gU6qc"
   },
   {
     "id": "ichillin-mirror",
@@ -21331,32 +18159,6 @@
     "cover": "https://i.ytimg.com/vi/mmVe07Ti2gM/hqdefault.jpg",
     "youtubeId": "mmVe07Ti2gM",
     "youtubeUrl": "https://www.youtube.com/watch?v=mmVe07Ti2gM"
-  },
-  {
-    "id": "illit-pop-2",
-    "title": "Pop (Holiday Ver.)",
-    "artist": "ILLIT",
-    "gender": "female",
-    "groupType": "group",
-    "album": "Pop (Holiday Ver.)",
-    "releaseDate": "2026-12-18",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/9kWvsMCzyCU/hqdefault.jpg",
-    "youtubeId": "9kWvsMCzyCU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=9kWvsMCzyCU"
-  },
-  {
-    "id": "itzy-algorhythm",
-    "title": "Algorhythm (Final Ver.)",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "ALL IN",
-    "releaseDate": "2026-12-22",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/8ExNmYax-ms/hqdefault.jpg",
-    "youtubeId": "8ExNmYax-ms",
-    "youtubeUrl": "https://www.youtube.com/watch?v=8ExNmYax-ms"
   },
   {
     "id": "itzy-blah-blah-blah",
@@ -21396,19 +18198,6 @@
     "cover": "https://i.ytimg.com/vi/cPQniD4MB0w/hqdefault.jpg",
     "youtubeId": "cPQniD4MB0w",
     "youtubeUrl": "https://www.youtube.com/watch?v=cPQniD4MB0w"
-  },
-  {
-    "id": "itzy-that-s-a-no-no-japanese-ver",
-    "title": "THAT'S A NO NO -Japanese ver.-",
-    "artist": "ITZY",
-    "gender": "female",
-    "groupType": "group",
-    "album": "ALL IN",
-    "releaseDate": "2026-12-22",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/bMlBgypdpFQ/hqdefault.jpg",
-    "youtubeId": "bMlBgypdpFQ",
-    "youtubeUrl": "https://www.youtube.com/watch?v=bMlBgypdpFQ"
   },
   {
     "id": "itzy-voltage",
@@ -21487,292 +18276,6 @@
     "cover": "https://i.ytimg.com/vi/lED8y_9dKZI/hqdefault.jpg",
     "youtubeId": "lED8y_9dKZI",
     "youtubeUrl": "https://www.youtube.com/watch?v=lED8y_9dKZI"
-  },
-  {
-    "id": "babymonster-batter-up",
-    "title": "BATTER UP (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/pnCaUS3oCfI/hqdefault.jpg",
-    "youtubeId": "pnCaUS3oCfI",
-    "youtubeUrl": "https://www.youtube.com/watch?v=pnCaUS3oCfI"
-  },
-  {
-    "id": "babymonster-batter-up-2",
-    "title": "BATTER UP (Remix) (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/cw2zo9eKPUc/hqdefault.jpg",
-    "youtubeId": "cw2zo9eKPUc",
-    "youtubeUrl": "https://www.youtube.com/watch?v=cw2zo9eKPUc"
-  },
-  {
-    "id": "babymonster-billionaire",
-    "title": "BILLIONAIRE (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/TJklD_IPCgU/hqdefault.jpg",
-    "youtubeId": "TJklD_IPCgU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=TJklD_IPCgU"
-  },
-  {
-    "id": "babymonster-choom-2",
-    "title": "CHOOM (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/8Uef8wOBUs0/hqdefault.jpg",
-    "youtubeId": "8Uef8wOBUs0",
-    "youtubeUrl": "https://www.youtube.com/watch?v=8Uef8wOBUs0"
-  },
-  {
-    "id": "babymonster-clik-clak",
-    "title": "CLIK CLAK (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/DXFycXY-WaM/hqdefault.jpg",
-    "youtubeId": "DXFycXY-WaM",
-    "youtubeUrl": "https://www.youtube.com/watch?v=DXFycXY-WaM"
-  },
-  {
-    "id": "babymonster-drip",
-    "title": "DRIP (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/6yrgTs5AMFw/hqdefault.jpg",
-    "youtubeId": "6yrgTs5AMFw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=6yrgTs5AMFw"
-  },
-  {
-    "id": "babymonster-forever",
-    "title": "FOREVER (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/2f6SdQdGmx4/hqdefault.jpg",
-    "youtubeId": "2f6SdQdGmx4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=2f6SdQdGmx4"
-  },
-  {
-    "id": "babymonster-ghost",
-    "title": "Ghost (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/GM-KcDPZuF4/hqdefault.jpg",
-    "youtubeId": "GM-KcDPZuF4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=GM-KcDPZuF4"
-  },
-  {
-    "id": "babymonster-hot-sauce",
-    "title": "HOT SAUCE (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/WSg2LrBpRJk/hqdefault.jpg",
-    "youtubeId": "WSg2LrBpRJk",
-    "youtubeUrl": "https://www.youtube.com/watch?v=WSg2LrBpRJk"
-  },
-  {
-    "id": "babymonster-i-like-it-2",
-    "title": "I LIKE IT (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/v9tKH2QbqnU/hqdefault.jpg",
-    "youtubeId": "v9tKH2QbqnU",
-    "youtubeUrl": "https://www.youtube.com/watch?v=v9tKH2QbqnU"
-  },
-  {
-    "id": "babymonster-locked-in-2",
-    "title": "LOCKED IN (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/R0QBDoPU0Ok/hqdefault.jpg",
-    "youtubeId": "R0QBDoPU0Ok",
-    "youtubeUrl": "https://www.youtube.com/watch?v=R0QBDoPU0Ok"
-  },
-  {
-    "id": "babymonster-love-in-my-heart",
-    "title": "Love In My Heart (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/WSoIy4kbttQ/hqdefault.jpg",
-    "youtubeId": "WSoIy4kbttQ",
-    "youtubeUrl": "https://www.youtube.com/watch?v=WSoIy4kbttQ"
-  },
-  {
-    "id": "babymonster-moon-2",
-    "title": "MOON (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/KOhqG_hBrGo/hqdefault.jpg",
-    "youtubeId": "KOhqG_hBrGo",
-    "youtubeUrl": "https://www.youtube.com/watch?v=KOhqG_hBrGo"
-  },
-  {
-    "id": "babymonster-psycho",
-    "title": "PSYCHO (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/ULGaodP84a4/hqdefault.jpg",
-    "youtubeId": "ULGaodP84a4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=ULGaodP84a4"
-  },
-  {
-    "id": "babymonster-really-like-you",
-    "title": "Really Like You (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/aG9S0sRfO18/hqdefault.jpg",
-    "youtubeId": "aG9S0sRfO18",
-    "youtubeUrl": "https://www.youtube.com/watch?v=aG9S0sRfO18"
-  },
-  {
-    "id": "babymonster-sheesh",
-    "title": "SHEESH (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/-74KhXlA84Y/hqdefault.jpg",
-    "youtubeId": "-74KhXlA84Y",
-    "youtubeUrl": "https://www.youtube.com/watch?v=-74KhXlA84Y"
-  },
-  {
-    "id": "babymonster-sheesh-2",
-    "title": "SHEESH (Remix) (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/-74KhXlA84Y/hqdefault.jpg",
-    "youtubeId": "-74KhXlA84Y",
-    "youtubeUrl": "https://www.youtube.com/watch?v=-74KhXlA84Y"
-  },
-  {
-    "id": "babymonster-sugar-honey-ice-tea-2",
-    "title": "SUGAR HONEY ICE TEA (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/1tFBcziCbRw/hqdefault.jpg",
-    "youtubeId": "1tFBcziCbRw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=1tFBcziCbRw"
-  },
-  {
-    "id": "babymonster-sugar-honey-ice-tea-3",
-    "title": "SUGAR HONEY ICE TEA (Remix) (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/1tFBcziCbRw/hqdefault.jpg",
-    "youtubeId": "1tFBcziCbRw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=1tFBcziCbRw"
-  },
-  {
-    "id": "babymonster-supa-dupa-luv",
-    "title": "SUPA DUPA LUV (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/IB5aa00fNlQ/hqdefault.jpg",
-    "youtubeId": "IB5aa00fNlQ",
-    "youtubeUrl": "https://www.youtube.com/watch?v=IB5aa00fNlQ"
-  },
-  {
-    "id": "babymonster-we-go-up",
-    "title": "WE GO UP (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/dEUO-JsWXo8/hqdefault.jpg",
-    "youtubeId": "dEUO-JsWXo8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=dEUO-JsWXo8"
-  },
-  {
-    "id": "babymonster-wild",
-    "title": "WILD (Live Version)",
-    "artist": "BABYMONSTER",
-    "gender": "female",
-    "groupType": "group",
-    "album": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-    "releaseDate": "2026-12-23",
-    "month": 12,
-    "cover": "https://i.ytimg.com/vi/VJLK_SX3_D8/hqdefault.jpg",
-    "youtubeId": "VJLK_SX3_D8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=VJLK_SX3_D8"
   },
   {
     "id": "class-y-white-lullaby",

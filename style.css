@@ -94,3 +94,9 @@ body{background:radial-gradient(ellipse at top,#35206b,var(--bg) 60%) fixed}
 #pool{top:auto;left:0;width:auto;max-width:none;height:52vh;border-left:0;border-top:3px solid var(--accent);border-radius:14px 14px 0 0}
 body.poolOpen{padding-bottom:54vh}.poolOpen #resize,.cols{display:none}
 .row .card{width:104px}}
+
+:root[data-theme="light"]{color-scheme:light;--bg:#f3f1fb;--card:#fff;--ink:#1c1640;--line:#cbc5e6;--accent:#5a3df0}
+:root[data-theme="light"] body{background:var(--bg)}
+.wrap{display:grid;gap:4px;align-content:start}
+#roomBar{margin-bottom:10px}#roomBar b{font-size:18px;letter-spacing:2px}
+#ask{background:var(--card);color:var(--ink);border-radius:12px}

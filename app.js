@@ -51,32 +51,93 @@ let blocks = [], editing = null;
 const undos = [], TYPES = { 'female-group': '女團 Female group', 'female-solo': '女 Solo', 'male-group': '男團 Male group', 'male-solo': '男 Solo' };
 const allSongs = () => Object.values(Object.fromEntries([...base, ...Object.values(custom)].map(s => [s.id, s]))).filter(s => !s.hidden);
 const typeKey = s => `t:${s.gender}-${s.groupType}`, artistKey = s => 'a:' + s.artist.trim().toLowerCase();
-const inBlocks = s => !blocks.length || blocks.includes(typeKey(s)) || blocks.includes(artistKey(s));
-const blockName = k => k[0] === 't' ? TYPES[k.slice(2)] : allSongs().find(s => artistKey(s) === k)?.artist || k.slice(2);
+const yearOf = s => String(s.releaseDate).slice(0, 4);
+const years = () => [...new Set(allSongs().map(yearOf).filter(Boolean))].sort().reverse();
+const defYear = () => { const now = String(new Date().getFullYear()), y = years(); return y.includes(now) ? now : y[0] || now; };
+const inBlocks = s => !blocks.length || blocks.some(k => k === artistKey(s) || k === typeKey(s) || k === `${typeKey(s)}:${yearOf(s)}` || k === 'y:' + yearOf(s));
+const blockName = k => {
+  const [kind, name, year] = k.split(':');
+  if (kind === 'y') return name + ' 全部 All';
+  if (kind === 't') return TYPES[name] + (year ? ' ' + year : '');
+  return allSongs().find(s => artistKey(s) === k)?.artist || k.slice(2);
+};
 const title = () => document.querySelector('h1').textContent = blocks.length ? blocks.map(blockName).join(' + ') : '2026 K-Pop 分級表';
+const typeYear = {};
+const isType = (k, t) => k === 't:' + t || k.startsWith(`t:${t}:`);
+const typeBlock = t => 't:' + t + (typeYear[t] ? ':' + typeYear[t] : '');
 function drawHome() {
   const all = allSongs(), q = $('blockQ').value.trim().toLowerCase();
-  const tile = (key, list) => {
+  const tile = (key, name, list, on, inc) => {
     const newest = [...list].sort((a, b) => String(b.releaseDate).localeCompare(String(a.releaseDate))).find(s => s.cover);
-    const on = blocks.includes(key), inc = !on && key[0] === 'a' && list.every(s => blocks.includes(typeKey(s)));
     const b = document.createElement('button');
     b.className = 'block'; b.dataset.key = key; b.setAttribute('aria-pressed', on);
-    b.innerHTML = `${newest ? `<img src="${esc(newest.cover)}" alt="" loading="lazy">` : '<div class="ph"></div>'}<b>${esc(blockName(key))}</b><small>${list.length} 首${inc ? '・已包含 included' : ''}</small>`;
-    b.hidden = !blockName(key).toLowerCase().includes(q);
+    b.innerHTML = `${newest ? `<img src="${esc(newest.cover)}" alt="" loading="lazy">` : '<div class="ph"></div>'}<b>${esc(name)}</b><small>${list.length} 首${inc ? '・已包含 included' : ''}</small>`;
     return b;
   };
-  $('typeBlocks').replaceChildren(...Object.keys(TYPES).map(t => tile('t:' + t, all.filter(s => typeKey(s) === 't:' + t))));
-  $('artistBlocks').replaceChildren(...[...new Set(all.map(artistKey))].sort().map(k => tile(k, all.filter(s => artistKey(s) === k))));
-  $('picked').textContent = `${blocks.length ? blocks.map(blockName).join(' + ') : '全部歌曲 All'}（${all.filter(inBlocks).length} 首）`;
+  $('typeBlocks').replaceChildren(...Object.keys(TYPES).map(t => {
+    const saved = blocks.find(k => isType(k, t));
+    typeYear[t] = saved ? saved.split(':')[2] || '' : typeYear[t] ?? defYear();
+    const list = all.filter(s => typeKey(s) === 't:' + t && (!typeYear[t] || yearOf(s) === typeYear[t]));
+    const sel = document.createElement('select');
+    sel.setAttribute('aria-label', TYPES[t] + ' 年份 year');
+    sel.append(new Option('所有年份 All years', ''), ...[...new Set([...years(), defYear()])].sort().reverse().map(y => new Option(y, y)));
+    sel.value = typeYear[t];
+    sel.onchange = () => {
+      typeYear[t] = sel.value;
+      blocks = blocks.map(k => isType(k, t) ? typeBlock(t) : k);
+      setCustom(custom);
+    };
+    const wrap = document.createElement('div');
+    wrap.className = 'wrap'; wrap.append(tile(typeBlock(t), TYPES[t], list, !!saved), sel);
+    wrap.hidden = !TYPES[t].toLowerCase().includes(q);
+    return wrap;
+  }));
+  $('artistBlocks').replaceChildren(...[...new Set(all.map(artistKey))].sort().map(k => {
+    const list = all.filter(s => artistKey(s) === k), on = blocks.includes(k);
+    const b = tile(k, blockName(k), list, on, !on && blocks.length && list.every(inBlocks));
+    b.hidden = !blockName(k).toLowerCase().includes(q);
+    return b;
+  }));
+  $('picked').textContent = `${blocks.length ? blocks.map(blockName).join(' + ') : '尚未選擇 Nothing picked'}（${all.filter(inBlocks).length} 首）`;
 }
-const showHome = open => $('home').hidden = !open;
+const showHome = open => {
+  $('home').hidden = !open;
+  $('create').hidden = $('joinHome').hidden = !!room;
+  $('apply').textContent = room ? '套用 Apply' : '單機瀏覽 Browse offline';
+};
 $('openHome').onclick = () => showHome(true);
 $('blockQ').oninput = drawHome;
 $('home').addEventListener('click', e => {
   const k = e.target.closest('.block')?.dataset.key; if (!k) return;
-  blocks = blocks.includes(k) ? blocks.filter(x => x !== k) : [...blocks, k];
+  const t = k.startsWith('t:') ? k.split(':')[1] : null;
+  const same = x => t ? isType(x, t) : x === k;
+  const rest = blocks.filter(x => !x.startsWith('y:'));
+  blocks = rest.some(same) ? rest.filter(x => !same(x)) : [...rest, k];
   setCustom(custom);
 });
+
+// 深色／淺色
+const setTheme = t => { document.documentElement.dataset.theme = t; localStorage.setItem('kpop-theme', t); };
+setTheme(localStorage.getItem('kpop-theme') || 'dark');
+$('theme').onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
+
+// 清除排名（只清目前模式與畫面中的項目，歌曲保留）
+async function writeMany(patch) {
+  if (room) return fb.update(path('placements'), patch);
+  for (const [id, v] of Object.entries(patch)) v ? placements[id] = v : delete placements[id];
+  saveLocal(); render();
+}
+$('clear').onclick = async () => {
+  const ids = ranked().map(s => s.id);
+  if (!ids.length || !confirm(`把 ${ids.length} 個項目移回歌曲池？Move all ranked items back to the pool?`)) return;
+  const prev = Object.fromEntries(ids.map(id => [id, placements[id]]));
+  try { await writeMany(Object.fromEntries(ids.map(id => [id, null]))); remember(() => writeMany(prev)); }
+  catch { toast('清除失敗，可能有人正在移動歌曲 Could not clear'); }
+};
+
+// 房間列
+$('invite').onclick = () => navigator.clipboard.writeText(location.href).then(() => toast('已複製 Copied'), () => toast(location.href));
+$('leave').onclick = () => location.assign(location.pathname);
 $('apply').onclick = async () => {
   if (room) try { await fb.set(path('setup'), JSON.stringify(blocks)); } catch { return toast('請發布新的資料庫規則 Publish the new rules'); }
   showHome(false);
@@ -388,7 +449,8 @@ async function join(code, creating) {
     if (creating) localStorage.setItem('kpop-host-' + code, '1');
     await within(fb.set(fb.ref(db, `rooms/${code}/presence/${uid}`), me(code)));
     await within(fb.get(fb.ref(db, `rooms/${code}/placements`)));
-    if (creating && blocks.length) await within(fb.set(fb.ref(db, `rooms/${code}/setup`), JSON.stringify(blocks)));
+    if (creating && !blocks.length) blocks = ['y:' + defYear()];
+    if (creating) await within(fb.set(fb.ref(db, `rooms/${code}/setup`), JSON.stringify(blocks)));
     step('room', 'ok');
     unsubs.forEach(f => f()); unsubs = [];
     if (room && room !== code) fb.remove(path('presence/' + uid));
@@ -408,10 +470,16 @@ async function join(code, creating) {
     say(`${creating ? '已建立 Created' : '已加入 Joined'}：${room}`);
     $('code').textContent = room; $('link').value = location.href; $('share').hidden = false;
     $('host').hidden = !me().host;
+    $('clear').hidden = !me().host;
+    $('roomBar').hidden = false; $('roomBar').querySelector('b').textContent = room;
+    showHome(false); $('lobby').close();
   } catch (e) { step(at, 'bad'); say(explain(e)); }
   finally { busy = false; }
 }
-$('openLobby').onclick = () => $('lobby').showModal();
+$('openLobby').onclick = () => {
+  $('newRoom').hidden = !!room; document.querySelector('.joinRow').hidden = !!room;
+  $('lobby').showModal();
+};
 $('join').onclick = () => join($('roomId').value);
 $('newRoom').onclick = () => join(newCode(), true);
 const copy = text => navigator.clipboard.writeText(text).then(() => say('已複製 Copied'), () => say(text));
@@ -462,6 +530,13 @@ try {
   custom = saved;
   setMode(mode);
   if (location.hash) showHome(false);
-  if (location.hash) join(location.hash.slice(1));
+  if (location.hash) {
+    const enter = () => join(location.hash.slice(1));
+    if ($('nick').value) enter();
+    else {
+      $('ask').addEventListener('close', () => { $('nick').value = $('askName').value.trim(); localStorage.setItem('kpop-nick', $('nick').value); enter(); }, { once: true });
+      $('ask').showModal();
+    }
+  }
   else showHome(true);
 } catch { toast('讀不到 songs.json，請用本機伺服器開啟（見 README）'); }
